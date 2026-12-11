@@ -27,13 +27,25 @@ Music/
     └── 02 - Aerodynamic.mp3
 ```
 
+### Tags and cover
+
+With **Write the information into the tracks** on (in [Settings → Music](/guide/settings#music)), S.O.K writes the artist, the album artist, the album, the title, the track and disc numbers, the year, the genre, the cover and the MusicBrainz identifiers of the album found into each MP3, FLAC, M4A, OGG and Opus track. By default it fills the empty fields only; **Replace the information already there** rewrites them all. A field the service does not have is never erased, and a cover the track already has is always kept. It is off by default, and not possible with hard links: the track is the one of the torrent, it must not change.
+
+### An album you already have
+
+When your library already has an album, S.O.K compares it track by track. With **Replace an MP3 with a FLAC** on, an album in FLAC replaces the same tracks in MP3 once you click **Replace**; the old tracks go to the S.O.K trash. Off (the default), both stay.
+
+### Suspect FLAC
+
+With **Find suspect FLAC** on (the default), S.O.K reads the sound of each FLAC, WAV and AIFF file, about a second and a half per track, and flags the ones likely made from a compressed file (MP3, AAC…): their highs are cut, or they keep the traces of an encoder. Such a track is said *Suspect FLAC*: it is still sorted, but it never replaces an MP3 on its own. The [library check](/guide/library) flags the suspect FLAC already in your library too.
+
 **Databases:** Deezer and MusicBrainz (free), Spotify (with a connection) and Last.fm (with a personal key).
 
 ## Books
 
-**Supported formats:** `.epub`, `.mobi`, `.azw`, `.azw3`, `.pdf`, `.djvu`, `.fb2`, `.cbz`, `.cbr`, `.lit`, `.pdb`, `.txt`, `.rtf`, `.doc`, `.docx`
+**Supported formats:** `.epub`, `.mobi`, `.azw`, `.azw3`, `.pdf`, `.djvu`, `.fb2`, `.cbz`, `.cbr`, `.cb7`, `.lit`, `.pdb`, `.txt`, `.rtf`, `.doc`, `.docx`
 
-S.O.K reads the author and title from file names such as:
+The **Books** page takes books, comics and manga together. S.O.K reads the author and title from file names such as:
 
 - `Author - Title.epub`
 - `Author - Title (2023).epub`
@@ -41,16 +53,39 @@ S.O.K reads the author and title from file names such as:
 
 A book is recognized when a match has its title and author. The year is not compared: it is often the year of the first edition.
 
-Each book goes into a folder for the author, then one for the book, and is named with the [book format](/guide/settings#file-names):
+### Series
+
+S.O.K reads the series of a book and its number from the file name, then from the file itself (the series of an EPUB, the `ComicInfo.xml` of a comic), then from a folder of the series where it is already numbered. It never guesses: without a series, the book is filed on its own.
+
+In **Settings → File names**, **Book layout** chooses the layout: **By series** (the default of a new installation) or **By author**:
 
 ```text
 Books/
 └── Frank Herbert/
-    └── Frank Herbert - Dune (1965)/
-        └── Frank Herbert - Dune (1965).epub
+    ├── Dune/
+    │   ├── 01 - Dune.epub
+    │   └── 02 - Dune Messiah.epub
+    └── The Santaroga Barrier.epub
 ```
 
-**Databases:** Google Books and Open Library (free).
+**By author** keeps one folder per book, `Frank Herbert/Frank Herbert - Dune (1965)/`.
+
+### Comics and manga
+
+CBZ, CBR and CB7 files are comics; a PDF is a book, unless you say on the scene **It's a comic**. A comic is filed by series and volume, with the [comic format](/guide/settings#file-names):
+
+```text
+Comics/
+└── One Piece/
+    ├── One Piece - T01 - Romance Dawn.cbz
+    └── One Piece - T02 - Buggy the Clown.cbz
+```
+
+Comics go with the books, or into a folder of their own: **Comics** in [Settings → Destinations](/guide/settings#destinations). Kavita and Jellyfin read them best that way. A comic no service knows can still be put away from its own file, once you check its title.
+
+With **Write the series into the files** on (in [Settings → Books](/guide/settings#books)), S.O.K writes the series and its number into the CBZ comics and the EPUB books, for reading apps such as Komga and Kavita. Not with hard links.
+
+**Databases:** Google Books and Open Library (free) for books; AniList (free) for manga and Comic Vine (with a free key) for comics. Without a Comic Vine key, comics are sorted with their `ComicInfo.xml` and their file name.
 
 ## Games
 

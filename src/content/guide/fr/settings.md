@@ -4,15 +4,15 @@ description: Destinations, noms de fichiers, sources et clés d'API, thème, lan
 order: 5
 ---
 
-Cliquez sur la roue dentée en haut à droite de la fenêtre. Les réglages tiennent sur une seule page, en sections : **Destinations**, **Noms de fichiers**, **Sources**, **Apparence**, **Comportement**, **Formats d'entrée** et **À propos**. Chaque modification est enregistrée tout de suite : il n'y a pas de bouton *Enregistrer*.
+Cliquez sur la roue dentée en haut à droite de la fenêtre. Les réglages tiennent sur une seule page, en sections : **Destinations**, **Noms de fichiers**, **Sources**, **Apparence**, **Comportement**, **Outils**, **Bibliothèque**, **Musique**, **Livres**, **Formats d'entrée** et **À propos**. Chaque modification est enregistrée tout de suite : il n'y a pas de bouton *Enregistrer*.
 
 À droite, l'**aperçu en direct** montre un fichier d'exemple avant et après, avec le modèle de nom que vous modifiez.
 
 ## Destinations
 
-Le dossier de chacune de vos bibliothèques : **Films**, **Séries**, **Musique**, **Livres** et **Jeux**. Cliquez sur **Changer** pour en choisir un.
+Le dossier de chacune de vos bibliothèques : **Films**, **Séries**, **Musique**, **Livres**, **BD** et **Jeux**. Cliquez sur **Changer** pour en choisir un.
 
-Chaque page part de sa destination ; vous pouvez toujours en choisir une autre sur la page, avec **Changer de dossier**. Les séries vont avec les films tant qu'elles n'ont pas de dossier à elles.
+Chaque page part de sa destination ; vous pouvez toujours en choisir une autre sur la page, avec **Changer de dossier**. Les séries vont avec les films tant qu'elles n'ont pas de dossier à elles, et les BD et les mangas vont avec les livres tant que **BD** est vide.
 
 ## Noms de fichiers
 
@@ -23,7 +23,8 @@ Définit comment les fichiers sont renommés. Cliquez sur une ligne pour modifie
 | **Films** | `{title} ({year})` | `{title}`, `{year}`, `{quality}` |
 | **Séries** | `{title} S{season}E{episode} {episode_title}` | `{title}`, `{season}`, `{episode}`, `{episode_title}`, `{season_num}`, `{episode_num}` |
 | **Musique** | `{artist} - {album}/{track} - {title}` | `{artist}`, `{album}`, `{track}`, `{title}`, `{year}` |
-| **Livres** | `{author} - {title} ({year})` | `{author}`, `{title}`, `{year}`, `{series}`, `{series_number}` |
+| **Livres** | `{author}/{series}/{series_number} - {title}` | `{author}`, `{title}`, `{year}`, `{series}`, `{series_number}` |
+| **BD** | `{series}/{series} - T{volume} - {title}` | `{series}`, `{volume}`, `{title}`, `{author}`, `{year}` |
 | **Jeux** | `{title} {tags}` | `{title}`, `{year}`, `{platform}`, `{tags}` |
 
 **Exemples :**
@@ -32,21 +33,21 @@ Définit comment les fichiers sont renommés. Cliquez sur une ligne pour modifie
 - `{title} ({year}) [{quality}]` donne `Inception (2010) [1080p].mkv`
 - `{artist}/{year} - {album}/{track}. {title}` donne `Daft Punk/2001 - Discovery/01. One More Time.mp3`
 
-Dans le format de la musique, chaque `/` crée un dossier. Une valeur qu'un fichier n'a pas est retirée avec ce qui l'entoure : sans année, `{title} ({year})` donne `Titre`. `{season_num}` et `{episode_num}` ne sont pas complétés par un zéro (`1` au lieu de `01`). `{series}` et `{series_number}` viennent du nom d'origine du livre (`Auteur - [Dune 2] - Titre`). `{tags}` sont les tags du nom d'origine du jeu, comme `(USA) (Rev 1)`.
+Dans les formats de la musique, des livres et des BD, chaque `/` crée un dossier. Une valeur qu'un fichier n'a pas est retirée avec ce qui l'entoure : sans année, `{title} ({year})` donne `Titre`. `{season_num}` et `{episode_num}` ne sont pas complétés par un zéro (`1` au lieu de `01`). `{series}` et `{series_number}` viennent du nom du livre ou du fichier lui-même (voir [Livres → Séries](/fr/guide/music-books-games#séries)). **Classement** choisit entre **Par série**, le format ci-dessus (par défaut d'une nouvelle installation), et **Par auteur**, `{author} - {title} ({year})` dans un dossier à part. `{tags}` sont les tags du nom d'origine du jeu, comme `(USA) (Rev 1)`.
 
 Les caractères interdits par Windows dans les noms de fichiers (`< > : " / \ | ? *`) sont retirés.
 
 ## Sources
 
-Les bases de données en ligne où S.O.K cherche, par type de média (films et séries, musique, livres, jeux, affiches et pochettes).
+Les bases de données en ligne où S.O.K cherche, par type de média (films et séries, musique, livres, BD et mangas, jeux, affiches et pochettes).
 
 Pour un type qui a plusieurs services, la première ligne, **Cherché en premier**, les liste : cliquez sur l'un d'eux pour le chercher en premier. Ensuite, chaque service a une ligne avec son état :
 
 | État | Services | Ce que vous devez faire |
 | --- | --- | --- |
 | **Clé intégrée** | TMDB, TVDB, Fanart.tv | Rien. Une clé est fournie ; vous pouvez quand même saisir la vôtre. |
-| **Gratuit** | Deezer, MusicBrainz, Google Books, Open Library | Rien. |
-| **À configurer** | OMDb, Last.fm, RAWG | Ajoutez une clé personnelle gratuite (voir plus bas). L'état devient alors **Ta clé**. |
+| **Gratuit** | Deezer, MusicBrainz, Google Books, Open Library, AniList | Rien. |
+| **À configurer** | OMDb, Last.fm, Comic Vine, RAWG | Ajoutez une clé personnelle gratuite (voir plus bas). L'état devient alors **Ta clé**. |
 | **Non connecté** | Spotify, IGDB | Connectez un compte (voir plus bas). L'état devient alors **Connecté**. |
 
 L'état s'affiche dans la couleur d'avertissement quand le service cherché en premier a encore besoin de sa clé.
@@ -88,6 +89,25 @@ Avec **Déplacer les sous-titres avec les vidéos** activé, un fichier de sous-
 Quand le nom ne donne pas de langue, S.O.K lit le texte des sous-titres et ajoute leur langue, seulement quand il en est sûr : `Film.srt` écrit en français devient `Dune (2021).fr.srt`.
 
 Les sous-titres d'un dossier **`Subs`** (ou `Subtitles`) à côté de la vidéo la suivent aussi : ceux de `Subs/<nom de l'épisode>/` pour un épisode, ceux directement dans `Subs/` pour un film seul dans son dossier. Ils sont nommés d'après leur langue, `2_English.srt` devient `Dune (2021).en.srt`, et numérotés quand deux ont la même (`Dune (2021).en.2.srt`).
+
+## Outils
+
+**MKVToolNix** lit la résolution et le codec d'une vidéo dont le nom ne dit rien, pour comparer deux versions d'un film ou d'un épisode (voir [Films → Déjà dans votre bibliothèque](/fr/guide/movies#déjà-dans-votre-bibliothèque)). S.O.K le cherche tout seul ; s'il est introuvable, cliquez sur **Choisir mkvmerge**. Sans lui, la qualité n'est lue que dans le nom du fichier. Il est gratuit sur [mkvtoolnix.download](https://mkvtoolnix.download).
+
+## Bibliothèque
+
+- **Jours dans la corbeille** : 7, 30 (par défaut) ou 90. Combien de temps un fichier envoyé à la corbeille de S.O.K par une correction de la [vérification de la bibliothèque](/fr/guide/library) ou par une meilleure version y reste, pour pouvoir être remis en place.
+- **Vérifier la bibliothèque au lancement** : quand la dernière vérification date de plus d'une semaine. Désactivé par défaut : S.O.K ne vérifie que sur demande, depuis la [Bibliothèque](/fr/guide/library).
+
+## Musique
+
+- **Remplacer un MP3 par un FLAC** : un album en FLAC remplace le même album en MP3, quand vous cliquez sur **Remplacer**. Désactivé par défaut : les deux restent.
+- **Repérer les FLAC suspects** : lit le son des pistes sans perte et signale celles probablement faites à partir d'un fichier compressé. Activé par défaut.
+- **Écrire les infos dans les pistes**, et **Remplacer les infos déjà là** : voir [Musique → Tags et pochette](/fr/guide/music-books-games#tags-et-pochette). Désactivé par défaut, et pas avec les liens durs.
+
+## Livres
+
+- **Écrire la série dans les fichiers**, et **Remplacer les infos déjà là** : voir [Livres → BD et mangas](/fr/guide/music-books-games#bd-et-mangas). Désactivé par défaut, et pas avec les liens durs.
 
 ## Formats d'entrée
 

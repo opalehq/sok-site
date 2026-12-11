@@ -51,3 +51,13 @@ Filmy/
 └── Matrix (1999).mkv
 ```
 Format można zmienić w [Ustawienia → Nazwy plików](/pl/guide/settings#nazwy-plików), na przykład aby dodać jakość za pomocą `{quality}`. Napisy podążają za swoim filmem (zob. [Ustawienia → Zachowanie](/pl/guide/settings#zachowanie)).
+
+## Już w bibliotece
+
+Przed porządkowaniem S.O.K sprawdza, czy biblioteka ma już ten film: ten sam plik albo ten sam film w jego folderze. Porównuje wtedy tylko to, co odczytuje z pewnością: **rozdzielczość**, potem **kodek** i HDR, potem **źródło** (WEB, Blu-ray, Remux). Sam rozmiar nigdy nie rozstrzyga. Jakość starego pliku pochodzi z jego nazwy, z jego pierwotnej nazwy w Historii albo z samego pliku, gdy jest [MKVToolNix](/pl/guide/settings#narzędzia).
+
+- **Lepsza wersja**: nowy plik jest lepszy. Wiersz mówi *do zastąpienia*; należy kliknąć **Zastąp** na scenie. Przy porządkowaniu stary plik trafia do kosza S.O.K, na tym samym dysku, a jego napisy w języku, którego nowy nie ma, zostają zachowane.
+- **Już w twojej bibliotece**: Twoja kopia jest równie dobra lub lepsza. Nowy plik zostaje na miejscu; **Zastąp mimo to** porządkuje go mimo wszystko.
+- **jakość nieznana**: S.O.K nie potrafi odczytać jakości starego pliku, więc pyta: **Zastąp** czy **Zostaw starą**.
+
+Scena pokazuje oba pliki obok siebie, kryterium po kryterium, i skąd odczytano każdą jakość. Kosz jest opróżniany domyślnie po 30 dniach (zob. [Ustawienia → Biblioteka](/pl/guide/settings#biblioteka)); do tego czasu cofnięcie porządkowania z [Historii](/pl/guide/history) przywraca stary plik.

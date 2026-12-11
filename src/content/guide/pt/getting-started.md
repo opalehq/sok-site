@@ -48,7 +48,7 @@ No topo da janela fica a navegação:
 
 - o cubo **S.O.K** volta à página inicial;
 - **Filmes**, **Séries**, **Música**, **Livros** e **Jogos** abrem a página de cada tipo. Um pequeno número ao lado de uma página indica quantos ficheiros tem por arrumar;
-- à direita, o relógio abre o [Histórico](/pt/guide/history) e a roda dentada as [Definições](/pt/guide/settings).
+- à direita, as prateleiras abrem a [Biblioteca](/pt/guide/library), o relógio o [Histórico](/pt/guide/history) e a roda dentada as [Definições](/pt/guide/settings).
 
 No Mac, o menu **Ver** também abre as páginas: <kbd>Cmd</kbd>+<kbd>1</kbd> para a página inicial, de <kbd>Cmd</kbd>+<kbd>2</kbd> a <kbd>Cmd</kbd>+<kbd>6</kbd> para os cinco tipos, <kbd>Cmd</kbd>+<kbd>Y</kbd> para o Histórico.
 
@@ -62,7 +62,15 @@ O S.O.K ordena os ficheiros por tipo e envia cada um para a sua página, que os 
 
 De alguns ficheiros o S.O.K só pode supor o tipo, como uma imagem de disco (um jogo ou um vídeo?) ou um vídeo no meio de episódios (um extra?). Aparecem por baixo dos tipos, com o motivo: escolha o tipo e clique em **Adicionar**.
 
-À direita, **Os teus discos** mostra o espaço usado e livre em cada disco do seu computador. Uma faixa recorda a sua última arrumação, com **Anular esta arrumação**.
+À direita, **A tua biblioteca** conta o que as suas pastas de destino contêm e diz como correu a última verificação; **Ver** abre a [Biblioteca](/pt/guide/library). **Os teus discos** mostra o espaço usado e livre em cada disco do seu computador. Uma faixa recorda a sua última arrumação, com **Anular esta arrumação**.
+
+### Arrumar tudo
+
+Quando os seus ficheiros estão reconhecidos, **Arrumar tudo** arruma de uma vez tudo o que está **Pronto**, em todas as páginas. O atalho funciona a partir de qualquer página: <kbd>Shift</kbd>+<kbd>Cmd</kbd>+<kbd>R</kbd> no Mac, <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>R</kbd> no Windows e no Linux.
+
+A página inicial começa por listar o que vai ser arrumado, tipo a tipo: cada um vai para a pasta de destino do seu tipo, e **Os teus discos** mostra o espaço que cada disco terá depois. Nada se move antes de **Arrumar**. Só os ficheiros Prontos são arrumados: os que esperam pela sua resposta ficam onde estão, e um tipo sem pasta de destino também fica.
+
+A arrumação faz-se tipo a tipo, e pode ir para outra página entretanto. No fim, cada tipo é uma renomeação própria no [Histórico](/pt/guide/history), que se pode anular por si; **Ver o que espera** abre o que ainda precisa de si.
 
 ## A sua primeira arrumação
 
@@ -82,6 +90,7 @@ Não há confirmação: pode parar a arrumação com **Parar**, e anulá-la. No 
 - [Séries](/pt/guide/tv-shows): séries, temporadas e episódios
 - [Filmes](/pt/guide/movies): renomear de uma vez uma pasta inteira de filmes
 - [Música, livros e jogos](/pt/guide/music-books-games)
+- [Verificação da biblioteca](/pt/guide/library): episódios em falta, duplicados, nomes a corrigir
 - [Histórico e anulação](/pt/guide/history): repor ficheiros renomeados
 - [Definições](/pt/guide/settings): destinos, nomes de ficheiros, fontes, tema e idioma
 - [Perguntas frequentes e resolução de problemas](/pt/guide/faq)

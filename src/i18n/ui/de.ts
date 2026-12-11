@@ -145,21 +145,31 @@ const de: Dict = {
       "Eine Live-Demo von S.O.K Server auf der Website",
       "Untertitel: ihre Sprache wird an ihrem Text erkannt, und die eines Subs-Ordners werden mit ihrem Video umbenannt",
       "S.O.K Server: Neue Staffeln kommen zur Serie, die schon in Ihrer Bibliothek ist; Videos werden in MKV umgewandelt, mit den Sprachen ihrer Spuren und ihren Infos darin",
+      "Eine Prüfung der Bibliothek: fehlende Folgen, Titel und Bände, Duplikate, Dateien, die Ihren Namen nicht folgen, leere Ordner, verdächtige FLAC; nichts bewegt sich ohne Ihre Zustimmung",
+      "Comics und Manga (CBZ, CBR, CB7) bei den Büchern, und Buchreihen aus den Dateien gelesen: ein Ordner pro Reihe, Band für Band",
+      "Alles Fertige auf einmal von der Startseite einsortieren (⇧⌘R / Strg+Umschalt+R), und Ihre Bibliothek auf einen Blick",
+      "Musik: Tags und Cover in die Dateien geschrieben",
+      "Ein Film oder eine Folge durch eine bessere Version ersetzt",
+      "S.O.K Server: Downloads per SFTP, FTPS oder FTP von einer Seedbox holen",
+      "S.O.K Server: Benachrichtigungen an ntfy, Gotify, Telegram, E-Mail und die Dienste von Apprise, mit Zusammenfassungen und Ruhezeiten",
     ],
     nextItems: [
-      "Eine Prüfung der Bibliothek: fehlende Folgen, Titel und Bände, Duplikate, Dateien, die Ihren Namen nicht folgen, leere Ordner; nichts bewegt sich ohne Ihre Zustimmung",
-      "Comics und Manga (CBZ, CBR) bei den Büchern, und Buchreihen aus den Dateien gelesen: ein Ordner pro Reihe, Band für Band",
-      "Alles Fertige auf einmal von der Startseite einsortieren (⌘R / Strg+R), und Ihre Bibliothek auf einen Blick",
-      "Musik: Tags und Cover in die Dateien geschrieben",
-      "S.O.K Server: Downloads per SFTP, FTP oder FTPS von einer Seedbox holen",
-      "S.O.K Server: einen Film oder eine Folge durch eine bessere Version ersetzen",
-      "S.O.K Server: Benachrichtigungen an ntfy, Gotify, Telegram, E-Mail und die Dienste von Apprise",
-    ],
-    laterItems: [
       "Eine mobile App für S.O.K Server",
       "Herunterladen fehlender Untertitel",
       "Umwandlung von Videos in 10 Bit oder AV1",
       "Umwandlung von AVI-Dateien in MKV",
+      "Musik: auch eine bessere Version im selben Format (eine höhere Bitrate)",
+      "S.O.K Server: eine Lieferung von Fret wird sortiert, sobald sie ankommt",
+      "Ein verdächtiges FLAC auf der Seite Verlauf markiert",
+    ],
+    laterItems: [
+      "S.O.K Server: mehrere Seedboxen",
+      "Mehrere Zielordner pro Typ in der App, und für Comics in S.O.K Server",
+      "Emby und Kodi nach einer Sortierung aktualisiert",
+      "Hörbücher (M4B, MP3 pro Kapitel), für Audiobookshelf sortiert",
+      "Die Extras von Filmen und Serien (Hinter den Kulissen, entfernte Szenen, Trailer) in den Ordnern, die Plex und Jellyfin lesen",
+      "Songtexte der Titel, synchronisiert (.lrc)",
+      "Eine Kommandozeile: sok sort ~/Downloads",
     ],
   },
   guide: {
@@ -236,8 +246,7 @@ const de: Dict = {
       "releasesSub": "Die Notizen jeder Version",
       "downloadAll": "Download",
       "downloadSub": "Alle Dateien, alle Systeme",
-      "team": "S.O.K ist ein Projekt von Opale.",
-      "teamSoon": "Website folgt"
+      "team": "S.O.K ist ein Projekt von Opale."
     },
     "sheet": {
       "featuresSmall": "5 Medien",
@@ -255,7 +264,7 @@ const de: Dict = {
       "nas": "Auf einem NAS",
       "demo": "Die Demo",
       "license": "MIT-Lizenz",
-      "credits": "© {year} Opale. Poster und Angaben stammen von TMDB, TVDB, MusicBrainz, Open Library und IGDB. S.O.K wird von diesen Diensten weder unterstützt noch zertifiziert."
+      "credits": "© {year} Opale. Poster und Angaben stammen von TMDB, TVDB, MusicBrainz, Open Library, AniList, Comic Vine und IGDB. S.O.K wird von diesen Diensten weder unterstützt noch zertifiziert."
     }
   },
   landing: {
@@ -439,7 +448,7 @@ const de: Dict = {
         ],
         [
           "Brauchen die Datenbanken Schlüssel?",
-          "Fast nie. Filme, Serien, Musik und Bücher funktionieren sofort: TMDB und TheTVDB haben einen eingebauten Schlüssel, MusicBrainz, Deezer und Open Library brauchen keinen. Nur Spiele brauchen einen kostenlosen Schlüssel (IGDB oder RAWG), und die Anleitung zeigt, wo Sie ihn bekommen."
+          "Fast nie. Filme, Serien, Musik und Bücher funktionieren sofort: TMDB und TheTVDB haben einen eingebauten Schlüssel, MusicBrainz, Deezer und Open Library brauchen keinen. Nur Spiele und Comics brauchen einen kostenlosen Schlüssel (IGDB oder RAWG, Comic Vine), und die Anleitung zeigt, wo Sie ihn bekommen."
         ],
         [
           "Und wenn es eine Datei nicht erkennt?",

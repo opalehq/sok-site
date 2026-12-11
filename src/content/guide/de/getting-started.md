@@ -48,7 +48,7 @@ Oben im Fenster liegt die Navigation:
 
 - der Würfel **S.O.K** führt zurück zur Startseite;
 - **Filme**, **Serien**, **Musik**, **Bücher** und **Spiele** öffnen die Seite des jeweiligen Typs. Eine kleine Zahl neben einer Seite zeigt, wie viele Dateien sie zu sortieren hat;
-- rechts öffnet die Uhr den [Verlauf](/de/guide/history) und das Zahnrad die [Einstellungen](/de/guide/settings).
+- rechts öffnen die Regale die [Bibliothek](/de/guide/library), die Uhr den [Verlauf](/de/guide/history) und das Zahnrad die [Einstellungen](/de/guide/settings).
 
 Auf dem Mac öffnet auch das Menü **Darstellung** die Seiten: <kbd>Cmd</kbd>+<kbd>1</kbd> für die Startseite, <kbd>Cmd</kbd>+<kbd>2</kbd> bis <kbd>Cmd</kbd>+<kbd>6</kbd> für die fünf Typen, <kbd>Cmd</kbd>+<kbd>Y</kbd> für den Verlauf.
 
@@ -62,7 +62,15 @@ S.O.K sortiert die Dateien nach Typ und schickt jede an ihre Seite, die sie sofo
 
 Bei manchen Dateien kann S.O.K den Typ nur vermuten, etwa bei einem Disc-Image (ein Spiel oder ein Video?) oder einem Video zwischen Folgen (ein Bonus?). Sie stehen unter den Typen, mit dem Grund: Wählen Sie ihren Typ und klicken Sie auf **Hinzufügen**.
 
-Rechts zeigt **Deine Laufwerke** den belegten und freien Platz auf jedem Laufwerk Ihres Computers. Ein Band erinnert an Ihre letzte Sortierung, mit **Diese Sortierung rückgängig machen**.
+Rechts zählt **Deine Bibliothek**, was Ihre Zielordner enthalten, und sagt, wie ihre letzte Prüfung ausgegangen ist; **Ansehen** öffnet die [Bibliothek](/de/guide/library). **Deine Laufwerke** zeigt den belegten und freien Platz auf jedem Laufwerk Ihres Computers. Ein Band erinnert an Ihre letzte Sortierung, mit **Diese Sortierung rückgängig machen**.
+
+### Alles einsortieren
+
+Sind Ihre Dateien erkannt, legt **Alles einsortieren** alles, was Bereit ist, auf jeder Seite auf einmal ab. Das Tastenkürzel funktioniert auf jeder Seite: <kbd>Umschalt</kbd>+<kbd>Cmd</kbd>+<kbd>R</kbd> auf dem Mac, <kbd>Strg</kbd>+<kbd>Umschalt</kbd>+<kbd>R</kbd> unter Windows und Linux.
+
+Die Startseite listet zuerst, was einsortiert wird, Typ für Typ: Jedes kommt in den Zielordner seines Typs, und **Deine Laufwerke** zeigt den Platz, der auf jedem Laufwerk bleiben wird. Vor **Einsortieren** bewegt sich nichts. Nur die Bereit-Dateien werden einsortiert: Die, die auf Ihre Antwort warten, bleiben, wo sie sind, und ein Typ ohne Zielordner bleibt ebenfalls.
+
+Das Einsortieren geht Typ für Typ, und Sie können währenddessen auf eine andere Seite wechseln. Am Ende ist jeder Typ eine eigene Sortierung im [Verlauf](/de/guide/history), die sich einzeln rückgängig machen lässt; **Wartendes ansehen** öffnet, was Sie noch braucht.
 
 ## Ihre erste Sortierung
 
@@ -82,6 +90,7 @@ Es gibt keine Bestätigung: Sie können die Sortierung mit **Stoppen** anhalten 
 - [Serien](/de/guide/tv-shows): Serien, Staffeln und Folgen
 - [Filme](/de/guide/movies): einen ganzen Ordner mit Filmen auf einmal umbenennen
 - [Musik, Bücher und Spiele](/de/guide/music-books-games)
+- [Bibliotheksprüfung](/de/guide/library): fehlende Folgen, Duplikate, zu korrigierende Namen
 - [Verlauf und Rückgängig](/de/guide/history): umbenannte Dateien zurücklegen
 - [Einstellungen](/de/guide/settings): Ziele, Dateinamen, Quellen, Design und Sprache
 - [FAQ und Fehlerbehebung](/de/guide/faq)

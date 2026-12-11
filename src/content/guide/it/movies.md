@@ -51,3 +51,13 @@ Film/
 └── Matrix (1999).mkv
 ```
 Può cambiare il formato in [Impostazioni → Nomi dei file](/it/guide/settings#nomi-dei-file), per esempio per aggiungere la qualità con `{quality}`. I sottotitoli seguono il loro film (veda [Impostazioni → Comportamento](/it/guide/settings#comportamento)).
+
+## Già nella Sua libreria
+
+Prima di sistemare, S.O.K guarda se la Sua libreria ha già il film: lo stesso file, o lo stesso film nella sua cartella. Confronta poi solo ciò che legge con certezza: la **risoluzione**, poi il **codec** e l'HDR, poi la **sorgente** (WEB, Blu-ray, Remux). La dimensione non decide mai da sola. La qualità del vecchio file viene dal suo nome, dal suo nome originale nella Cronologia, o dal file stesso quando [MKVToolNix](/it/guide/settings#strumenti) è presente.
+
+- **Versione migliore**: il nuovo file è migliore. La riga dice *da sostituire*; clicchi su **Sostituisci** sulla scena. Quando sistema, il vecchio file va nel cestino di S.O.K, sullo stesso disco, e i suoi sottotitoli in una lingua che manca al nuovo vengono conservati.
+- **Già nella tua libreria**: la Sua copia è buona o migliore. Il nuovo file resta dov'è; **Sostituisci comunque** lo sistema lo stesso.
+- **Qualità sconosciuta**: S.O.K non riesce a leggere la qualità del vecchio file, quindi chiede a Lei: **Sostituisci** o **Tenere la vecchia**.
+
+La scena mostra i due file affiancati, criterio per criterio, e da dove è stata letta ogni qualità. Il cestino viene svuotato dopo 30 giorni per impostazione predefinita (veda [Impostazioni → Libreria](/it/guide/settings#libreria)); fino ad allora, annullare il riordino dalla [Cronologia](/it/guide/history) rimette a posto il vecchio file.

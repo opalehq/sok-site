@@ -4,15 +4,15 @@ description: Destinations, file names, sources and API keys, theme, language, be
 order: 5
 ---
 
-Click the gear at the top right of the window. The settings are one page of sections: **Destinations**, **File names**, **Sources**, **Appearance**, **Behavior**, **Input formats** and **About**. Every change is saved right away: there is no *Save* button.
+Click the gear at the top right of the window. The settings are one page of sections: **Destinations**, **File names**, **Sources**, **Appearance**, **Behavior**, **Tools**, **Library**, **Music**, **Books**, **Input formats** and **About**. Every change is saved right away: there is no *Save* button.
 
 At the right, the **live preview** shows an example file before and after, with the name model you are editing.
 
 ## Destinations
 
-The folder of each of your libraries: **Movies**, **TV Shows**, **Music**, **Books** and **Games**. Click **Change** to choose one.
+The folder of each of your libraries: **Movies**, **TV Shows**, **Music**, **Books**, **Comics** and **Games**. Click **Change** to choose one.
 
-Each page starts with its destination; you can still choose another one there with **Change folder**. TV shows go with the movies until they get a folder of their own.
+Each page starts with its destination; you can still choose another one there with **Change folder**. TV shows go with the movies until they get a folder of their own, and comics and manga go with the books while **Comics** is empty.
 
 ## File names
 
@@ -23,7 +23,8 @@ Defines how files are renamed. Click a line to edit its model: words between bra
 | **Movies** | `{title} ({year})` | `{title}`, `{year}`, `{quality}` |
 | **TV Shows** | `{title} S{season}E{episode} {episode_title}` | `{title}`, `{season}`, `{episode}`, `{episode_title}`, `{season_num}`, `{episode_num}` |
 | **Music** | `{artist} - {album}/{track} - {title}` | `{artist}`, `{album}`, `{track}`, `{title}`, `{year}` |
-| **Books** | `{author} - {title} ({year})` | `{author}`, `{title}`, `{year}`, `{series}`, `{series_number}` |
+| **Books** | `{author}/{series}/{series_number} - {title}` | `{author}`, `{title}`, `{year}`, `{series}`, `{series_number}` |
+| **Comics** | `{series}/{series} - T{volume} - {title}` | `{series}`, `{volume}`, `{title}`, `{author}`, `{year}` |
 | **Games** | `{title} {tags}` | `{title}`, `{year}`, `{platform}`, `{tags}` |
 
 **Examples:**
@@ -32,21 +33,21 @@ Defines how files are renamed. Click a line to edit its model: words between bra
 - `{title} ({year}) [{quality}]` gives `Inception (2010) [1080p].mkv`
 - `{artist}/{year} - {album}/{track}. {title}` gives `Daft Punk/2001 - Discovery/01. One More Time.mp3`
 
-In the music format, each `/` makes a folder. A value that a file does not have is left out with what surrounds it: without a year, `{title} ({year})` gives `Title`. `{season_num}` and `{episode_num}` are not padded (`1` instead of `01`). `{series}` and `{series_number}` come from the original name of the book (`Author - [Dune 2] - Title`). `{tags}` are the tags of the original name of the game, such as `(USA) (Rev 1)`.
+In the music, book and comic formats, each `/` makes a folder. A value that a file does not have is left out with what surrounds it: without a year, `{title} ({year})` gives `Title`. `{season_num}` and `{episode_num}` are not padded (`1` instead of `01`). `{series}` and `{series_number}` come from the name of the book or from the file itself (see [Books → Series](/guide/music-books-games#series)). **Book layout** chooses between **By series**, the format above (the default of a new installation), and **By author**, `{author} - {title} ({year})` in a folder of its own. `{tags}` are the tags of the original name of the game, such as `(USA) (Rev 1)`.
 
 Characters that Windows forbids in file names (`< > : " / \ | ? *`) are removed.
 
 ## Sources
 
-The online databases S.O.K searches, by type of media (movies and TV shows, music, books, games, posters and covers).
+The online databases S.O.K searches, by type of media (movies and TV shows, music, books, comics and manga, games, posters and covers).
 
 For a type with several services, the first line, **Searched first**, lists them: click one to search it first. Then each service has a line with its state:
 
 | State | Services | What you need to do |
 | --- | --- | --- |
 | **Built-in key** | TMDB, TVDB, Fanart.tv | Nothing. A key is included; you can still enter your own. |
-| **Free** | Deezer, MusicBrainz, Google Books, Open Library | Nothing. |
-| **To set up** | OMDb, Last.fm, RAWG | Add a free personal key (see below). The state then says **Your key**. |
+| **Free** | Deezer, MusicBrainz, Google Books, Open Library, AniList | Nothing. |
+| **To set up** | OMDb, Last.fm, Comic Vine, RAWG | Add a free personal key (see below). The state then says **Your key**. |
 | **Not connected** | Spotify, IGDB | Connect an account (see below). The state then says **Connected**. |
 
 The state shows in the caution color when the service searched first still needs its key.
@@ -88,6 +89,25 @@ With **Move subtitles with videos** on, a subtitle file (`.srt`, `.ass`, `.ssa`,
 When the name gives no language, S.O.K reads the text of the subtitle and adds its language, only when it is sure: `Movie.srt` written in French becomes `Dune (2021).fr.srt`.
 
 The subtitles of a **`Subs`** folder (or `Subtitles`) next to the video follow it too: those of `Subs/<name of the episode>/` for an episode, those right in `Subs/` for a movie alone in its folder. They are named from their language, `2_English.srt` becomes `Dune (2021).en.srt`, and numbered when two have the same one (`Dune (2021).en.2.srt`).
+
+## Tools
+
+**MKVToolNix** reads the resolution and the codec of a video whose name says nothing, to compare two versions of a movie or an episode (see [Movies → Already in your library](/guide/movies#already-in-your-library)). S.O.K looks for it on its own; if it is not found, click **Choose mkvmerge**. Without it, the quality is read from the file name only. It is free on [mkvtoolnix.download](https://mkvtoolnix.download).
+
+## Library
+
+- **Days in the trash**: 7, 30 (the default) or 90. How long a file sent to the S.O.K trash by a fix of the [library check](/guide/library) or a better version stays there, so it can be put back.
+- **Check the library at launch**: when the last check is over a week old. Off by default: S.O.K checks only when you ask, from the [Library](/guide/library).
+
+## Music
+
+- **Replace an MP3 with a FLAC**: an album in FLAC replaces the same album in MP3, once you click **Replace**. Off by default: both stay.
+- **Find suspect FLAC**: reads the sound of the lossless tracks and flags the ones likely made from a compressed file. On by default.
+- **Write the information into the tracks**, and **Replace the information already there**: see [Music → Tags and cover](/guide/music-books-games#tags-and-cover). Off by default, and not with hard links.
+
+## Books
+
+- **Write the series into the files**, and **Replace the information already there**: see [Books → Comics and manga](/guide/music-books-games#comics-and-manga). Off by default, and not with hard links.
 
 ## Input formats
 

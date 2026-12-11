@@ -98,7 +98,7 @@ const cube = '<svg width="22" height="22" viewBox="0 0 512 508" fill="none" stro
             {(items as string[][]).map(([b, small, href]) => <li><a class={resLink} href={href}><b class="block font-medium text-[15.5px] text-ink group-hover:text-accent-text">{b}</b><small class="block mt-px text-[13px] text-faint">{small}</small></a></li>)}
           </ul></div>
         ))}
-        <div class="hidden wide:block"><h4 class={h4}>Opale</h4><p class="text-muted text-[14.5px]">{text.res.team}</p><span class="block mt-2.5 font-mono text-xs text-faint">{text.res.teamSoon}</span></div>
+        <div class="hidden wide:block"><h4 class={h4}>Opale</h4><p class="text-muted text-[14.5px]">{text.res.team}</p><a class="inline-block mt-2.5 font-mono text-xs text-faint hover:text-accent-text" href="https://opalehq.dev">opalehq.dev</a></div>
       </div>
     </div>
   </div>

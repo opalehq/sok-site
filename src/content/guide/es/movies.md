@@ -51,3 +51,13 @@ Películas/
 └── Matrix (1999).mkv
 ```
 Puede cambiar el formato en [Ajustes → Nombres de archivo](/es/guide/settings#nombres-de-archivo), por ejemplo para añadir la calidad con `{quality}`. Los subtítulos siguen a su película (vea [Ajustes → Comportamiento](/es/guide/settings#comportamiento)).
+
+## Ya en su biblioteca
+
+Antes de ordenar, S.O.K mira si su biblioteca ya tiene la película: el mismo archivo, o la misma película en su carpeta. Compara entonces solo lo que lee con seguridad: la **resolución**, luego el **códec** y el HDR, luego la **fuente** (WEB, Blu-ray, Remux). El tamaño nunca decide por sí solo. La calidad del archivo antiguo viene de su nombre, de su nombre original en el Historial, o del propio archivo cuando [MKVToolNix](/es/guide/settings#herramientas) está presente.
+
+- **Mejor versión**: el archivo nuevo es mejor. La línea dice *por reemplazar*; haga clic en **Reemplazar** en la escena. Al ordenar, el archivo antiguo va a la papelera de S.O.K, en el mismo disco, y sus subtítulos en un idioma que el nuevo no tiene se conservan.
+- **Ya en tu biblioteca**: su copia es igual o mejor. El archivo nuevo se queda donde está; **Reemplazar igualmente** lo ordena de todos modos.
+- **Calidad desconocida**: S.O.K no puede leer la calidad del archivo antiguo, así que se lo pregunta: **Reemplazar** o **Quedarme con la antigua**.
+
+La escena muestra los dos archivos lado a lado, criterio por criterio, y dónde se leyó cada calidad. La papelera se vacía a los 30 días por defecto (vea [Ajustes → Biblioteca](/es/guide/settings#biblioteca)); hasta entonces, deshacer el orden desde el [Historial](/es/guide/history) devuelve el archivo antiguo.

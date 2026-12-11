@@ -137,18 +137,53 @@ S.O.K Server peut faire tout cela tout seul. Dans **Réglages → Tri automatiqu
 
 Tout ce qu'il range est dans l'**Historique**, marqué comme rangé par le tri automatique, et s'annule comme le reste.
 
+## Déjà dans votre bibliothèque
+
+Comme l'app, S.O.K Server compare un film ou un épisode que votre bibliothèque a déjà avec le nouveau, et ne le remplace que par une version sûrement meilleure, quand vous cliquez sur **Remplacer** (voir [Films → Déjà dans votre bibliothèque](/fr/guide/movies#déjà-dans-votre-bibliothèque)). L'ancienne copie va dans la corbeille de S.O.K, sur le même disque. Avec **Remplacer une meilleure version sans demander** activé, dans **Réglages → Tri automatique**, le tri automatique la remplace tout seul quand c'est sûr ; dans le doute, il attend **Remplacer**. Désactivé par défaut.
+
+## Seedbox
+
+S.O.K Server peut récupérer ce qui est terminé sur votre seedbox, puis le ranger comme le reste. Dans **Réglages → Seedbox**, activez **Rapatrier depuis une seedbox**, puis donnez :
+
+- le **Protocole** : **SFTP**, **FTPS** ou **FTP**. En FTP, votre mot de passe circule en clair sur le réseau : si votre seedbox propose FTPS, choisissez-le, c'est le même FTP, chiffré ;
+- l'**Adresse**, le **Port**, l'**Utilisateur** et son **Mot de passe** (ou une **Clé SSH** en SFTP, collée sans phrase secrète). Ils sont enregistrés chiffrés ;
+- le **Dossier sur la seedbox** à regarder, et l'**Arrivée sur le serveur** : ce dossier devient une source. Mettez-le sur le disque de votre bibliothèque : le rangement est alors un simple déplacement ;
+- le **Débit maximum** (vide : sans limite) et la fréquence du **Regarder toutes les** (5 minutes par défaut).
+
+**Tester la connexion** vérifie le tout et dit ce que contient la seedbox. En SFTP, la clé de la seedbox est approuvée la première fois ; si elle change ensuite, le serveur s'arrête jusqu'à ce que vous cliquiez sur **Faire confiance à la nouvelle clé**.
+
+Un fichier est pris une fois que sa taille ne bouge plus d'un passage au suivant, et un album ou une saison arrive entier, quand tous ses fichiers sont là. Les fichiers **restent sur la seedbox**, pour que vous puissiez continuer à les partager. Un transfert coupé en route reprend au passage suivant, et le serveur vérifie la place libre avant chaque fichier. La page Analyse suit les transferts. Avec le tri automatique désactivé, ce qui arrive attend dans son dossier votre prochain **Analyser**.
+
+## Vérification de la bibliothèque
+
+La touche **Bibliothèque**, dans l'en-tête, vérifie vos dossiers de destination comme le fait l'app : épisodes, pistes et tomes manquants, doublons, noms à corriger, dossiers vides, FLAC suspects (voir [Vérification de la bibliothèque](/fr/guide/library)). **Vérifier maintenant** la lance ; rien ne bouge avant **Corriger**, et chaque correction va dans l'Historique. Dans **Réglages → Bibliothèque**, **Vérifier la bibliothèque chaque semaine** la lance la nuit, une semaine après la dernière vérification, quand rien d'autre ne tourne (activé par défaut), et **Jours qu'un fichier reste dans la corbeille** va de 1 à 365 (30 par défaut).
+
 ## Notifications
 
-Après chaque rangement, à la main ou automatique, S.O.K Server peut prévenir vos autres applications. Réglez-les dans **Réglages → Notifications** : cliquez sur une ligne, remplissez-la, **Enregistrer**, puis **Tester** :
+S.O.K Server vous prévient, vous et vos autres applications, de ce qui se passe. Réglez cela dans **Réglages → Notifications** : cliquez sur une ligne, remplissez-la, **Enregistrer**, puis **Tester** :
 
 | Cible | Ce qu'il faut donner | Ce qu'elle fait |
 | --- | --- | --- |
-| **Discord** | L'adresse d'un webhook d'un salon (paramètres du salon → Intégrations → Webhooks) | Publie les fichiers renommés |
-| **Jellyfin** | Son adresse (`http://jellyfin:8096`) et une clé d'API (Tableau de bord → Clés API) | Actualise les bibliothèques |
-| **Plex** | Son adresse (`http://plex:32400`) et votre jeton Plex | Actualise les bibliothèques |
-| **Webhook** | N'importe quelle adresse | Envoie le rangement en JSON (Home Assistant, n8n…) |
+| **Discord** | L'adresse d'un webhook d'un salon (paramètres du salon → Intégrations → Webhooks) | Un message dans le salon |
+| **ntfy** | Le serveur (`ntfy.sh` ou le vôtre), un sujet difficile à deviner, et un jeton si besoin | Une notification sur votre téléphone |
+| **Gotify** | Son adresse et le jeton d'une application (Apps → Créer une application) | Une notification de votre serveur Gotify |
+| **Telegram** | Le jeton d'un bot créé avec @BotFather ; écrivez-lui une fois, puis **Trouver ma discussion** | Un message de votre bot |
+| **E-mail** | Votre serveur SMTP, son port et sa sécurité, l'utilisateur et le mot de passe, l'expéditeur et le destinataire | Un e-mail |
+| **Apprise** | Une adresse Apprise | Plus d'une centaine d'autres services (Pushover, Slack, Matrix, Signal…) |
+| **Jellyfin** | Son adresse (`http://jellyfin:8096`) et une clé d'API (Tableau de bord → Clés API) | Actualise les bibliothèques après chaque rangement |
+| **Plex** | Son adresse (`http://plex:32400`) et votre jeton Plex | Actualise les bibliothèques après chaque rangement |
+| **Webhook** | N'importe quelle adresse | Envoie l'événement en JSON (Home Assistant, n8n…) |
 
-Les adresses des webhooks, la clé et le jeton ne sont plus jamais affichés une fois enregistrés. Quand le tri automatique ne peut pas ranger des fichiers faute de place, Discord, le webhook et le script sont prévenus aussi.
+Les adresses, les clés, les jetons et les mots de passe sont enregistrés chiffrés, et ne sont plus jamais affichés une fois enregistrés.
+
+Chaque cible choisit ce pour quoi elle est prévenue : **Fichiers rangés**, **Tri automatique bloqué** (place manquante, renommage refusé), **Seedbox** (un problème, et le retour à la normale), **Vérification terminée**, **Meilleure version** (remplacée, ou qui attend votre choix) et **Disque presque plein**. Puis comment envoyer :
+
+- **Détail** : **Court** (une ligne) ou **Détaillé** (affiches, champs et liste des fichiers) ;
+- **Envoi** : **À chaque fois**, **Toutes les heures** ou un **Résumé du jour** à l'heure de votre choix ;
+- **Heures calmes** : les problèmes partent toujours tout de suite, le reste attend la fin des heures calmes ou le résumé ;
+- **Médias** : seulement certains types ; et pour Discord, une **Mention** pour les problèmes.
+
+L'aperçu à droite montre le message tel que la cible l'affichera. Renseignez l'**Adresse de S.O.K Server**, telle qu'elle s'ouvre de l'extérieur, pour que les messages y renvoient. **Disque presque plein** est signalé une seule fois quand un disque de vos dossiers passe sous le seuil que vous fixez (50 Go par défaut ; 0 le désactive).
 
 **Un script** peut aussi s'exécuter après chaque rangement, avec le rangement en JSON sur son entrée et `SOK_MEDIA_TYPE`, `SOK_RENAMED` et `SOK_AUTO` dans son environnement. Par sécurité, il ne se règle pas depuis la page web : placez le script dans un dossier monté et donnez son chemin dans l'`environment` du conteneur, par exemple `SOK_AFTER_RENAME=/config/after-rename.sh`.
 
@@ -156,9 +191,10 @@ Les adresses des webhooks, la clé et le jeton ne sont plus jamais affichés une
 
 Les réglages tiennent sur une seule page de blocs, et chaque modification est enregistrée tout de suite. À droite, l'aperçu en direct montre un fichier avant et après, avec le modèle de nom que vous modifiez.
 
-- **Dossiers** : vos **sources** (surveillées) et les **destinations** de chaque type ; la première d'un type est celle par défaut. Cliquez sur **Parcourir…** pour choisir un dossier du serveur.
+- **Dossiers** : vos **sources** (surveillées) et les **destinations** de chaque type ; la première d'un type est celle par défaut. **BD** est le dossier des BD et des mangas de l'onglet Livres ; vide, elles vont avec les livres. Cliquez sur **Parcourir…** pour choisir un dossier du serveur.
 - **Comportement** : le **mode de fichier** (**Lien dur**, par défaut, **Copier** ou **Déplacer**), puis les mêmes interrupteurs que dans l'app (voir [Réglages](/fr/guide/settings#comportement)), les [trois interrupteurs des vidéos](#les-vidéos-elles-mêmes), **Langue incertaine** et **Garder libre sur chaque disque** (1 Go par défaut) : avant de ranger, le serveur vérifie que les disques qui reçoivent des copies gardent cette place ; sinon rien ne bouge et il indique ce qui manque. En mode lien dur, il vérifie que les liens fonctionnent entre vos dossiers, et dit quoi changer sinon, avec une touche pour passer en **Copier**.
-- **Tri automatique** et **Notifications** : voir plus haut.
+- **Musique** et **Livres** : les mêmes interrupteurs que dans l'app : **Remplacer un MP3 par un FLAC**, **Repérer les FLAC suspects**, les tags des pistes et la série des livres (voir [Réglages → Musique](/fr/guide/settings#musique)).
+- **Seedbox**, **Tri automatique**, **Bibliothèque** et **Notifications** : voir plus haut.
 - **Noms de fichiers** : les modèles de noms, les mêmes que dans l'app (voir [Réglages → Noms de fichiers](/fr/guide/settings#noms-de-fichiers)).
 - **Sources** : les services cherchés en premier pour chaque type, et leurs clés. Contrairement à l'app, l'image n'a **aucune clé intégrée** : TMDB (films et séries) demande votre propre clé, gratuite sur [themoviedb.org](https://www.themoviedb.org/settings/api). Deezer, MusicBrainz et Open Library fonctionnent sans clé. Cliquez sur un service, collez la clé, **Enregistrer**, puis **Tester**. Les clés sont enregistrées chiffrées, et ne sont plus jamais affichées. Les clés données par des variables d'environnement, comme `API_KEY_TMDB_V4`, apparaissent comme *Définie par une variable d'environnement* et ne peuvent pas être changées depuis l'interface.
 - **Apparence** : le **thème**, **Sombre** (par défaut), **Clair** ou **Système**, gardé dans chaque navigateur, et la **langue** de l'interface et des noms de dossiers.

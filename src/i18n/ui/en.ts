@@ -149,21 +149,31 @@ const en = {
       "A live demo of S.O.K Server on the site",
       "Subtitles: their language read from their text, and those of a Subs folder renamed with their video",
       "S.O.K Server: new seasons join the series already in your library; videos converted to MKV, with their track languages and their information written in",
+      "A library check: missing episodes, tracks and volumes, duplicates, files that do not follow your names, empty folders, suspect FLAC; nothing moves before you say",
+      "Comics and manga (CBZ, CBR, CB7) with books, and book series read from the files: one folder per series, volume by volume",
+      "Sort everything ready in one go from the home screen (⇧⌘R / Ctrl+Shift+R), and your library at a glance",
+      "Music: tags and cover written into the files",
+      "A movie or an episode replaced with a better version",
+      "S.O.K Server: fetch downloads from a seedbox over SFTP, FTPS or FTP",
+      "S.O.K Server: notifications to ntfy, Gotify, Telegram, e-mail and the services of Apprise, with summaries and quiet hours",
     ],
     nextItems: [
-      "A library check: missing episodes, tracks and volumes, duplicates, files that do not follow your names, empty folders; nothing moves before you say",
-      "Comics and manga (CBZ, CBR) with books, and book series read from the files: one folder per series, volume by volume",
-      "Sort everything ready in one go from the home screen (⌘R / Ctrl+R), and your library at a glance",
-      "Music: tags and cover written into the files",
-      "S.O.K Server: fetch downloads from a seedbox over SFTP, FTP or FTPS",
-      "S.O.K Server: replace a movie or an episode with a better version",
-      "S.O.K Server: notifications to ntfy, Gotify, Telegram, e-mail and the services of Apprise",
-    ],
-    laterItems: [
       "A mobile app for S.O.K Server",
       "Missing subtitles downloaded",
       "Videos converted to 10-bit or AV1",
       "AVI files converted to MKV",
+      "Music: a better version in the same format too (a higher bit rate)",
+      "S.O.K Server: a Fret delivery sorted as soon as it arrives",
+      "A suspect FLAC marked on the History page",
+    ],
+    laterItems: [
+      "S.O.K Server: several seedboxes",
+      "Several destination folders for each type in the app, and for comics in S.O.K Server",
+      "Emby and Kodi refreshed after a sort",
+      "Audiobooks (M4B, MP3 by chapter), sorted for Audiobookshelf",
+      "The extras of movies and TV shows (behind the scenes, deleted scenes, trailers) put in the folders Plex and Jellyfin read",
+      "Lyrics of the tracks, synced (.lrc)",
+      "A command line: sok sort ~/Downloads",
     ],
   },
   guide: {
@@ -240,8 +250,7 @@ const en = {
       "releasesSub": "The notes of every version",
       "downloadAll": "Download",
       "downloadSub": "Every file, every system",
-      "team": "S.O.K is an Opale project.",
-      "teamSoon": "website coming"
+      "team": "S.O.K is an Opale project."
     },
     "sheet": {
       "featuresSmall": "5 media",
@@ -259,7 +268,7 @@ const en = {
       "nas": "On a NAS",
       "demo": "The demo",
       "license": "MIT license",
-      "credits": "© {year} Opale. Posters and details come from TMDB, TVDB, MusicBrainz, Open Library and IGDB. S.O.K is not endorsed or certified by these services."
+      "credits": "© {year} Opale. Posters and details come from TMDB, TVDB, MusicBrainz, Open Library, AniList, Comic Vine and IGDB. S.O.K is not endorsed or certified by these services."
     }
   },
   landing: {
@@ -443,7 +452,7 @@ const en = {
         ],
         [
           "Do the databases need keys?",
-          "Hardly ever. Movies, TV shows, music and books work right away: TMDB and TheTVDB have a built-in key, and MusicBrainz, Deezer and Open Library need none. Only games need a free key (IGDB or RAWG), and the guide shows where to get it."
+          "Hardly ever. Movies, TV shows, music and books work right away: TMDB and TheTVDB have a built-in key, and MusicBrainz, Deezer and Open Library need none. Only games and comics need a free key (IGDB or RAWG, Comic Vine), and the guide shows where to get it."
         ],
         [
           "What if it does not recognize a file?",

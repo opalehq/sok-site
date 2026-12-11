@@ -48,7 +48,7 @@ In alto nella finestra c'è la navigazione:
 
 - il cubo **S.O.K** riporta alla pagina iniziale;
 - **Film**, **Serie TV**, **Musica**, **Libri** e **Giochi** aprono la pagina di ciascun tipo. Un piccolo numero accanto a una pagina indica quanti file ha da sistemare;
-- a destra, l'orologio apre la [Cronologia](/it/guide/history) e l'ingranaggio le [Impostazioni](/it/guide/settings).
+- a destra, gli scaffali aprono la [Libreria](/it/guide/library), l'orologio la [Cronologia](/it/guide/history) e l'ingranaggio le [Impostazioni](/it/guide/settings).
 
 Su Mac anche il menu **Vista** apre le pagine: <kbd>Cmd</kbd>+<kbd>1</kbd> per la pagina iniziale, da <kbd>Cmd</kbd>+<kbd>2</kbd> a <kbd>Cmd</kbd>+<kbd>6</kbd> per i cinque tipi, <kbd>Cmd</kbd>+<kbd>Y</kbd> per la Cronologia.
 
@@ -62,7 +62,15 @@ S.O.K ordina i file per tipo e manda ciascuno alla sua pagina, che li cerca subi
 
 Di alcuni file S.O.K può solo supporre il tipo, come un'immagine disco (un gioco o un video?) o un video in mezzo a episodi (un extra?). Sono elencati sotto i tipi, con il motivo: scelga il loro tipo e clicchi su **Aggiungi**.
 
-A destra, **I tuoi dischi** mostra lo spazio usato e libero su ogni disco del Suo computer. Una fascia ricorda il Suo ultimo riordino, con **Annulla questo riordino**.
+A destra, **La tua libreria** conta ciò che contengono le Sue cartelle di destinazione e dice come è andata l'ultima verifica; **Vedi** apre la [Libreria](/it/guide/library). **I tuoi dischi** mostra lo spazio usato e libero su ogni disco del Suo computer. Una fascia ricorda il Suo ultimo riordino, con **Annulla questo riordino**.
+
+### Riordina tutto
+
+Quando i Suoi file sono riconosciuti, **Riordina tutto** sistema in una volta tutto ciò che è Pronto, in ogni pagina. La scorciatoia funziona da qualsiasi pagina: <kbd>Shift</kbd>+<kbd>Cmd</kbd>+<kbd>R</kbd> su Mac, <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>R</kbd> su Windows e Linux.
+
+La pagina iniziale elenca prima ciò che verrà sistemato, tipo per tipo: ognuno va nella cartella di destinazione del suo tipo, e **I tuoi dischi** mostra lo spazio che resterà a ogni disco. Nulla si sposta prima di **Riordina**. Vengono sistemati solo i file Pronti: quelli che aspettano la Sua risposta restano dove sono, e anche un tipo senza cartella di destinazione resta.
+
+Il riordino procede tipo per tipo, e nel frattempo può andare in un'altra pagina. Alla fine, ogni tipo è un riordino a sé nella [Cronologia](/it/guide/history), che si può annullare da solo; **Vedi cosa aspetta** apre ciò che ha ancora bisogno di Lei.
 
 ## Il Suo primo riordino
 
@@ -82,6 +90,7 @@ Non c'è conferma: può fermare il riordino con **Ferma** e annullarlo. Alla fin
 - [Serie TV](/it/guide/tv-shows): serie, stagioni ed episodi
 - [Film](/it/guide/movies): rinominare in una volta un'intera cartella di film
 - [Musica, libri e giochi](/it/guide/music-books-games)
+- [Verifica della libreria](/it/guide/library): episodi mancanti, duplicati, nomi da correggere
 - [Cronologia e annullamento](/it/guide/history): rimettere a posto i file rinominati
 - [Impostazioni](/it/guide/settings): destinazioni, nomi dei file, fonti, tema e lingua
 - [FAQ e risoluzione dei problemi](/it/guide/faq)

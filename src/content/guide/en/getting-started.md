@@ -48,7 +48,7 @@ At the top of the window, the navigation:
 
 - the **S.O.K** cube goes back to the home page;
 - **Movies**, **TV Shows**, **Music**, **Books** and **Games** open the page of each type. A small number next to a page tells how many files it has to sort;
-- at the right, the clock opens the [History](/guide/history) and the gear the [Settings](/guide/settings).
+- at the right, the shelves open the [Library](/guide/library), the clock the [History](/guide/history) and the gear the [Settings](/guide/settings).
 
 On a Mac, the **View** menu opens the pages too: <kbd>Cmd</kbd>+<kbd>1</kbd> for the home page, <kbd>Cmd</kbd>+<kbd>2</kbd> to <kbd>Cmd</kbd>+<kbd>6</kbd> for the five types, <kbd>Cmd</kbd>+<kbd>Y</kbd> for the History.
 
@@ -62,7 +62,15 @@ S.O.K sorts the files by type and sends each one to its page, which searches the
 
 Some files have a type S.O.K can only guess, such as a disc image (a game or a video?) or a video among episodes (a bonus?). They are listed under the types, with the reason: choose their type and click **Add**.
 
-At the right, **Your disks** shows the space used and free on each disk of your computer. A band recalls your last rename, with **Undo this rename**.
+At the right, **Your library** counts what your destination folders hold and says how its last check went; **See** opens the [Library](/guide/library). **Your disks** shows the space used and free on each disk of your computer. A band recalls your last rename, with **Undo this rename**.
+
+### Sort all
+
+When your files are recognized, **Sort all** puts away everything that is Ready, on every page, in one go. The shortcut works from any page: <kbd>Shift</kbd>+<kbd>Cmd</kbd>+<kbd>R</kbd> on a Mac, <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>R</kbd> on Windows and Linux.
+
+The home page first lists what will be sorted, type by type: each goes to the destination folder of its type, and **Your disks** shows the room each disk will have left. Nothing moves before **Sort**. Only the Ready files are sorted: the ones waiting for your answer stay where they are, and a type without a destination folder stays too.
+
+The sorting goes type by type, and you can go to another page meanwhile. At the end, each type is a rename of its own in the [History](/guide/history), which can be undone on its own; **See what waits** opens what still needs you.
 
 ## Your first organization
 
@@ -82,6 +90,7 @@ There is no confirmation: you can stop the rename with **Stop**, and undo it. At
 - [TV shows](/guide/tv-shows): series, seasons and episodes
 - [Movies](/guide/movies): rename a whole folder of movies at once
 - [Music, books and games](/guide/music-books-games)
+- [Library check](/guide/library): missing episodes, duplicates, names to fix
 - [History and undo](/guide/history): put renamed files back
 - [Settings](/guide/settings): destinations, file names, sources, theme and language
 - [FAQ and troubleshooting](/guide/faq)

@@ -4,15 +4,15 @@ description: Ziele, Dateinamen, Quellen und API-Schlüssel, Design, Sprache, Ver
 order: 5
 ---
 
-Klicken Sie oben rechts im Fenster auf das Zahnrad. Die Einstellungen sind eine einzige Seite mit Abschnitten: **Ziele**, **Dateinamen**, **Quellen**, **Erscheinungsbild**, **Verhalten**, **Eingabeformate** und **Über**. Jede Änderung wird sofort gespeichert: Es gibt keine Taste *Speichern*.
+Klicken Sie oben rechts im Fenster auf das Zahnrad. Die Einstellungen sind eine einzige Seite mit Abschnitten: **Ziele**, **Dateinamen**, **Quellen**, **Erscheinungsbild**, **Verhalten**, **Werkzeuge**, **Bibliothek**, **Musik**, **Bücher**, **Eingabeformate** und **Über**. Jede Änderung wird sofort gespeichert: Es gibt keine Taste *Speichern*.
 
 Rechts zeigt die **Live-Vorschau** eine Beispieldatei vorher und nachher, mit dem Namensmodell, das Sie bearbeiten.
 
 ## Ziele
 
-Der Ordner jeder Ihrer Bibliotheken: **Filme**, **Serien**, **Musik**, **Bücher** und **Spiele**. Klicken Sie auf **Ändern**, um einen zu wählen.
+Der Ordner jeder Ihrer Bibliotheken: **Filme**, **Serien**, **Musik**, **Bücher**, **Comics** und **Spiele**. Klicken Sie auf **Ändern**, um einen zu wählen.
 
-Jede Seite beginnt mit ihrem Ziel; Sie können dort mit **Ordner ändern** trotzdem ein anderes wählen. Serien gehen zu den Filmen, solange sie keinen eigenen Ordner haben.
+Jede Seite beginnt mit ihrem Ziel; Sie können dort mit **Ordner ändern** trotzdem ein anderes wählen. Serien gehen zu den Filmen, solange sie keinen eigenen Ordner haben, und Comics und Manga gehen zu den Büchern, solange **Comics** leer ist.
 
 ## Dateinamen
 
@@ -23,7 +23,8 @@ Legt fest, wie Dateien umbenannt werden. Klicken Sie auf eine Zeile, um ihr Mode
 | **Filme** | `{title} ({year})` | `{title}`, `{year}`, `{quality}` |
 | **Serien** | `{title} S{season}E{episode} {episode_title}` | `{title}`, `{season}`, `{episode}`, `{episode_title}`, `{season_num}`, `{episode_num}` |
 | **Musik** | `{artist} - {album}/{track} - {title}` | `{artist}`, `{album}`, `{track}`, `{title}`, `{year}` |
-| **Bücher** | `{author} - {title} ({year})` | `{author}`, `{title}`, `{year}`, `{series}`, `{series_number}` |
+| **Bücher** | `{author}/{series}/{series_number} - {title}` | `{author}`, `{title}`, `{year}`, `{series}`, `{series_number}` |
+| **Comics** | `{series}/{series} - T{volume} - {title}` | `{series}`, `{volume}`, `{title}`, `{author}`, `{year}` |
 | **Spiele** | `{title} {tags}` | `{title}`, `{year}`, `{platform}`, `{tags}` |
 
 **Beispiele:**
@@ -32,21 +33,21 @@ Legt fest, wie Dateien umbenannt werden. Klicken Sie auf eine Zeile, um ihr Mode
 - `{title} ({year}) [{quality}]` ergibt `Inception (2010) [1080p].mkv`
 - `{artist}/{year} - {album}/{track}. {title}` ergibt `Daft Punk/2001 - Discovery/01. One More Time.mp3`
 
-Im Musikformat erstellt jeder `/` einen Ordner. Ein Wert, den eine Datei nicht hat, entfällt mit dem, was ihn umgibt: Ohne Jahr ergibt `{title} ({year})` nur `Titel`. `{season_num}` und `{episode_num}` werden nicht mit Nullen aufgefüllt (`1` statt `01`). `{series}` und `{series_number}` stammen aus dem ursprünglichen Namen des Buchs (`Autor - [Dune 2] - Titel`). `{tags}` sind die Tags des ursprünglichen Namens des Spiels, etwa `(USA) (Rev 1)`.
+In den Formaten für Musik, Bücher und Comics erstellt jeder `/` einen Ordner. Ein Wert, den eine Datei nicht hat, entfällt mit dem, was ihn umgibt: Ohne Jahr ergibt `{title} ({year})` nur `Titel`. `{season_num}` und `{episode_num}` werden nicht mit Nullen aufgefüllt (`1` statt `01`). `{series}` und `{series_number}` stammen aus dem Namen des Buchs oder aus der Datei selbst (siehe [Bücher → Reihen](/de/guide/music-books-games#reihen)). **Ablage** wählt zwischen **Nach Reihe**, dem Format oben (Standard einer neuen Installation), und **Nach Autor**, `{author} - {title} ({year})` in einem eigenen Ordner. `{tags}` sind die Tags des ursprünglichen Namens des Spiels, etwa `(USA) (Rev 1)`.
 
 Zeichen, die Windows in Dateinamen verbietet (`< > : " / \ | ? *`), werden entfernt.
 
 ## Quellen
 
-Die Online-Datenbanken, die S.O.K durchsucht, nach Medientyp (Filme und Serien, Musik, Bücher, Spiele, Poster und Cover).
+Die Online-Datenbanken, die S.O.K durchsucht, nach Medientyp (Filme und Serien, Musik, Bücher, Comics und Manga, Spiele, Poster und Cover).
 
 Bei einem Typ mit mehreren Diensten listet die erste Zeile, **Zuerst gesucht**, diese auf: Klicken Sie auf einen, um ihn zuerst zu durchsuchen. Danach hat jeder Dienst eine Zeile mit seinem Zustand:
 
 | Zustand | Dienste | Was Sie tun müssen |
 | --- | --- | --- |
 | **Integrierter Schlüssel** | TMDB, TVDB, Fanart.tv | Nichts. Ein Schlüssel ist dabei; Sie können trotzdem Ihren eigenen eingeben. |
-| **Kostenlos** | Deezer, MusicBrainz, Google Books, Open Library | Nichts. |
-| **Einzurichten** | OMDb, Last.fm, RAWG | Fügen Sie einen kostenlosen persönlichen Schlüssel hinzu (siehe unten). Der Zustand lautet dann **Dein Schlüssel**. |
+| **Kostenlos** | Deezer, MusicBrainz, Google Books, Open Library, AniList | Nichts. |
+| **Einzurichten** | OMDb, Last.fm, Comic Vine, RAWG | Fügen Sie einen kostenlosen persönlichen Schlüssel hinzu (siehe unten). Der Zustand lautet dann **Dein Schlüssel**. |
 | **Nicht verbunden** | Spotify, IGDB | Verbinden Sie ein Konto (siehe unten). Der Zustand lautet dann **Verbunden**. |
 
 Der Zustand erscheint in der Warnfarbe, wenn der zuerst gesuchte Dienst noch seinen Schlüssel braucht.
@@ -88,6 +89,25 @@ Mit **Untertitel mit den Videos verschieben** folgt eine Untertiteldatei (`.srt`
 Nennt der Name keine Sprache, liest S.O.K den Text der Untertitel und fügt ihre Sprache hinzu, nur wenn es sich sicher ist: `Film.srt` auf Deutsch wird zu `Dune (2021).de.srt`.
 
 Auch die Untertitel eines Ordners **`Subs`** (oder `Subtitles`) neben dem Video folgen ihm: die aus `Subs/<Name der Folge>/` für eine Folge, die direkt in `Subs/` für einen Film allein in seinem Ordner. Sie werden nach ihrer Sprache benannt, `2_English.srt` wird zu `Dune (2021).en.srt`, und nummeriert, wenn zwei dieselbe haben (`Dune (2021).en.2.srt`).
+
+## Werkzeuge
+
+**MKVToolNix** liest die Auflösung und den Codec eines Videos, dessen Name nichts sagt, um zwei Versionen eines Films oder einer Folge zu vergleichen (siehe [Filme → Schon in Ihrer Bibliothek](/de/guide/movies#schon-in-ihrer-bibliothek)). S.O.K sucht es von selbst; wird es nicht gefunden, klicken Sie auf **mkvmerge wählen**. Ohne es wird die Qualität nur aus dem Dateinamen gelesen. Es ist kostenlos auf [mkvtoolnix.download](https://mkvtoolnix.download).
+
+## Bibliothek
+
+- **Tage im Papierkorb**: 7, 30 (Standard) oder 90. Wie lange eine Datei, die eine Korrektur der [Bibliotheksprüfung](/de/guide/library) oder eine bessere Version in den S.O.K-Papierkorb geschickt hat, dort bleibt, damit sie zurückgelegt werden kann.
+- **Bibliothek beim Start prüfen**: wenn die letzte Prüfung über eine Woche her ist. Standardmäßig aus: S.O.K prüft nur auf Ihren Wunsch, in der [Bibliothek](/de/guide/library).
+
+## Musik
+
+- **Ein MP3 durch ein FLAC ersetzen**: Ein Album in FLAC ersetzt dasselbe Album in MP3, sobald Sie auf **Ersetzen** klicken. Standardmäßig aus: Beide bleiben.
+- **Verdächtige FLAC erkennen**: liest den Klang der verlustfreien Titel und markiert die, die wahrscheinlich aus einer komprimierten Datei entstanden sind. Standardmäßig an.
+- **Infos in die Titel schreiben** und **Vorhandene Infos ersetzen**: siehe [Musik → Tags und Cover](/de/guide/music-books-games#tags-und-cover). Standardmäßig aus, und nicht mit Hardlinks.
+
+## Bücher
+
+- **Die Reihe in die Dateien schreiben** und **Vorhandene Infos ersetzen**: siehe [Bücher → Comics und Manga](/de/guide/music-books-games#comics-und-manga). Standardmäßig aus, und nicht mit Hardlinks.
 
 ## Eingabeformate
 

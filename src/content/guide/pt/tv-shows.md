@@ -58,3 +58,7 @@ Séries/
 A palavra *Temporada* segue o idioma da app (*Season*, *Saison*…). Quando a série já tem pastas de temporada na sua pasta, uma temporada nova recebe o mesmo estilo: `Temporada 05` ao lado de `Temporada 01`.
 
 Pode mudar o formato dos nomes em [Definições → Nomes de ficheiros](/pt/guide/settings#nomes-de-ficheiros). Cada arrumação aparece na página [Histórico](/pt/guide/history).
+
+## Episódios já na sua biblioteca
+
+Tal como nos filmes, o S.O.K compara um episódio que a sua biblioteca já tem com o novo e só o substitui por uma melhor versão, depois de clicar em **Substituir** (consulte [Filmes → Já na sua biblioteca](/pt/guide/movies#já-na-sua-biblioteca)). Um pacote de temporada é avaliado episódio a episódio: a linha diz, por exemplo, *2 novos · 1 já existe*, e **Substituir** arruma os episódios novos e melhores e deixa os outros.

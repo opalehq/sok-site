@@ -48,7 +48,7 @@ En haut de la fenêtre, la navigation :
 
 - le cube **S.O.K** ramène à l'accueil ;
 - **Films**, **Séries**, **Musique**, **Livres** et **Jeux** ouvrent la page de chaque type. Un petit nombre à côté d'une page indique combien de fichiers elle a à ranger ;
-- à droite, l'horloge ouvre l'[Historique](/fr/guide/history) et la roue dentée les [Réglages](/fr/guide/settings).
+- à droite, les étagères ouvrent la [Bibliothèque](/fr/guide/library), l'horloge l'[Historique](/fr/guide/history) et la roue dentée les [Réglages](/fr/guide/settings).
 
 Sur Mac, le menu **Présentation** ouvre aussi les pages : <kbd>Cmd</kbd>+<kbd>1</kbd> pour l'accueil, <kbd>Cmd</kbd>+<kbd>2</kbd> à <kbd>Cmd</kbd>+<kbd>6</kbd> pour les cinq types, <kbd>Cmd</kbd>+<kbd>Y</kbd> pour l'Historique.
 
@@ -62,7 +62,15 @@ S.O.K trie les fichiers par type et envoie chacun vers sa page, qui les cherche 
 
 Certains fichiers ont un type que S.O.K ne peut que supposer, comme une image disque (un jeu ou une vidéo ?) ou une vidéo au milieu d'épisodes (un bonus ?). Ils sont listés sous les types, avec la raison : choisissez leur type et cliquez sur **Ajouter**.
 
-À droite, **Tes disques** montre l'espace utilisé et libre sur chaque disque de votre ordinateur. Un bandeau rappelle votre dernier rangement, avec **Annuler ce rangement**.
+À droite, **Ta bibliothèque** compte ce que contiennent vos dossiers de destination et dit comment s'est passée sa dernière vérification ; **Voir** ouvre la [Bibliothèque](/fr/guide/library). **Tes disques** montre l'espace utilisé et libre sur chaque disque de votre ordinateur. Un bandeau rappelle votre dernier rangement, avec **Annuler ce rangement**.
+
+### Tout ranger
+
+Quand vos fichiers sont reconnus, **Tout ranger** range tout ce qui est prêt, sur toutes les pages, d'un coup. Le raccourci fonctionne depuis n'importe quelle page : <kbd>Shift</kbd>+<kbd>Cmd</kbd>+<kbd>R</kbd> sur Mac, <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>R</kbd> sur Windows et Linux.
+
+L'accueil commence par lister ce qui sera rangé, type par type : chacun va dans le dossier de destination de son type, et **Tes disques** montre la place qu'il restera sur chaque disque. Rien ne bouge avant **Ranger**. Seuls les fichiers prêts sont rangés : ceux qui attendent votre réponse restent où ils sont, et un type sans dossier de destination reste aussi.
+
+Le rangement se fait type par type, et vous pouvez aller sur une autre page en attendant. À la fin, chaque type est un rangement à part dans l'[Historique](/fr/guide/history), qui peut s'annuler seul ; **Voir ce qui attend** ouvre ce qui a encore besoin de vous.
 
 ## Votre premier rangement
 
@@ -82,6 +90,7 @@ Il n'y a pas de confirmation : vous pouvez arrêter le rangement avec **Arrêter
 - [Séries](/fr/guide/tv-shows) : séries, saisons et épisodes
 - [Films](/fr/guide/movies) : renommer tout un dossier de films d'un coup
 - [Musique, livres et jeux](/fr/guide/music-books-games)
+- [Vérification de la bibliothèque](/fr/guide/library) : épisodes manquants, doublons, noms à corriger
 - [Historique et annulation](/fr/guide/history) : remettre en place des fichiers renommés
 - [Réglages](/fr/guide/settings) : destinations, noms de fichiers, sources, thème et langue
 - [FAQ et dépannage](/fr/guide/faq)

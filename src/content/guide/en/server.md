@@ -137,18 +137,53 @@ S.O.K Server can do all of this on its own. In **Settings → Automatic sorting*
 
 Everything it puts away is in the **History**, marked as made by the automatic sorting, and can be undone like the rest.
 
+## Already in your library
+
+As in the app, S.O.K Server compares a movie or an episode your library already has with the new one, and replaces it only with a surely better version, once you click **Replace** (see [Movies → Already in your library](/guide/movies#already-in-your-library)). The old copy goes to the S.O.K trash, on the same disk. With **Replace a better version without asking** on, in **Settings → Automatic sorting**, the automatic sorting replaces it on its own when that is sure; when in doubt, it waits for **Replace**. Off by default.
+
+## Seedbox
+
+S.O.K Server can fetch what is finished on your seedbox, then sort it like the rest. In **Settings → Seedbox**, turn on **Fetch from a seedbox**, then give:
+
+- the **Protocol**: **SFTP**, **FTPS** or **FTP**. In FTP your password travels in clear on the network: if your seedbox offers FTPS, choose it, it is the same FTP, encrypted;
+- the **Address**, the **Port**, the **User** and its **Password** (or an **SSH key** in SFTP, pasted without a passphrase). They are stored encrypted;
+- the **Folder on the seedbox** to look at, and the **Arrival on the server**: this folder becomes a source. Put it on the disk of your library: sorting is then a simple move;
+- the **Maximum rate** (empty: no limit) and how often to **Look every** (5 minutes by default).
+
+**Test the connection** checks it all and says what the seedbox holds. In SFTP, the key of the seedbox is trusted the first time; if it changes later, the server stops until you click **Trust the new key**.
+
+A file is taken once its size no longer moves from one pass to the next, and an album or a season arrives whole, once all its files are there. The files **stay on the seedbox**, so you can keep sharing them. A transfer cut halfway resumes at the next pass, and the server checks the free room before each file. The Analysis page follows the transfers. With the automatic sorting off, what arrives waits in its folder for your next **Analyze**.
+
+## Library check
+
+The **Library** key, in the header, checks your destination folders as the app does: missing episodes, tracks and volumes, duplicates, names to fix, empty folders, suspect FLAC (see [Library check](/guide/library)). **Check now** runs it; nothing moves before **Fix**, and each fix goes to the History. In **Settings → Library**, **Check the library each week** runs it at night, a week after the last check, when nothing else runs (on by default), and **Days a file stays in the trash** goes from 1 to 365 (30 by default).
+
 ## Notifications
 
-After each rename, by hand or automatic, S.O.K Server can tell your other apps. Set them in **Settings → Notifications**: click a line, fill it in, **Save**, then **Test**:
+S.O.K Server tells you, and your other apps, what happens. Set it in **Settings → Notifications**: click a line, fill it in, **Save**, then **Test**:
 
 | Target | What to give | What it does |
 | --- | --- | --- |
-| **Discord** | The address of a webhook of a channel (settings of the channel → Integrations → Webhooks) | Posts the files renamed |
-| **Jellyfin** | Its address (`http://jellyfin:8096`) and an API key (Dashboard → API Keys) | Refreshes the libraries |
-| **Plex** | Its address (`http://plex:32400`) and your Plex token | Refreshes the libraries |
-| **Webhook** | Any address | Sends the rename as JSON (Home Assistant, n8n…) |
+| **Discord** | The address of a webhook of a channel (settings of the channel → Integrations → Webhooks) | A message in the channel |
+| **ntfy** | The server (`ntfy.sh` or your own), a topic hard to guess, and a token if needed | A notification on your phone |
+| **Gotify** | Its address and the token of an app (Apps → Create application) | A notification from your Gotify server |
+| **Telegram** | The token of a bot made with @BotFather; write to it once, then **Find my chat** | A message from your bot |
+| **E-mail** | Your SMTP server, its port and security, the user and password, who it is from and to | An e-mail |
+| **Apprise** | One Apprise address | Over a hundred other services (Pushover, Slack, Matrix, Signal…) |
+| **Jellyfin** | Its address (`http://jellyfin:8096`) and an API key (Dashboard → API Keys) | Refreshes the libraries after each sorting |
+| **Plex** | Its address (`http://plex:32400`) and your Plex token | Refreshes the libraries after each sorting |
+| **Webhook** | Any address | Sends the event as JSON (Home Assistant, n8n…) |
 
-The webhook addresses, the key and the token are never shown again once saved. When the automatic sorting cannot put files away for lack of room, Discord, the webhook and the script are told too.
+The addresses, keys, tokens and passwords are stored encrypted, and never shown again once saved.
+
+Each target chooses what it is told for: **Files sorted**, **Automatic sorting blocked** (missing room, rename refused), **Seedbox** (a problem, and when it is back to normal), **Check done**, **Better version** (replaced, or waiting for your choice) and **Disk almost full**. Then how to send:
+
+- **Detail**: **Short** (one line) or **Detailed** (posters, fields and the list of the files);
+- **Send**: **Each time**, **Every hour** or a **Daily summary** at the time you choose;
+- **Quiet hours**: the problems always go at once, the rest waits for the end of the quiet hours or for the summary;
+- **Media**: only some types; and for Discord, a **Mention** for the problems.
+
+The preview at the right shows the message as the target will show it. Fill in the **Address of S.O.K Server**, as it opens from outside, so that the messages link to it. **Disk almost full** is told once when a disk of your folders goes under the threshold you set (50 GB by default; 0 turns it off).
 
 **A script** can run after each rename too, with the rename as JSON on its input and `SOK_MEDIA_TYPE`, `SOK_RENAMED` and `SOK_AUTO` in its environment. For safety, it cannot be set from the web page: put the script in a mounted folder and give its path in the `environment` of the container, for example `SOK_AFTER_RENAME=/config/after-rename.sh`.
 
@@ -156,9 +191,10 @@ The webhook addresses, the key and the token are never shown again once saved. W
 
 The settings are one page of blocks, and every change is saved right away. At the right, the live preview shows a file before and after with the name model you edit.
 
-- **Folders**: your **source folders** (watched) and the **destinations** of each type; the first one of a type is its default. Click **Browse…** to pick a folder of the server.
+- **Folders**: your **source folders** (watched) and the **destinations** of each type; the first one of a type is its default. **Comics** is the folder of the comics and manga of the Books tab; empty, they go with the books. Click **Browse…** to pick a folder of the server.
 - **Behavior**: the **file mode** (**Hard link**, the default, **Copy** or **Move**), then the same switches as in the app (see [Settings](/guide/settings#behavior)), the [three switches of the videos](#the-videos-themselves), **Unsure language** and **Keep free on each disk** (1 GB by default): before putting files away, the server checks that the disks that receive copies keep that room; if not, nothing moves and it says how much is missing. In hard link mode, it checks that the links work between your folders, and says what to change when they do not, with a key to use **Copy**.
-- **Automatic sorting** and **Notifications**: see above.
+- **Music** and **Books**: the same switches as in the app: **Replace an MP3 with a FLAC**, **Find suspect FLAC**, the tags of the tracks and the series of the books (see [Settings → Music](/guide/settings#music)).
+- **Seedbox**, **Automatic sorting**, **Library** and **Notifications**: see above.
 - **File names**: the name models, the same as in the app (see [Settings → File names](/guide/settings#file-names)).
 - **Sources**: the services searched first for each type, and their keys. Unlike the app, the image has **no built-in key**: TMDB (movies and TV shows) needs your own key, free on [themoviedb.org](https://www.themoviedb.org/settings/api). Deezer, MusicBrainz and Open Library work without one. Click a service, paste the key, **Save**, then **Test**. Keys are stored encrypted, and never shown again. Keys given by environment variables, such as `API_KEY_TMDB_V4`, show as *Set by an environment variable* and cannot be changed from the interface.
 - **Appearance**: the **theme**, **Dark** (the default), **Light** or **System**, kept in each browser, and the **language** of the interface and of the folder names.

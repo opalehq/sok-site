@@ -26,13 +26,25 @@ Musica/
     ├── 01 - One More Time.mp3
     └── 02 - Aerodynamic.mp3
 ```
+### Tag e copertina
+
+Con **Scrivi le informazioni nei brani** attivo (in [Impostazioni → Musica](/it/guide/settings#musica)), S.O.K scrive l'artista, l'artista dell'album, l'album, il titolo, i numeri di traccia e di disco, l'anno, il genere, la copertina e gli identificatori MusicBrainz dell'album trovato in ogni brano MP3, FLAC, M4A, OGG e Opus. Per impostazione predefinita riempie solo i campi vuoti; **Sostituisci le informazioni già presenti** li riscrive tutti. Un campo che il servizio non ha non viene mai cancellato, e una copertina che il brano ha già viene sempre conservata. È disattivato per impostazione predefinita, e non è possibile con i collegamenti fisici: il brano è quello del torrent, non deve cambiare.
+
+### Un album già presente
+
+Quando la Sua libreria ha già un album, S.O.K lo confronta brano per brano. Con **Sostituire un MP3 con un FLAC** attivo, un album in FLAC sostituisce gli stessi brani in MP3 quando clicca su **Sostituisci**; i vecchi brani vanno nel cestino di S.O.K. Disattivato (l'impostazione predefinita), restano entrambi.
+
+### FLAC sospetti
+
+Con **Individuare i FLAC sospetti** attivo (l'impostazione predefinita), S.O.K legge il suono di ogni file FLAC, WAV e AIFF, circa un secondo e mezzo per brano, e segnala quelli probabilmente ricavati da un file compresso (MP3, AAC…): i loro acuti sono tagliati, oppure conservano le tracce di un codificatore. Un brano così è detto *FLAC sospetto*: viene comunque sistemato, ma non sostituisce mai un MP3 da solo. La [verifica della libreria](/it/guide/library) segnala anche i FLAC sospetti già presenti nella Sua libreria.
+
 **Database:** Deezer e MusicBrainz (gratuiti), Spotify (con una connessione) e Last.fm (con una chiave personale).
 
 ## Libri
 
-**Formati supportati:** `.epub`, `.mobi`, `.azw`, `.azw3`, `.pdf`, `.djvu`, `.fb2`, `.cbz`, `.cbr`, `.lit`, `.pdb`, `.txt`, `.rtf`, `.doc`, `.docx`
+**Formati supportati:** `.epub`, `.mobi`, `.azw`, `.azw3`, `.pdf`, `.djvu`, `.fb2`, `.cbz`, `.cbr`, `.cb7`, `.lit`, `.pdb`, `.txt`, `.rtf`, `.doc`, `.docx`
 
-S.O.K legge l'autore e il titolo da nomi di file come:
+La pagina **Libri** accoglie libri, fumetti e manga insieme. S.O.K legge l'autore e il titolo da nomi di file come:
 
 - `Autore - Titolo.epub`
 - `Autore - Titolo (2023).epub`
@@ -40,15 +52,39 @@ S.O.K legge l'autore e il titolo da nomi di file come:
 
 Un libro è riconosciuto quando un risultato ha il suo titolo e il suo autore. L'anno non viene confrontato: spesso è quello della prima edizione.
 
-Ogni libro va in una cartella per l'autore, poi in una per il libro, e prende il [formato dei libri](/it/guide/settings#nomi-dei-file):
+### Serie
+
+S.O.K legge la serie di un libro e il suo numero dal nome del file, poi dal file stesso (la serie di un EPUB, il `ComicInfo.xml` di un fumetto), poi da una cartella della serie dove è già numerato. Non tira mai a indovinare: senza una serie, il libro viene sistemato da solo.
+
+In **Impostazioni → Nomi dei file**, **Ordinamento** sceglie la disposizione: **Per serie** (l'impostazione predefinita di una nuova installazione) o **Per autore**:
 
 ```text
 Libri/
 └── Frank Herbert/
-    └── Frank Herbert - Dune (1965)/
-        └── Frank Herbert - Dune (1965).epub
+    ├── Dune/
+    │   ├── 01 - Dune.epub
+    │   └── 02 - Dune Messiah.epub
+    └── The Santaroga Barrier.epub
 ```
-**Database:** Google Books e Open Library (gratuiti).
+
+**Per autore** tiene una cartella per libro, `Frank Herbert/Frank Herbert - Dune (1965)/`.
+
+### Fumetti e manga
+
+I file CBZ, CBR e CB7 sono fumetti; un PDF è un libro, a meno che Lei non indichi sulla scena **È un fumetto**. Un fumetto viene sistemato per serie e volume, con il [formato dei fumetti](/it/guide/settings#nomi-dei-file):
+
+```text
+Fumetti/
+└── One Piece/
+    ├── One Piece - T01 - Romance Dawn.cbz
+    └── One Piece - T02 - Buggy the Clown.cbz
+```
+
+I fumetti vanno con i libri, oppure in una cartella propria: **Fumetti** in [Impostazioni → Destinazioni](/it/guide/settings#destinazioni). Kavita e Jellyfin li leggono meglio così. Un fumetto che nessun servizio conosce può comunque essere sistemato dal suo stesso file, dopo che Lei ne ha verificato il titolo.
+
+Con **Scrivi la serie nei file** attivo (in [Impostazioni → Libri](/it/guide/settings#libri)), S.O.K scrive la serie e il suo numero nei fumetti CBZ e nei libri EPUB, per le app di lettura come Komga e Kavita. Non con i collegamenti fisici.
+
+**Database:** Google Books e Open Library (gratuiti) per i libri; AniList (gratuito) per i manga e Comic Vine (con una chiave gratuita) per i fumetti. Senza una chiave Comic Vine, i fumetti vengono sistemati con il loro `ComicInfo.xml` e il nome del file.
 
 ## Giochi
 

@@ -31,6 +31,7 @@ Haga clic en un orden para verlo en la escena: de dónde vino y adónde fue, la 
 - Si un orden sustituyó un archivo y *Copia de seguridad antes de renombrar* estaba activado, el archivo sustituido se devuelve.
 - Los pósters y portadas guardados por el orden se borran cuando todos sus archivos han vuelto. Las imágenes que ya estaban nunca se tocan.
 - Las carpetas creadas por el orden se borran si se quedan vacías.
+- Un archivo que una mejor versión sustituyó, o que una corrección de la [revisión de la biblioteca](/es/guide/library) envió a la papelera de S.O.K, vuelve de la papelera, mientras esta no se haya vaciado.
 
 Deshacer **nunca sustituye un archivo**. Un archivo se deja donde está, y aparece en el mensaje con el motivo, cuando:
 

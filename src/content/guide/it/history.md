@@ -31,6 +31,7 @@ Clicchi su un riordino per vederlo sulla scena: da dove veniva e dove è andato,
 - Se un riordino ha sostituito un file e *Backup prima della rinomina* era attivo, il file sostituito viene rimesso a posto.
 - Le locandine e le copertine salvate dal riordino vengono eliminate una volta tornati tutti i loro file. Le immagini che c'erano già non vengono mai toccate.
 - Le cartelle create dal riordino vengono eliminate se restano vuote.
+- Un file sostituito da una versione migliore, o messo nel cestino di S.O.K da una correzione della [verifica della libreria](/it/guide/library), torna dal cestino, finché il cestino non è stato svuotato.
 
 Un annullamento **non sostituisce mai un file**. Un file viene lasciato dov'è, ed elencato nel messaggio con il motivo, quando:
 

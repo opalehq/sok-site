@@ -31,6 +31,7 @@ Klicken Sie auf eine Sortierung, um sie auf der Bühne zu sehen: woher sie kam u
 - Hat eine Sortierung eine Datei ersetzt und war *Backup vor dem Umbenennen* aktiv, wird die ersetzte Datei zurückgelegt.
 - Die von der Sortierung gespeicherten Poster und Cover werden gelöscht, sobald alle ihre Dateien zurück sind. Bilder, die schon da waren, werden nie angerührt.
 - Die von der Sortierung erstellten Ordner werden gelöscht, wenn sie leer bleiben.
+- Eine Datei, die eine bessere Version ersetzt hat, oder eine, die eine Korrektur der [Bibliotheksprüfung](/de/guide/library) in den S.O.K-Papierkorb geschickt hat, kommt aus dem Papierkorb zurück, solange er nicht geleert wurde.
 
 Rückgängig **ersetzt nie eine Datei**. Eine Datei bleibt, wo sie ist, und steht mit dem Grund in der Meldung, wenn:
 

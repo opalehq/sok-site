@@ -4,15 +4,15 @@ description: Miejsca docelowe, nazwy plików, źródła i klucze API, motyw, ję
 order: 5
 ---
 
-Należy kliknąć koło zębate w prawym górnym rogu okna. Ustawienia mieszczą się na jednej stronie podzielonej na sekcje: **Miejsca docelowe**, **Nazwy plików**, **Źródła**, **Wygląd**, **Zachowanie**, **Formaty wejściowe** i **O aplikacji**. Każda zmiana jest zapisywana od razu: nie ma przycisku *Zapisz*.
+Należy kliknąć koło zębate w prawym górnym rogu okna. Ustawienia mieszczą się na jednej stronie podzielonej na sekcje: **Miejsca docelowe**, **Nazwy plików**, **Źródła**, **Wygląd**, **Zachowanie**, **Narzędzia**, **Biblioteka**, **Muzyka**, **Książki**, **Formaty wejściowe** i **O aplikacji**. Każda zmiana jest zapisywana od razu: nie ma przycisku *Zapisz*.
 
 Po prawej **podgląd na żywo** pokazuje przykładowy plik przed i po, z edytowanym właśnie modelem nazwy.
 
 ## Miejsca docelowe
 
-Folder każdej z bibliotek: **Filmy**, **Seriale**, **Muzyka**, **Książki** i **Gry**. Przycisk **Zmień** pozwala go wybrać.
+Folder każdej z bibliotek: **Filmy**, **Seriale**, **Muzyka**, **Książki**, **Komiksy** i **Gry**. Przycisk **Zmień** pozwala go wybrać.
 
-Każda strona zaczyna od swojego miejsca docelowego; mimo to można tam wybrać inne przyciskiem **Zmień folder**. Seriale trafiają do filmów, dopóki nie mają własnego folderu.
+Każda strona zaczyna od swojego miejsca docelowego; mimo to można tam wybrać inne przyciskiem **Zmień folder**. Seriale trafiają do filmów, dopóki nie mają własnego folderu, a komiksy i mangi trafiają do książek, dopóki **Komiksy** jest puste.
 
 ## Nazwy plików
 
@@ -23,7 +23,8 @@ Określa, jak zmieniane są nazwy plików. Kliknięcie wiersza pozwala edytować
 | **Filmy** | `{title} ({year})` | `{title}`, `{year}`, `{quality}` |
 | **Seriale** | `{title} S{season}E{episode} {episode_title}` | `{title}`, `{season}`, `{episode}`, `{episode_title}`, `{season_num}`, `{episode_num}` |
 | **Muzyka** | `{artist} - {album}/{track} - {title}` | `{artist}`, `{album}`, `{track}`, `{title}`, `{year}` |
-| **Książki** | `{author} - {title} ({year})` | `{author}`, `{title}`, `{year}`, `{series}`, `{series_number}` |
+| **Książki** | `{author}/{series}/{series_number} - {title}` | `{author}`, `{title}`, `{year}`, `{series}`, `{series_number}` |
+| **Komiksy** | `{series}/{series} - T{volume} - {title}` | `{series}`, `{volume}`, `{title}`, `{author}`, `{year}` |
 | **Gry** | `{title} {tags}` | `{title}`, `{year}`, `{platform}`, `{tags}` |
 
 **Przykłady:**
@@ -32,21 +33,21 @@ Określa, jak zmieniane są nazwy plików. Kliknięcie wiersza pozwala edytować
 - `{title} ({year}) [{quality}]` daje `Inception (2010) [1080p].mkv`
 - `{artist}/{year} - {album}/{track}. {title}` daje `Daft Punk/2001 - Discovery/01. One More Time.mp3`
 
-W formacie muzyki każdy `/` tworzy folder. Wartość, której plik nie ma, jest usuwana razem z otoczeniem: bez roku `{title} ({year})` daje `Tytuł`. `{season_num}` i `{episode_num}` nie są uzupełniane zerem (`1` zamiast `01`). `{series}` i `{series_number}` pochodzą z pierwotnej nazwy książki (`Autor - [Dune 2] - Tytuł`). `{tags}` to tagi pierwotnej nazwy gry, na przykład `(USA) (Rev 1)`.
+W formatach muzyki, książek i komiksów każdy `/` tworzy folder. Wartość, której plik nie ma, jest usuwana razem z otoczeniem: bez roku `{title} ({year})` daje `Tytuł`. `{season_num}` i `{episode_num}` nie są uzupełniane zerem (`1` zamiast `01`). `{series}` i `{series_number}` pochodzą z nazwy książki albo z samego pliku (zob. [Książki → Serie](/pl/guide/music-books-games#serie)). **Układ** wybiera między **Według serii**, formatem powyżej (domyślnie w nowej instalacji), a **Według autora**, czyli `{author} - {title} ({year})` we własnym folderze. `{tags}` to tagi pierwotnej nazwy gry, na przykład `(USA) (Rev 1)`.
 
 Znaki zabronione przez Windows w nazwach plików (`< > : " / \ | ? *`) są usuwane.
 
 ## Źródła
 
-Bazy danych online, które przeszukuje S.O.K, według typu multimediów (filmy i seriale, muzyka, książki, gry, plakaty i okładki).
+Bazy danych online, które przeszukuje S.O.K, według typu multimediów (filmy i seriale, muzyka, książki, komiksy i mangi, gry, plakaty i okładki).
 
 Dla typu z kilkoma usługami pierwszy wiersz, **Szukane najpierw**, je wymienia: kliknięcie jednej sprawia, że jest przeszukiwana jako pierwsza. Dalej każda usługa ma wiersz ze swoim stanem:
 
 | Stan | Usługi | Co należy zrobić |
 | --- | --- | --- |
 | **Wbudowany klucz** | TMDB, TVDB, Fanart.tv | Nic. Klucz jest dołączony; mimo to można podać własny. |
-| **Bezpłatne** | Deezer, MusicBrainz, Google Books, Open Library | Nic. |
-| **Do skonfigurowania** | OMDb, Last.fm, RAWG | Dodać bezpłatny klucz osobisty (zob. niżej). Stan zmienia się wtedy na **Twój klucz**. |
+| **Bezpłatne** | Deezer, MusicBrainz, Google Books, Open Library, AniList | Nic. |
+| **Do skonfigurowania** | OMDb, Last.fm, Comic Vine, RAWG | Dodać bezpłatny klucz osobisty (zob. niżej). Stan zmienia się wtedy na **Twój klucz**. |
 | **Nie połączono** | Spotify, IGDB | Połączyć konto (zob. niżej). Stan zmienia się wtedy na **Połączono**. |
 
 Stan pojawia się w kolorze ostrzeżenia, gdy usługa szukana najpierw wciąż potrzebuje klucza.
@@ -88,6 +89,25 @@ Gdy **Przenoś napisy razem z filmami** jest włączone, plik napisów (`.srt`, 
 Gdy nazwa nie podaje języka, S.O.K czyta tekst napisów i dodaje ich język, tylko gdy jest go pewny: `Film.srt` napisany po polsku staje się `Dune (2021).pl.srt`.
 
 Napisy z folderu **`Subs`** (lub `Subtitles`) obok filmu również za nim podążają: te z `Subs/<nazwa odcinka>/` dla odcinka, te bezpośrednio w `Subs/` dla filmu, który jest sam w swoim folderze. Dostają nazwę według swojego języka, `2_English.srt` staje się `Dune (2021).en.srt`, i są numerowane, gdy dwa mają ten sam (`Dune (2021).en.2.srt`).
+
+## Narzędzia
+
+**MKVToolNix** odczytuje rozdzielczość i kodek wideo, którego nazwa nic nie mówi, aby porównać dwie wersje filmu lub odcinka (zob. [Filmy → Już w bibliotece](/pl/guide/movies#już-w-bibliotece)). S.O.K szuka go sam; jeśli go nie znajdzie, należy kliknąć **Wybierz mkvmerge**. Bez niego jakość jest odczytywana tylko z nazwy pliku. Jest bezpłatny na [mkvtoolnix.download](https://mkvtoolnix.download).
+
+## Biblioteka
+
+- **Dni w koszu**: 7, 30 (domyślnie) lub 90. Jak długo plik wysłany do kosza S.O.K przez poprawkę [sprawdzania biblioteki](/pl/guide/library) albo lepszą wersję tam zostaje, aby można go było przywrócić.
+- **Sprawdzaj bibliotekę przy uruchomieniu**: gdy ostatnie sprawdzenie ma ponad tydzień. Domyślnie wyłączone: S.O.K sprawdza tylko na żądanie, z [Biblioteki](/pl/guide/library).
+
+## Muzyka
+
+- **Zastępuj MP3 plikiem FLAC**: album w FLAC zastępuje ten sam album w MP3 po kliknięciu **Zastąp**. Domyślnie wyłączone: zostają oba.
+- **Wykrywaj podejrzane FLAC**: czyta dźwięk utworów bezstratnych i oznacza te, które prawdopodobnie powstały ze skompresowanego pliku. Domyślnie włączone.
+- **Zapisuj informacje w utworach** oraz **Zastępuj istniejące informacje**: zob. [Muzyka → Tagi i okładka](/pl/guide/music-books-games#tagi-i-okładka). Domyślnie wyłączone i niemożliwe przy twardych dowiązaniach.
+
+## Książki
+
+- **Zapisuj serię w plikach** oraz **Zastępuj istniejące informacje**: zob. [Książki → Komiksy i mangi](/pl/guide/music-books-games#komiksy-i-mangi). Domyślnie wyłączone i niemożliwe przy twardych dowiązaniach.
 
 ## Formaty wejściowe
 

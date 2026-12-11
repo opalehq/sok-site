@@ -59,3 +59,7 @@ TV Shows/
 The word *Season* follows the language of the app (*Saison*, *Staffel*…). When the series already has season folders in its folder, a new season is named like them: `Season 05` next to `Season 01`.
 
 You can change the file name format in [Settings → File names](/guide/settings#file-names). Every organization is listed on the [History](/guide/history) page.
+
+## Episodes already in your library
+
+As for movies, S.O.K compares an episode your library already has with the new one and replaces it only with a better version, once you click **Replace** (see [Movies → Already in your library](/guide/movies#already-in-your-library)). A season pack is judged episode by episode: the line says, for example, *2 new · 1 already there*, and **Replace** sorts the new and better episodes and leaves the others.

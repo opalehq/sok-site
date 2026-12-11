@@ -31,6 +31,7 @@ Clique numa arrumação para a ver na cena: de onde veio e para onde foi, a tran
 - Se uma arrumação substituiu um ficheiro e *Cópia de segurança antes de renomear* estava ativa, o ficheiro substituído é reposto.
 - Os cartazes e capas guardados pela arrumação são eliminados quando todos os seus ficheiros voltaram. As imagens que já lá estavam nunca são tocadas.
 - As pastas criadas pela arrumação são eliminadas se ficarem vazias.
+- Um ficheiro que uma melhor versão substituiu, ou que uma correção da [verificação da biblioteca](/pt/guide/library) enviou para o lixo do S.O.K, volta do lixo, desde que o lixo não tenha sido esvaziado.
 
 Uma anulação **nunca substitui um ficheiro**. Um ficheiro fica onde está, e aparece na mensagem com o motivo, quando:
 

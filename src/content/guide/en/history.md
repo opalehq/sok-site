@@ -31,6 +31,7 @@ Click a rename to see it on the scene: where it came from and went to, the trans
 - If a rename replaced a file and *Backup before rename* was on, the replaced file is put back.
 - The posters and covers saved by the rename are deleted once all their files are back. Images that were already there are never touched.
 - The folders the rename created are deleted when they are left empty.
+- A file a better version replaced, or a fix of the [library check](/guide/library) sent to the S.O.K trash, comes back from the trash, as long as the trash was not emptied.
 
 An undo **never replaces a file**. A file is left where it is, and listed in the message with the reason, when:
 

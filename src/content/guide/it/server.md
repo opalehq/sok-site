@@ -137,18 +137,53 @@ S.O.K Server può fare tutto questo da solo. In **Impostazioni → Ordinamento a
 
 Tutto ciò che sistema è nella **Cronologia**, segnato come sistemato dall'ordinamento automatico, e si annulla come il resto.
 
+## Già nella Sua libreria
+
+Come nell'app, S.O.K Server confronta un film o un episodio che la Sua libreria ha già con il nuovo, e lo sostituisce solo con una versione sicuramente migliore, quando clicca su **Sostituisci** (veda [Film → Già nella Sua libreria](/it/guide/movies#già-nella-sua-libreria)). La vecchia copia va nel cestino di S.O.K, sullo stesso disco. Con **Sostituisci una versione migliore senza chiedere** attivo, in **Impostazioni → Ordinamento automatico**, l'ordinamento automatico la sostituisce da solo quando è sicuro; nel dubbio, aspetta **Sostituisci**. Disattivato per impostazione predefinita.
+
+## Seedbox
+
+S.O.K Server può recuperare ciò che è finito sulla Sua seedbox, poi sistemarlo come il resto. In **Impostazioni → Seedbox**, attivi **Recupera da una seedbox**, poi indichi:
+
+- il **Protocollo**: **SFTP**, **FTPS** o **FTP**. In FTP la Sua password viaggia in chiaro sulla rete: se la Sua seedbox offre FTPS, lo scelga, è lo stesso FTP, cifrato;
+- l'**Indirizzo**, la **Porta**, l'**Utente** e la sua **Password** (oppure una **Chiave SSH** in SFTP, incollata senza passphrase). Vengono salvati cifrati;
+- la **Cartella sulla seedbox** da guardare, e l'**Arrivo sul server**: questa cartella diventa una origine. La metta sul disco della Sua libreria: sistemare sarà allora un semplice spostamento;
+- la **Velocità massima** (vuoto: nessun limite) e ogni quanto **Controlla ogni** (5 minuti per impostazione predefinita).
+
+**Prova la connessione** verifica tutto e dice cosa contiene la seedbox. In SFTP, la chiave della seedbox viene considerata affidabile la prima volta; se in seguito cambia, il server si ferma finché non clicca su **Fidati della nuova chiave**.
+
+Un file viene preso quando la sua dimensione non cambia più da un passaggio al successivo, e un album o una stagione arriva intero, quando tutti i suoi file ci sono. I file **restano sulla seedbox**, così può continuare a condividerli. Un trasferimento interrotto a metà riprende al passaggio successivo, e il server verifica lo spazio libero prima di ogni file. La pagina Analisi segue i trasferimenti. Con l'ordinamento automatico disattivato, ciò che arriva aspetta nella sua cartella il Suo prossimo **Analizza**.
+
+## Verifica della libreria
+
+Il tasto **Libreria**, nell'intestazione, verifica le Sue cartelle di destinazione come fa l'app: episodi, tracce e volumi mancanti, duplicati, nomi da correggere, cartelle vuote, FLAC sospetti (veda [Verifica della libreria](/it/guide/library)). **Verifica ora** la avvia; nulla si sposta prima di **Correggi**, e ogni correzione va nella Cronologia. In **Impostazioni → Libreria**, **Verifica la libreria ogni settimana** la avvia di notte, una settimana dopo l'ultima verifica, quando nient'altro è in corso (attivo per impostazione predefinita), e **Giorni in cui un file resta nel cestino** va da 1 a 365 (30 per impostazione predefinita).
+
 ## Notifiche
 
-Dopo ogni riordino, manuale o automatico, S.O.K Server può avvisare le Sue altre app. Le configuri in **Impostazioni → Notifiche**: clicchi su una riga, la compili, **Salva**, poi **Testa**:
+S.O.K Server avvisa Lei, e le Sue altre app, di ciò che succede. Lo configuri in **Impostazioni → Notifiche**: clicchi su una riga, la compili, **Salva**, poi **Testa**:
 
 | Destinatario | Cosa indicare | Cosa fa |
 | --- | --- | --- |
-| **Discord** | L'indirizzo di un webhook di un canale (impostazioni del canale → Integrazioni → Webhook) | Pubblica i file rinominati |
-| **Jellyfin** | Il suo indirizzo (`http://jellyfin:8096`) e una chiave API (Dashboard → Chiavi API) | Aggiorna le librerie |
-| **Plex** | Il suo indirizzo (`http://plex:32400`) e il Suo token Plex | Aggiorna le librerie |
-| **Webhook** | Qualsiasi indirizzo | Invia il riordino in JSON (Home Assistant, n8n…) |
+| **Discord** | L'indirizzo di un webhook di un canale (impostazioni del canale → Integrazioni → Webhook) | Un messaggio nel canale |
+| **ntfy** | Il server (`ntfy.sh` o il Suo), un topic difficile da indovinare e, se serve, un token | Una notifica sul Suo telefono |
+| **Gotify** | Il suo indirizzo e il token di un'app (Apps → Create application) | Una notifica dal Suo server Gotify |
+| **Telegram** | Il token di un bot creato con @BotFather; gli scriva una volta, poi **Trova la mia chat** | Un messaggio dal Suo bot |
+| **E-mail** | Il Suo server SMTP, la sua porta e la sua sicurezza, l'utente e la password, da chi e a chi | Un'e-mail |
+| **Apprise** | Un indirizzo Apprise | Oltre un centinaio di altri servizi (Pushover, Slack, Matrix, Signal…) |
+| **Jellyfin** | Il suo indirizzo (`http://jellyfin:8096`) e una chiave API (Dashboard → Chiavi API) | Aggiorna le librerie dopo ogni ordinamento |
+| **Plex** | Il suo indirizzo (`http://plex:32400`) e il Suo token Plex | Aggiorna le librerie dopo ogni ordinamento |
+| **Webhook** | Qualsiasi indirizzo | Invia l'evento in JSON (Home Assistant, n8n…) |
 
-Gli indirizzi dei webhook, la chiave e il token non vengono più mostrati una volta salvati. Quando l'ordinamento automatico non riesce a sistemare dei file per mancanza di spazio, vengono avvisati anche Discord, il webhook e lo script.
+Gli indirizzi, le chiavi, i token e le password vengono salvati cifrati e non vengono più mostrati una volta salvati.
+
+Ogni destinatario sceglie per cosa viene avvisato: **File ordinati**, **Ordinamento automatico bloccato** (spazio mancante, rinomina rifiutata), **Seedbox** (un problema, e quando torna alla normalità), **Controllo finito**, **Versione migliore** (sostituita, o in attesa della Sua scelta) e **Disco quasi pieno**. Poi come inviare:
+
+- **Dettaglio**: **Breve** (una riga) o **Dettagliato** (locandine, campi e l'elenco dei file);
+- **Invio**: **Ogni volta**, **Ogni ora** o un **Riepilogo del giorno** all'ora che sceglie;
+- **Ore tranquille**: i problemi partono sempre subito, il resto aspetta la fine delle ore tranquille o il riepilogo;
+- **Media**: solo alcuni tipi; e per Discord, l'opzione **Menziona** per i problemi.
+
+L'anteprima a destra mostra il messaggio come lo mostrerà il destinatario. Compili l'**Indirizzo di S.O.K Server**, come si apre dall'esterno, perché i messaggi rimandino a esso. **Disco quasi pieno** viene segnalato una volta quando un disco delle Sue cartelle scende sotto la soglia che ha impostato (50 GB per impostazione predefinita; 0 lo disattiva).
 
 **Uno script** può essere eseguito anche dopo ogni riordino, con il riordino in JSON sul suo input e `SOK_MEDIA_TYPE`, `SOK_RENAMED` e `SOK_AUTO` nel suo ambiente. Per sicurezza, non si imposta dalla pagina web: metta lo script in una cartella montata e ne indichi il percorso nell'`environment` del container, per esempio `SOK_AFTER_RENAME=/config/after-rename.sh`.
 
@@ -156,9 +191,10 @@ Gli indirizzi dei webhook, la chiave e il token non vengono più mostrati una vo
 
 Le impostazioni stanno in un'unica pagina di blocchi, e ogni modifica viene salvata subito. A destra, l'anteprima dal vivo mostra un file prima e dopo, con il modello di nome che sta modificando.
 
-- **Cartelle**: le Sue **origini** (monitorate) e le **destinazioni** di ogni tipo; la prima di un tipo è quella predefinita. Clicchi su **Sfoglia…** per scegliere una cartella del server.
+- **Cartelle**: le Sue **origini** (monitorate) e le **destinazioni** di ogni tipo; la prima di un tipo è quella predefinita. **Fumetti** è la cartella dei fumetti e dei manga della scheda Libri; vuota, vanno con i libri. Clicchi su **Sfoglia…** per scegliere una cartella del server.
 - **Comportamento**: la **modalità file** (**Collegamento fisico**, predefinito, **Copia** o **Sposta**), poi gli stessi interruttori dell'app (veda [Impostazioni](/it/guide/settings#comportamento)), i [tre interruttori dei video](#i-video-stessi), **Lingua incerta** e **Lascia libero su ogni disco** (1 GB per impostazione predefinita): prima di sistemare, il server verifica che i dischi che ricevono copie conservino quello spazio; altrimenti non si sposta nulla e indica quanto manca. In modalità collegamento fisico, verifica che i collegamenti funzionino tra le Sue cartelle e, se no, dice cosa cambiare, con un tasto per passare a **Copia**.
-- **Ordinamento automatico** e **Notifiche**: veda sopra.
+- **Musica** e **Libri**: gli stessi interruttori dell'app: **Sostituire un MP3 con un FLAC**, **Individuare i FLAC sospetti**, i tag dei brani e la serie dei libri (veda [Impostazioni → Musica](/it/guide/settings#musica)).
+- **Seedbox**, **Ordinamento automatico**, **Libreria** e **Notifiche**: veda sopra.
 - **Nomi dei file**: i modelli di nome, gli stessi dell'app (veda [Impostazioni → Nomi dei file](/it/guide/settings#nomi-dei-file)).
 - **Origini**: i servizi cercati per primi per ogni tipo, e le loro chiavi. A differenza dell'app, l'immagine **non ha alcuna chiave integrata**: TMDB (film e serie) richiede la Sua chiave, gratuita su [themoviedb.org](https://www.themoviedb.org/settings/api). Deezer, MusicBrainz e Open Library funzionano senza. Clicchi su un servizio, incolli la chiave, **Salva**, poi **Testa**. Le chiavi vengono salvate cifrate e non vengono più mostrate. Le chiavi date da variabili d'ambiente, come `API_KEY_TMDB_V4`, appaiono come *Impostata da una variabile d'ambiente* e non si possono cambiare dall'interfaccia.
 - **Aspetto**: il **tema**, **Scuro** (predefinito), **Chiaro** o **Sistema**, conservato in ogni browser, e la **lingua** dell'interfaccia e dei nomi delle cartelle.

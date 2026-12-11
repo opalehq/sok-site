@@ -59,3 +59,7 @@ Séries/
 Le mot *Saison* suit la langue de l'app (*Season*, *Staffel*…). Quand la série a déjà des dossiers de saison dans son dossier, une nouvelle saison est nommée comme eux : `Saison 05` à côté de `Saison 01`.
 
 Vous pouvez changer le format des noms dans [Réglages → Noms de fichiers](/fr/guide/settings#noms-de-fichiers). Chaque rangement est listé sur la page [Historique](/fr/guide/history).
+
+## Épisodes déjà dans votre bibliothèque
+
+Comme pour les films, S.O.K compare un épisode que votre bibliothèque a déjà avec le nouveau, et ne le remplace que par une meilleure version, quand vous cliquez sur **Remplacer** (voir [Films → Déjà dans votre bibliothèque](/fr/guide/movies#déjà-dans-votre-bibliothèque)). Un pack de saison est jugé épisode par épisode : la ligne dit par exemple *2 nouveaux · 1 déjà là*, et **Remplacer** range les épisodes nouveaux et meilleurs et laisse les autres.

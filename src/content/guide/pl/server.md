@@ -137,18 +137,53 @@ S.O.K Server może zrobić to wszystko sam. W **Ustawienia → Automatyczne sort
 
 Wszystko, co porządkuje, jest w **Historii**, oznaczone jako uporządkowane przez automatyczne sortowanie, i da się cofnąć jak reszta.
 
+## Już w bibliotece
+
+Podobnie jak w aplikacji, S.O.K Server porównuje film lub odcinek, który biblioteka już ma, z nowym i zastępuje go tylko z pewnością lepszą wersją, po kliknięciu **Zastąp** (zob. [Filmy → Już w bibliotece](/pl/guide/movies#już-w-bibliotece)). Stara kopia trafia do kosza S.O.K, na tym samym dysku. Przy włączonym **Zastępuj lepszą wersję bez pytania**, w **Ustawienia → Automatyczne sortowanie**, automatyczne sortowanie zastępuje ją samo, gdy to pewne; w razie wątpliwości czeka na **Zastąp**. Domyślnie wyłączone.
+
+## Seedbox
+
+S.O.K Server może pobrać to, co jest gotowe na Twoim seedboksie, a potem uporządkować jak resztę. W **Ustawienia → Seedbox** należy włączyć **Pobieraj z seedboksa**, a potem podać:
+
+- **Protokół**: **SFTP**, **FTPS** lub **FTP**. W FTP hasło przechodzi przez sieć jawnym tekstem: jeśli seedbox oferuje FTPS, warto go wybrać, to ten sam FTP, tylko szyfrowany;
+- **Adres**, **Port**, **Użytkownika** i jego **Hasło** (albo **Klucz SSH** w SFTP, wklejony bez frazy hasła). Są zapisywane w postaci zaszyfrowanej;
+- **Folder na seedboksie**, który ma być przeglądany, i **Miejsce na serwerze**: ten folder staje się źródłem. Najlepiej umieścić go na dysku biblioteki: porządkowanie jest wtedy zwykłym przeniesieniem;
+- **Maksymalną prędkość** (puste: bez limitu) i to, jak często **Sprawdzaj co** (domyślnie 5 minut).
+
+**Sprawdź połączenie** sprawdza wszystko i mówi, co zawiera seedbox. W SFTP klucz seedboksa jest zaufany przy pierwszym połączeniu; jeśli później się zmieni, serwer się zatrzymuje, dopóki nie klikniesz **Zaufaj nowemu kluczowi**.
+
+Plik jest brany, gdy jego rozmiar przestaje się zmieniać między jednym a drugim sprawdzeniem, a album lub sezon przychodzi w całości, gdy są wszystkie jego pliki. Pliki **zostają na seedboksie**, więc można je dalej udostępniać. Transfer przerwany w połowie wznawia się przy następnym sprawdzeniu, a serwer sprawdza wolne miejsce przed każdym plikiem. Strona Analiza śledzi transfery. Przy wyłączonym automatycznym sortowaniu to, co przychodzi, czeka w swoim folderze na następne **Analizuj**.
+
+## Sprawdzanie biblioteki
+
+Przycisk **Biblioteka** w nagłówku sprawdza Twoje foldery docelowe tak jak aplikacja: brakujące odcinki, utwory i tomy, duplikaty, nazwy do poprawy, puste foldery, podejrzane FLAC (zob. [Sprawdzanie biblioteki](/pl/guide/library)). **Sprawdź teraz** je uruchamia; nic się nie rusza przed **Popraw**, a każda poprawka trafia do Historii. W **Ustawienia → Biblioteka** opcja **Sprawdzaj bibliotekę co tydzień** uruchamia je w nocy, tydzień po ostatnim sprawdzeniu, gdy nic innego nie działa (domyślnie włączona), a **Dni, przez które plik zostaje w koszu** przyjmuje wartości od 1 do 365 (domyślnie 30).
+
 ## Powiadomienia
 
-Po każdym porządkowaniu, ręcznym lub automatycznym, S.O.K Server może powiadomić inne aplikacje. Ustawia się je w **Ustawienia → Powiadomienia**: kliknąć wiersz, wypełnić go, **Zapisz**, a potem **Testuj**:
+S.O.K Server informuje Ciebie i Twoje inne aplikacje o tym, co się dzieje. Ustawia się to w **Ustawienia → Powiadomienia**: kliknąć wiersz, wypełnić go, **Zapisz**, a potem **Testuj**:
 
 | Cel | Co podać | Co robi |
 | --- | --- | --- |
-| **Discord** | Adres webhooka kanału (ustawienia kanału → Integracje → Webhooki) | Publikuje pliki ze zmienioną nazwą |
-| **Jellyfin** | Jego adres (`http://jellyfin:8096`) i klucz API (Panel → Klucze API) | Odświeża biblioteki |
-| **Plex** | Jego adres (`http://plex:32400`) i token Plex | Odświeża biblioteki |
-| **Webhook** | Dowolny adres | Wysyła porządkowanie jako JSON (Home Assistant, n8n…) |
+| **Discord** | Adres webhooka kanału (ustawienia kanału → Integracje → Webhooki) | Wiadomość na kanale |
+| **ntfy** | Serwer (`ntfy.sh` lub własny), trudny do odgadnięcia temat i w razie potrzeby token | Powiadomienie na telefonie |
+| **Gotify** | Jego adres i token aplikacji (Apps → Create application) | Powiadomienie z Twojego serwera Gotify |
+| **Telegram** | Token bota utworzonego przez @BotFather; napisać do niego raz, a potem **Znajdź mój czat** | Wiadomość od Twojego bota |
+| **E-mail** | Serwer SMTP, jego port i zabezpieczenie, użytkownik i hasło, od kogo i do kogo | E-mail |
+| **Apprise** | Jeden adres Apprise | Ponad sto innych usług (Pushover, Slack, Matrix, Signal…) |
+| **Jellyfin** | Jego adres (`http://jellyfin:8096`) i klucz API (Panel → Klucze API) | Odświeża biblioteki po każdym sortowaniu |
+| **Plex** | Jego adres (`http://plex:32400`) i token Plex | Odświeża biblioteki po każdym sortowaniu |
+| **Webhook** | Dowolny adres | Wysyła zdarzenie jako JSON (Home Assistant, n8n…) |
 
-Adresy webhooków, klucz i token po zapisaniu nie są już nigdy wyświetlane. Gdy automatyczne sortowanie nie może uporządkować plików z braku miejsca, powiadamiani są także Discord, webhook i skrypt.
+Adresy, klucze, tokeny i hasła są zapisywane w postaci zaszyfrowanej i po zapisaniu nie są już nigdy wyświetlane.
+
+Każdy cel wybiera, o czym ma być informowany: **Posortowane pliki**, **Automatyczne sortowanie wstrzymane** (brak miejsca, zmiana nazwy odrzucona), **Seedbox** (problem i powrót do normy), **Sprawdzanie zakończone**, **Lepsza wersja** (zastąpiona albo czeka na Twój wybór) i **Dysk prawie pełny**. Potem sposób wysyłania:
+
+- **Szczegóły**: **Krótko** (jeden wiersz) albo **Szczegółowo** (plakaty, pola i lista plików);
+- **Wysyłka**: **Za każdym razem**, **Co godzinę** lub **Podsumowanie dnia** o wybranej godzinie;
+- **Godziny ciszy**: problemy zawsze są wysyłane od razu, reszta czeka do końca godzin ciszy albo do podsumowania;
+- **Media**: tylko niektóre typy; a dla Discorda **Wspomnij** przy problemach.
+
+Podgląd po prawej pokazuje wiadomość tak, jak pokaże ją cel. Należy uzupełnić **Adres S.O.K Server**, taki jak otwiera się z zewnątrz, aby wiadomości do niego prowadziły. **Dysk prawie pełny** jest zgłaszany raz, gdy dysk z Twoich folderów spadnie poniżej ustawionego progu (domyślnie 50 GB; 0 wyłącza).
 
 **Skrypt** również może uruchamiać się po każdym porządkowaniu, z porządkowaniem jako JSON na wejściu i `SOK_MEDIA_TYPE`, `SOK_RENAMED` i `SOK_AUTO` w środowisku. Ze względów bezpieczeństwa nie ustawia się go na stronie: skrypt należy umieścić w zamontowanym folderze i podać jego ścieżkę w sekcji `environment` kontenera, na przykład `SOK_AFTER_RENAME=/config/after-rename.sh`.
 
@@ -156,9 +191,10 @@ Adresy webhooków, klucz i token po zapisaniu nie są już nigdy wyświetlane. G
 
 Ustawienia mieszczą się na jednej stronie z blokami, a każda zmiana jest zapisywana od razu. Po prawej podgląd na żywo pokazuje plik przed i po, z edytowanym modelem nazwy.
 
-- **Foldery**: **źródła** (obserwowane) i **miejsca docelowe** każdego typu; pierwsze miejsce danego typu jest domyślne. **Przeglądaj…** pozwala wybrać folder serwera.
+- **Foldery**: **źródła** (obserwowane) i **miejsca docelowe** każdego typu; pierwsze miejsce danego typu jest domyślne. **Komiksy** to folder komiksów i mang z zakładki Książki; gdy jest pusty, trafiają razem z książkami. **Przeglądaj…** pozwala wybrać folder serwera.
 - **Zachowanie**: **tryb plików** (**Twarde dowiązanie**, domyślnie, **Kopiuj** lub **Przenieś**), potem te same przełączniki co w aplikacji (zob. [Ustawienia](/pl/guide/settings#zachowanie)), [trzy przełączniki plików wideo](#same-pliki-wideo), **Niepewny język** oraz **Zostaw wolne na każdym dysku** (domyślnie 1 GB): przed porządkowaniem serwer sprawdza, czy dyski, na które trafiają kopie, zachowają to miejsce; jeśli nie, nic się nie rusza, a serwer podaje, ile brakuje. W trybie twardych dowiązań sprawdza, czy dowiązania działają między folderami, a jeśli nie, mówi, co zmienić, z przyciskiem przejścia na **Kopiuj**.
-- **Automatyczne sortowanie** i **Powiadomienia**: zob. wyżej.
+- **Muzyka** i **Książki**: te same przełączniki co w aplikacji: **Zastępuj MP3 plikiem FLAC**, **Wykrywaj podejrzane FLAC**, tagi utworów i seria książek (zob. [Ustawienia → Muzyka](/pl/guide/settings#muzyka)).
+- **Seedbox**, **Automatyczne sortowanie**, **Biblioteka** i **Powiadomienia**: zob. wyżej.
 - **Nazwy plików**: modele nazw, te same co w aplikacji (zob. [Ustawienia → Nazwy plików](/pl/guide/settings#nazwy-plików)).
 - **Źródła**: usługi szukane najpierw dla każdego typu i ich klucze. W odróżnieniu od aplikacji obraz **nie ma wbudowanego klucza**: TMDB (filmy i seriale) wymaga własnego klucza, bezpłatnego na [themoviedb.org](https://www.themoviedb.org/settings/api). Deezer, MusicBrainz i Open Library działają bez klucza. Należy kliknąć usługę, wkleić klucz, **Zapisz**, a potem **Testuj**. Klucze są zapisywane w postaci zaszyfrowanej i nie są już nigdy wyświetlane. Klucze podane w zmiennych środowiskowych, na przykład `API_KEY_TMDB_V4`, są oznaczone jako *Ustawiony przez zmienną środowiskową* i nie można ich zmienić w interfejsie.
 - **Wygląd**: **motyw**, **Ciemny** (domyślny), **Jasny** lub **Systemowy**, zapamiętywany w każdej przeglądarce, oraz **język** interfejsu i nazw folderów.

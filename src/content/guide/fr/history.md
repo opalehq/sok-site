@@ -31,6 +31,7 @@ Cliquez sur un rangement pour le voir sur la scène : d'où il vient et où il e
 - Si un rangement a remplacé un fichier et que *Sauvegarder avant renommage* était activé, le fichier remplacé est remis en place.
 - Les affiches et pochettes enregistrées par le rangement sont supprimées une fois tous leurs fichiers revenus. Les images qui étaient déjà là ne sont jamais touchées.
 - Les dossiers créés par le rangement sont supprimés s'ils restent vides.
+- Un fichier qu'une meilleure version a remplacé, ou qu'une correction de la [vérification de la bibliothèque](/fr/guide/library) a envoyé à la corbeille de S.O.K, revient de la corbeille, tant qu'elle n'a pas été vidée.
 
 Une annulation **ne remplace jamais un fichier**. Un fichier est laissé où il est, et listé dans le message avec la raison, quand :
 

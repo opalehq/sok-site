@@ -58,3 +58,8 @@ Seriale/
 Słowo *Sezon* zależy od języka aplikacji (*Season*, *Saison*…). Gdy serial ma już w swoim folderze foldery sezonów, nowy sezon dostaje nazwę w tym samym stylu: `Sezon 05` obok `Sezon 01`.
 
 Format nazw można zmienić w [Ustawienia → Nazwy plików](/pl/guide/settings#nazwy-plików). Każde porządkowanie widać na stronie [Historia](/pl/guide/history).
+
+
+## Odcinki już w bibliotece
+
+Podobnie jak przy filmach, S.O.K porównuje odcinek, który biblioteka już ma, z nowym i zastępuje go tylko lepszą wersją, po kliknięciu **Zastąp** (zob. [Filmy → Już w bibliotece](/pl/guide/movies#już-w-bibliotece)). Paczka sezonu jest oceniana odcinek po odcinku: wiersz mówi na przykład *2 nowe · 1 już jest*, a **Zastąp** porządkuje nowe i lepsze odcinki, a pozostałe zostawia.

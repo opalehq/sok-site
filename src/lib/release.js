@@ -8,23 +8,23 @@ const TOKEN = process.env.GITHUB_TOKEN;
 const HEADERS = { Accept: 'application/vnd.github+json', ...(TOKEN ? { Authorization: `Bearer ${TOKEN}` } : {}) };
 
 const FALLBACK = {
-  version: '1.5.0',
+  version: '1.6.1',
   windows: {
-    url: 'https://github.com/opalehq/S.O.K/releases/download/v1.5.0/SOK_Setup_v1.5.0.exe',
-    size: '32 MB',
+    url: 'https://github.com/opalehq/S.O.K/releases/download/v1.6.1/SOK_Setup_v1.6.1.exe',
+    size: '34 MB',
   },
   macos: {
-    url: 'https://github.com/opalehq/S.O.K/releases/download/v1.5.0/SOK_macOS_v1.5.0.dmg',
-    size: '50 MB',
+    url: 'https://github.com/opalehq/S.O.K/releases/download/v1.6.1/SOK_macOS_v1.6.1.dmg',
+    size: '54 MB',
   },
   linux: {
     x86_64: {
-      url: 'https://github.com/opalehq/S.O.K/releases/download/v1.5.0/SOK_Linux_v1.5.0_x86_64.AppImage',
-      size: '69 MB',
+      url: 'https://github.com/opalehq/S.O.K/releases/download/v1.6.1/SOK_Linux_v1.6.1_x86_64.AppImage',
+      size: '72 MB',
     },
     aarch64: {
-      url: 'https://github.com/opalehq/S.O.K/releases/download/v1.5.0/SOK_Linux_v1.5.0_aarch64.AppImage',
-      size: '66 MB',
+      url: 'https://github.com/opalehq/S.O.K/releases/download/v1.6.1/SOK_Linux_v1.6.1_aarch64.AppImage',
+      size: '68 MB',
     },
   },
 };

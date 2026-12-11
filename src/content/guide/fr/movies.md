@@ -52,3 +52,13 @@ Films/
 ```
 
 Vous pouvez changer le format dans [Réglages → Noms de fichiers](/fr/guide/settings#noms-de-fichiers), par exemple pour ajouter la qualité avec `{quality}`. Les sous-titres suivent leur film (voir [Réglages → Comportement](/fr/guide/settings#comportement)).
+
+## Déjà dans votre bibliothèque
+
+Avant de ranger, S.O.K regarde si votre bibliothèque a déjà le film : le même fichier, ou le même film dans son dossier. Il compare alors seulement ce qu'il lit avec certitude : la **résolution**, puis le **codec** et le HDR, puis la **source** (WEB, Blu-ray, Remux). La taille ne décide jamais seule. La qualité de l'ancien fichier vient de son nom, de son nom d'origine dans l'Historique, ou du fichier lui-même quand [MKVToolNix](/fr/guide/settings#outils) est là.
+
+- **Meilleure version** : le nouveau fichier est meilleur. La ligne dit *à remplacer* ; cliquez sur **Remplacer** sur la scène. Au rangement, l'ancien fichier va dans la corbeille de S.O.K, sur le même disque, et ses sous-titres dans une langue que le nouveau n'a pas sont gardés.
+- **Déjà dans ta médiathèque** : votre exemplaire est aussi bon ou meilleur. Le nouveau fichier reste où il est ; **Remplacer quand même** le range malgré tout.
+- **Qualité inconnue** : S.O.K ne peut pas lire la qualité de l'ancien fichier, il vous demande donc : **Remplacer** ou **Garder l'ancienne**.
+
+La scène montre les deux fichiers côte à côte, critère par critère, et d'où vient chaque qualité. La corbeille est vidée au bout de 30 jours par défaut (voir [Réglages → Bibliothèque](/fr/guide/settings#bibliothèque)) ; d'ici là, annuler le rangement depuis l'[Historique](/fr/guide/history) remet l'ancien fichier en place.

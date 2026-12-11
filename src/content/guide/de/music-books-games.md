@@ -26,13 +26,26 @@ Musik/
     ├── 01 - One More Time.mp3
     └── 02 - Aerodynamic.mp3
 ```
+
+### Tags und Cover
+
+Mit **Infos in die Titel schreiben** (unter [Einstellungen → Musik](/de/guide/settings#musik)) schreibt S.O.K Interpret, Album-Interpret, Album, Titel, Titel- und Disc-Nummer, Jahr, Genre, Cover und die MusicBrainz-Kennungen des gefundenen Albums in jeden MP3-, FLAC-, M4A-, OGG- und Opus-Titel. Standardmäßig füllt es nur die leeren Felder; **Vorhandene Infos ersetzen** schreibt alle neu. Ein Feld, das der Dienst nicht hat, wird nie gelöscht, und ein Cover, das der Titel schon hat, bleibt immer. Es ist standardmäßig aus und mit Hardlinks nicht möglich: Der Titel ist der des Torrents und darf sich nicht ändern.
+
+### Ein Album, das Sie schon haben
+
+Hat Ihre Bibliothek ein Album schon, vergleicht S.O.K es Titel für Titel. Mit **Ein MP3 durch ein FLAC ersetzen** an ersetzt ein Album in FLAC dieselben Titel in MP3, sobald Sie auf **Ersetzen** klicken; die alten Titel kommen in den S.O.K-Papierkorb. Aus (Standard) bleiben beide.
+
+### Verdächtige FLAC
+
+Mit **Verdächtige FLAC erkennen** an (Standard) liest S.O.K den Klang jeder FLAC-, WAV- und AIFF-Datei, etwa anderthalb Sekunden pro Titel, und markiert die, die wahrscheinlich aus einer komprimierten Datei (MP3, AAC…) entstanden sind: Ihre Höhen sind abgeschnitten, oder sie tragen die Spuren eines Encoders. Ein solcher Titel heißt *Verdächtiges FLAC*: Er wird trotzdem sortiert, ersetzt aber nie von selbst ein MP3. Die [Bibliotheksprüfung](/de/guide/library) markiert auch die verdächtigen FLAC, die schon in Ihrer Bibliothek sind.
+
 **Datenbanken:** Deezer und MusicBrainz (kostenlos), Spotify (mit einer Verbindung) und Last.fm (mit einem persönlichen Schlüssel).
 
 ## Bücher
 
-**Unterstützte Formate:** `.epub`, `.mobi`, `.azw`, `.azw3`, `.pdf`, `.djvu`, `.fb2`, `.cbz`, `.cbr`, `.lit`, `.pdb`, `.txt`, `.rtf`, `.doc`, `.docx`
+**Unterstützte Formate:** `.epub`, `.mobi`, `.azw`, `.azw3`, `.pdf`, `.djvu`, `.fb2`, `.cbz`, `.cbr`, `.cb7`, `.lit`, `.pdb`, `.txt`, `.rtf`, `.doc`, `.docx`
 
-S.O.K liest Autor und Titel aus Dateinamen wie:
+Die Seite **Bücher** nimmt Bücher, Comics und Manga zusammen. S.O.K liest Autor und Titel aus Dateinamen wie:
 
 - `Autor - Titel.epub`
 - `Autor - Titel (2023).epub`
@@ -40,15 +53,37 @@ S.O.K liest Autor und Titel aus Dateinamen wie:
 
 Ein Buch ist erkannt, wenn ein Treffer seinen Titel und seinen Autor hat. Das Jahr wird nicht verglichen: Oft ist es das der Erstausgabe.
 
-Jedes Buch kommt in einen Ordner für den Autor, dann in einen für das Buch, und wird nach dem [Buchformat](/de/guide/settings#dateinamen) benannt:
+### Reihen
+
+S.O.K liest die Reihe eines Buchs und seine Nummer aus dem Dateinamen, dann aus der Datei selbst (die Reihe eines EPUB, die `ComicInfo.xml` eines Comics), dann aus einem Ordner der Reihe, in dem es schon nummeriert ist. Es rät nie: Ohne Reihe wird das Buch für sich abgelegt.
+
+Unter **Einstellungen → Dateinamen** legt **Ablage** fest: **Nach Reihe** (Standard einer neuen Installation) oder **Nach Autor**:
 
 ```text
 Bücher/
 └── Frank Herbert/
-    └── Frank Herbert - Dune (1965)/
-        └── Frank Herbert - Dune (1965).epub
+    ├── Dune/
+    │   ├── 01 - Dune.epub
+    │   └── 02 - Dune Messiah.epub
+    └── The Santaroga Barrier.epub
 ```
-**Datenbanken:** Google Books und Open Library (kostenlos).
+**Nach Autor** behält einen Ordner pro Buch, `Frank Herbert/Frank Herbert - Dune (1965)/`.
+
+### Comics und Manga
+
+CBZ-, CBR- und CB7-Dateien sind Comics; ein PDF ist ein Buch, es sei denn, Sie sagen auf der Bühne **Das ist ein Comic**. Ein Comic wird nach Reihe und Band abgelegt, mit dem [Comicformat](/de/guide/settings#dateinamen):
+
+```text
+Comics/
+└── One Piece/
+    ├── One Piece - T01 - Romance Dawn.cbz
+    └── One Piece - T02 - Buggy the Clown.cbz
+```
+Comics kommen zu den Büchern oder in einen eigenen Ordner: **Comics** unter [Einstellungen → Ziele](/de/guide/settings#ziele). Kavita und Jellyfin lesen sie so am besten. Ein Comic, den kein Dienst kennt, lässt sich trotzdem aus seiner eigenen Datei ablegen, sobald Sie seinen Titel geprüft haben.
+
+Mit **Die Reihe in die Dateien schreiben** (unter [Einstellungen → Bücher](/de/guide/settings#bücher)) schreibt S.O.K die Reihe und ihre Nummer in die CBZ-Comics und die EPUB-Bücher, für Lese-Apps wie Komga und Kavita. Nicht mit Hardlinks.
+
+**Datenbanken:** Google Books und Open Library (kostenlos) für Bücher; AniList (kostenlos) für Manga und Comic Vine (mit einem kostenlosen Schlüssel) für Comics. Ohne Comic-Vine-Schlüssel werden Comics mit ihrer `ComicInfo.xml` und ihrem Dateinamen sortiert.
 
 ## Spiele
 

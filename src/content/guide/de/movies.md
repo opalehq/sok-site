@@ -51,3 +51,13 @@ Filme/
 └── Matrix (1999).mkv
 ```
 Sie können das Format unter [Einstellungen → Dateinamen](/de/guide/settings#dateinamen) ändern, zum Beispiel um mit `{quality}` die Qualität hinzuzufügen. Untertitel folgen ihrem Film (siehe [Einstellungen → Verhalten](/de/guide/settings#verhalten)).
+
+## Schon in Ihrer Bibliothek
+
+Vor dem Sortieren schaut S.O.K, ob Ihre Bibliothek den Film schon hat: dieselbe Datei oder derselbe Film in seinem Ordner. Dann vergleicht es nur, was es sicher lesen kann: die **Auflösung**, dann den **Codec** und das HDR, dann die **Quelle** (WEB, Blu-ray, Remux). Die Größe entscheidet nie allein. Die Qualität der alten Datei stammt aus ihrem Namen, aus ihrem ursprünglichen Namen im Verlauf, oder aus der Datei selbst, wenn [MKVToolNix](/de/guide/settings#werkzeuge) da ist.
+
+- **Bessere Version**: Die neue Datei ist besser. Die Zeile sagt *zu ersetzen*; klicken Sie auf der Bühne auf **Ersetzen**. Beim Sortieren kommt die alte Datei in den S.O.K-Papierkorb, auf demselben Laufwerk, und ihre Untertitel in einer Sprache, die der neuen fehlt, bleiben erhalten.
+- **Schon in deiner Mediathek**: Ihre Kopie ist genauso gut oder besser. Die neue Datei bleibt, wo sie ist; **Trotzdem ersetzen** sortiert sie dennoch.
+- **Qualität unbekannt**: S.O.K kann die Qualität der alten Datei nicht lesen und fragt Sie deshalb: **Ersetzen** oder **Die alte behalten**.
+
+Die Bühne zeigt beide Dateien nebeneinander, Kriterium für Kriterium, und wo jede Qualität gelesen wurde. Der Papierkorb wird standardmäßig nach 30 Tagen geleert (siehe [Einstellungen → Bibliothek](/de/guide/settings#bibliothek)); bis dahin legt das Rückgängigmachen der Sortierung im [Verlauf](/de/guide/history) die alte Datei zurück.

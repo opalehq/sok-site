@@ -146,21 +146,31 @@ const pt: Dict = {
       "Uma demo ao vivo do S.O.K Server no site",
       "Legendas: o seu idioma lido no texto, e as de uma pasta Subs renomeadas com o seu vídeo",
       "S.O.K Server: as novas temporadas juntam-se à série que já está na sua biblioteca; os vídeos convertidos para MKV, com os idiomas das faixas e as informações escritas lá dentro",
+      "Uma verificação da biblioteca: episódios, faixas e volumes em falta, duplicados, ficheiros que não seguem os seus nomes, pastas vazias, FLAC suspeitos; nada se move sem o seu acordo",
+      "Banda desenhada e manga (CBZ, CBR, CB7) com os livros, e as séries de livros lidas nos ficheiros: uma pasta por série, volume a volume",
+      "Arrumar tudo o que está pronto de uma vez a partir do ecrã inicial (⇧⌘R / Ctrl+Shift+R), e a sua biblioteca num relance",
+      "Música: etiquetas e capa escritas nos ficheiros",
+      "Um filme ou um episódio substituído por uma versão melhor",
+      "S.O.K Server: ir buscar as transferências a uma seedbox por SFTP, FTPS ou FTP",
+      "S.O.K Server: notificações para o ntfy, o Gotify, o Telegram, o e-mail e os serviços do Apprise, com resumos e horas de silêncio",
     ],
     nextItems: [
-      "Uma verificação da biblioteca: episódios, faixas e volumes em falta, duplicados, ficheiros que não seguem os seus nomes, pastas vazias; nada se move sem o seu acordo",
-      "Banda desenhada e manga (CBZ, CBR) com os livros, e as séries de livros lidas nos ficheiros: uma pasta por série, volume a volume",
-      "Arrumar tudo o que está pronto de uma vez a partir do ecrã inicial (⌘R / Ctrl+R), e a sua biblioteca num relance",
-      "Música: etiquetas e capa escritas nos ficheiros",
-      "S.O.K Server: ir buscar as transferências a uma seedbox por SFTP, FTP ou FTPS",
-      "S.O.K Server: substituir um filme ou um episódio por uma versão melhor",
-      "S.O.K Server: notificações para o ntfy, o Gotify, o Telegram, o e-mail e os serviços do Apprise",
-    ],
-    laterItems: [
       "Uma app móvel para o S.O.K Server",
       "Legendas em falta transferidas",
       "Vídeos convertidos para 10 bits ou AV1",
       "Ficheiros AVI convertidos para MKV",
+      "Música: uma melhor versão no mesmo formato também (um débito mais alto)",
+      "S.O.K Server: uma entrega do Fret arrumada assim que chega",
+      "Um FLAC suspeito assinalado na página Histórico",
+    ],
+    laterItems: [
+      "S.O.K Server: várias seedboxes",
+      "Várias pastas de destino para cada tipo na app, e para a banda desenhada no S.O.K Server",
+      "Emby e Kodi atualizados depois de uma arrumação",
+      "Audiolivros (M4B, MP3 por capítulo), arrumados para o Audiobookshelf",
+      "Os extras dos filmes e das séries (bastidores, cenas cortadas, trailers) postos nas pastas que o Plex e o Jellyfin leem",
+      "Letras das faixas, sincronizadas (.lrc)",
+      "Uma linha de comandos: sok sort ~/Downloads",
     ],
   },
   guide: {
@@ -237,8 +247,7 @@ const pt: Dict = {
       "releasesSub": "As notas de cada versão",
       "downloadAll": "Transferência",
       "downloadSub": "Todos os ficheiros, todos os sistemas",
-      "team": "O S.O.K é um projeto Opale.",
-      "teamSoon": "site a caminho"
+      "team": "O S.O.K é um projeto Opale."
     },
     "sheet": {
       "featuresSmall": "5 tipos de multimédia",
@@ -256,7 +265,7 @@ const pt: Dict = {
       "nas": "Num NAS",
       "demo": "A demonstração",
       "license": "Licença MIT",
-      "credits": "© {year} Opale. Os cartazes e as fichas vêm do TMDB, TVDB, MusicBrainz, Open Library e IGDB. O S.O.K não é aprovado nem certificado por estes serviços."
+      "credits": "© {year} Opale. Os cartazes e as fichas vêm do TMDB, TVDB, MusicBrainz, Open Library, AniList, Comic Vine e IGDB. O S.O.K não é aprovado nem certificado por estes serviços."
     }
   },
   landing: {
@@ -440,7 +449,7 @@ const pt: Dict = {
         ],
         [
           "As bases precisam de chaves?",
-          "Quase nunca. Filmes, séries, música e livros funcionam logo: o TMDB e o TheTVDB têm uma chave integrada, e o MusicBrainz, o Deezer e a Open Library não pedem nenhuma. Só os jogos precisam de uma chave gratuita (IGDB ou RAWG), e o guia explica onde a criar."
+          "Quase nunca. Filmes, séries, música e livros funcionam logo: o TMDB e o TheTVDB têm uma chave integrada, e o MusicBrainz, o Deezer e a Open Library não pedem nenhuma. Só os jogos e a banda desenhada precisam de uma chave gratuita (IGDB ou RAWG, Comic Vine), e o guia explica onde a criar."
         ],
         [
           "E se não reconhecer um ficheiro?",

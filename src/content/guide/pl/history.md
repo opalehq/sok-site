@@ -31,6 +31,7 @@ Kliknięcie porządkowania pokazuje je na scenie: skąd pochodziło i dokąd tra
 - Jeśli porządkowanie zastąpiło plik, a *Kopia zapasowa przed zmianą nazwy* była włączona, zastąpiony plik zostaje przywrócony.
 - Plakaty i okładki zapisane przez porządkowanie są usuwane, gdy wszystkie ich pliki wrócą. Obrazy, które już były, nigdy nie są ruszane.
 - Foldery utworzone przez porządkowanie są usuwane, jeśli zostaną puste.
+- Plik zastąpiony przez lepszą wersję albo wysłany do kosza S.O.K przez poprawkę [sprawdzania biblioteki](/pl/guide/library) wraca z kosza, o ile kosz nie został opróżniony.
 
 Cofnięcie **nigdy nie zastępuje pliku**. Plik zostaje na miejscu i pojawia się w komunikacie z podaniem powodu, gdy:
 

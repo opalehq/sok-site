@@ -48,7 +48,7 @@ Arriba de la ventana está la navegación:
 
 - el cubo **S.O.K** vuelve a la página de inicio;
 - **Películas**, **Series**, **Música**, **Libros** y **Juegos** abren la página de cada tipo. Un pequeño número junto a una página indica cuántos archivos tiene por ordenar;
-- a la derecha, el reloj abre el [Historial](/es/guide/history) y el engranaje los [Ajustes](/es/guide/settings).
+- a la derecha, los estantes abren la [Biblioteca](/es/guide/library), el reloj el [Historial](/es/guide/history) y el engranaje los [Ajustes](/es/guide/settings).
 
 En un Mac, el menú **Visualización** también abre las páginas: <kbd>Cmd</kbd>+<kbd>1</kbd> para el inicio, de <kbd>Cmd</kbd>+<kbd>2</kbd> a <kbd>Cmd</kbd>+<kbd>6</kbd> para los cinco tipos, <kbd>Cmd</kbd>+<kbd>Y</kbd> para el Historial.
 
@@ -62,7 +62,15 @@ S.O.K ordena los archivos por tipo y envía cada uno a su página, que los busca
 
 De algunos archivos S.O.K solo puede suponer el tipo, como una imagen de disco (¿un juego o un vídeo?) o un vídeo entre episodios (¿un extra?). Aparecen bajo los tipos, con el motivo: elija su tipo y haga clic en **Añadir**.
 
-A la derecha, **Tus discos** muestra el espacio usado y libre en cada disco de su ordenador. Una banda recuerda su último orden, con **Deshacer este orden**.
+A la derecha, **Tu biblioteca** cuenta lo que contienen sus carpetas de destino e indica cómo fue su última revisión; **Ver** abre la [Biblioteca](/es/guide/library). **Tus discos** muestra el espacio usado y libre en cada disco de su ordenador. Una banda recuerda su último orden, con **Deshacer este orden**.
+
+### Ordenar todo
+
+Cuando sus archivos están reconocidos, **Ordenar todo** guarda de una vez todo lo que está listo, en todas las páginas. El atajo funciona desde cualquier página: <kbd>Mayús</kbd>+<kbd>Cmd</kbd>+<kbd>R</kbd> en un Mac, <kbd>Ctrl</kbd>+<kbd>Mayús</kbd>+<kbd>R</kbd> en Windows y Linux.
+
+La página de inicio enumera primero lo que se va a ordenar, tipo por tipo: cada uno va a la carpeta de destino de su tipo, y **Tus discos** muestra el espacio que le quedará a cada disco. Nada se mueve antes de **Ordenar**. Solo se ordenan los archivos listos: los que esperan su respuesta se quedan donde están, y un tipo sin carpeta de destino también.
+
+El orden va tipo por tipo, y puede ir a otra página mientras tanto. Al final, cada tipo es un orden propio en el [Historial](/es/guide/history), que se puede deshacer por separado; **Ver lo pendiente** abre lo que aún le necesita.
 
 ## Su primera organización
 
@@ -82,6 +90,7 @@ No hay confirmación: puede detener el orden con **Detener**, y deshacerlo. Al f
 - [Series](/es/guide/tv-shows): series, temporadas y episodios
 - [Películas](/es/guide/movies): renombrar de una vez una carpeta entera de películas
 - [Música, libros y juegos](/es/guide/music-books-games)
+- [Revisión de la biblioteca](/es/guide/library): episodios que faltan, duplicados, nombres por corregir
 - [Historial y deshacer](/es/guide/history): devolver archivos renombrados
 - [Ajustes](/es/guide/settings): destinos, nombres de archivo, fuentes, tema e idioma
 - [Preguntas frecuentes y solución de problemas](/es/guide/faq)

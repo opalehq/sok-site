@@ -48,7 +48,7 @@ U góry okna znajduje się nawigacja:
 
 - sześcian **S.O.K** prowadzi z powrotem na stronę główną;
 - **Filmy**, **Seriale**, **Muzyka**, **Książki** i **Gry** otwierają stronę danego typu. Mała liczba obok strony mówi, ile plików czeka na niej na uporządkowanie;
-- po prawej zegar otwiera [Historię](/pl/guide/history), a koło zębate [Ustawienia](/pl/guide/settings).
+- po prawej półki otwierają [Bibliotekę](/pl/guide/library), zegar [Historię](/pl/guide/history), a koło zębate [Ustawienia](/pl/guide/settings).
 
 Na Macu strony otwiera też menu **Widok**: <kbd>Cmd</kbd>+<kbd>1</kbd> dla strony głównej, od <kbd>Cmd</kbd>+<kbd>2</kbd> do <kbd>Cmd</kbd>+<kbd>6</kbd> dla pięciu typów, <kbd>Cmd</kbd>+<kbd>Y</kbd> dla Historii.
 
@@ -62,7 +62,15 @@ S.O.K sortuje pliki według typu i wysyła każdy na jego stronę, która od raz
 
 Typ niektórych plików S.O.K może tylko przypuszczać, na przykład obrazu dysku (gra czy film?) albo filmu wśród odcinków (dodatek?). Są wymienione pod typami, z podaniem powodu: należy wybrać ich typ i kliknąć **Dodaj**.
 
-Po prawej **Twoje dyski** pokazuje zajęte i wolne miejsce na każdym dysku komputera. Pasek przypomina ostatnie porządki, z przyciskiem **Cofnij te porządki**.
+Po prawej **Twoja biblioteka** liczy, co zawierają Twoje foldery docelowe, i mówi, jak poszło ostatnie sprawdzenie; **Zobacz** otwiera [Bibliotekę](/pl/guide/library). **Twoje dyski** pokazuje zajęte i wolne miejsce na każdym dysku komputera. Pasek przypomina ostatnie porządki, z przyciskiem **Cofnij te porządki**.
+
+### Uporządkuj wszystko
+
+Gdy pliki są rozpoznane, **Uporządkuj wszystko** porządkuje wszystko, co jest Gotowe, na każdej stronie, za jednym razem. Skrót działa na każdej stronie: <kbd>Shift</kbd>+<kbd>Cmd</kbd>+<kbd>R</kbd> na Macu, <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>R</kbd> w Windows i Linuksie.
+
+Strona główna najpierw wymienia, co zostanie uporządkowane, typ po typie: każdy element trafia do folderu docelowego swojego typu, a **Twoje dyski** pokazuje, ile miejsca zostanie na każdym dysku. Nic się nie rusza przed kliknięciem **Uporządkuj**. Porządkowane są tylko pliki Gotowe: te, które czekają na odpowiedź, zostają na miejscu, podobnie jak typ bez folderu docelowego.
+
+Porządkowanie idzie typ po typie, a w tym czasie można przejść na inną stronę. Na końcu każdy typ jest osobnym porządkowaniem w [Historii](/pl/guide/history), które można cofnąć osobno; **Zobacz, co czeka** otwiera to, co wciąż wymaga odpowiedzi.
 
 ## Pierwsze porządki
 
@@ -82,6 +90,7 @@ Nie ma potwierdzenia: porządkowanie można zatrzymać przyciskiem **Zatrzymaj**
 - [Seriale](/pl/guide/tv-shows): seriale, sezony i odcinki
 - [Filmy](/pl/guide/movies): zmiana nazw całego folderu filmów naraz
 - [Muzyka, książki i gry](/pl/guide/music-books-games)
+- [Sprawdzanie biblioteki](/pl/guide/library): brakujące odcinki, duplikaty, nazwy do poprawy
 - [Historia i cofanie](/pl/guide/history): przywracanie plików, którym zmieniono nazwy
 - [Ustawienia](/pl/guide/settings): miejsca docelowe, nazwy plików, źródła, motyw i język
 - [FAQ i rozwiązywanie problemów](/pl/guide/faq)

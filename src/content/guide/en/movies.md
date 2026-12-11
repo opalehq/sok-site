@@ -52,3 +52,13 @@ Movies/
 ```
 
 You can change the format in [Settings → File names](/guide/settings#file-names), for example to add the quality with `{quality}`. Subtitles follow their movie (see [Settings → Behavior](/guide/settings#behavior)).
+
+## Already in your library
+
+Before sorting, S.O.K looks whether your library already has the movie: the same file, or the same movie in its folder. It then compares only what it reads for sure: the **resolution**, then the **codec** and the HDR, then the **source** (WEB, Blu-ray, Remux). The size never decides on its own. The quality of the old file comes from its name, from its original name in the History, or from the file itself when [MKVToolNix](/guide/settings#tools) is there.
+
+- **Better version**: the new file is better. The line says *to replace*; click **Replace** on the scene. When you sort, the old file goes to the S.O.K trash, on the same disk, and its subtitles in a language the new one lacks are kept.
+- **Already in your library**: your copy is as good or better. The new file stays where it is; **Replace anyway** sorts it all the same.
+- **Quality unknown**: S.O.K cannot read the quality of the old file, so it asks you: **Replace** or **Keep the old one**.
+
+The scene shows both files side by side, criterion by criterion, and where each quality was read. The trash is emptied after 30 days by default (see [Settings → Library](/guide/settings#library)); until then, undoing the rename from the [History](/guide/history) puts the old file back.

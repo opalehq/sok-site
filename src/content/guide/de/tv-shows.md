@@ -58,3 +58,7 @@ Serien/
 Das Wort *Staffel* folgt der Sprache der App (*Season*, *Saison*…). Hat die Serie in ihrem Ordner schon Staffelordner, wird eine neue Staffel wie diese benannt: `Staffel 05` neben `Staffel 01`.
 
 Sie können das Format der Namen unter [Einstellungen → Dateinamen](/de/guide/settings#dateinamen) ändern. Jede Sortierung steht auf der Seite [Verlauf](/de/guide/history).
+
+## Folgen, die schon in Ihrer Bibliothek sind
+
+Wie bei Filmen vergleicht S.O.K eine Folge, die Ihre Bibliothek schon hat, mit der neuen und ersetzt sie nur durch eine bessere Version, sobald Sie auf **Ersetzen** klicken (siehe [Filme → Schon in Ihrer Bibliothek](/de/guide/movies#schon-in-ihrer-bibliothek)). Ein Staffelpaket wird Folge für Folge beurteilt: Die Zeile sagt zum Beispiel *2 neu · 1 schon da*, und **Ersetzen** sortiert die neuen und besseren Folgen und lässt die anderen.

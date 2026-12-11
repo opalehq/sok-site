@@ -58,3 +58,7 @@ Serie TV/
 La parola *Stagione* segue la lingua dell'app (*Season*, *Saison*…). Quando la serie ha già cartelle di stagione nella sua cartella, una nuova stagione prende lo stesso stile: `Stagione 05` accanto a `Stagione 01`.
 
 Può cambiare il formato dei nomi in [Impostazioni → Nomi dei file](/it/guide/settings#nomi-dei-file). Ogni riordino compare nella pagina [Cronologia](/it/guide/history).
+
+## Episodi già nella Sua libreria
+
+Come per i film, S.O.K confronta un episodio che la Sua libreria ha già con il nuovo e lo sostituisce solo con una versione migliore, quando clicca su **Sostituisci** (veda [Film → Già nella Sua libreria](/it/guide/movies#già-nella-sua-libreria)). Un pacchetto di stagione viene giudicato episodio per episodio: la riga dice, per esempio, *2 nuovi · 1 già presente*, e **Sostituisci** sistema gli episodi nuovi e migliori e lascia gli altri.

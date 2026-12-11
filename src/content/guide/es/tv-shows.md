@@ -58,3 +58,7 @@ Series/
 La palabra *Temporada* sigue el idioma de la app (*Season*, *Saison*…). Cuando la serie ya tiene carpetas de temporada en su carpeta, una temporada nueva se nombra como ellas: `Temporada 05` junto a `Temporada 01`.
 
 Puede cambiar el formato de los nombres en [Ajustes → Nombres de archivo](/es/guide/settings#nombres-de-archivo). Cada orden aparece en la página [Historial](/es/guide/history).
+
+## Episodios ya en su biblioteca
+
+Como con las películas, S.O.K compara un episodio que su biblioteca ya tiene con el nuevo y solo lo reemplaza por una versión mejor, cuando usted hace clic en **Reemplazar** (vea [Películas → Ya en su biblioteca](/es/guide/movies#ya-en-su-biblioteca)). Un pack de temporada se juzga episodio por episodio: la línea dice, por ejemplo, *2 nuevos · 1 ya está*, y **Reemplazar** ordena los episodios nuevos y mejores y deja los demás.
