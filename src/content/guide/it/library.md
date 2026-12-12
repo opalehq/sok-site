@@ -26,7 +26,7 @@ La pagina iniziale mostra ciò che contiene la Sua libreria sotto **La tua libre
 | **Cartelle di stagione sbagliate** | Un episodio nella cartella di un'altra stagione. |
 | **Cartelle vuote** | Una cartella rimasta vuota, o con soli file accessori e nessun media. |
 | **FLAC sospetti** | Brani probabilmente ricavati da un file compresso (MP3, AAC…). Solo a titolo informativo: nulla si sposta. |
-| **Da identificare** | Una serie o un album di cui S.O.K non è sicuro. Lo scelga una volta: S.O.K lo ricorda e lo confronta subito. |
+| **Da identificare** | Una serie o un album di cui S.O.K non è sicuro. Lo scelga una volta: S.O.K lo ricorda e lo confronta subito. Non è nell'elenco? Lo cerchi a mano: l'artista e l'album, o il titolo della serie. |
 
 S.O.K non scarica nulla: un episodio o un brano mancante è un promemoria. Quando una cartella di destinazione non c'è (un disco scollegato), la verifica lo dice e lascia fuori i suoi media, invece di trovarli tutti mancanti.
 

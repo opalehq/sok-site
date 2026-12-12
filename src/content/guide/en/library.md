@@ -26,7 +26,7 @@ The home page shows what your library holds under **Your library**, and how many
 | **Season folders** | An episode in the folder of another season. |
 | **Empty folders** | A folder left empty, or with only side files and no media left. |
 | **Suspect FLAC** | Tracks likely made from a compressed file (MP3, AAC…). For information only: nothing moves. |
-| **To identify** | A series or an album S.O.K is not sure of. Pick it once: S.O.K remembers it and compares it at once. |
+| **To identify** | A series or an album S.O.K is not sure of. Pick it once: S.O.K remembers it and compares it at once. Not in the list? Search for it by hand: the artist and the album, or the title of the series. |
 
 S.O.K downloads nothing: a missing episode or track is a reminder. When a destination folder is not there (a disk unplugged), the check says so and leaves its media out, instead of finding them all missing.
 

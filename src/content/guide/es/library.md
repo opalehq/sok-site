@@ -26,7 +26,7 @@ La página de inicio muestra lo que contiene su biblioteca en **Tu biblioteca**,
 | **Carpetas de temporada erróneas** | Un episodio en la carpeta de otra temporada. |
 | **Carpetas vacías** | Una carpeta que se quedó vacía, o solo con archivos accesorios y sin medios. |
 | **FLAC sospechosos** | Pistas probablemente hechas a partir de un archivo comprimido (MP3, AAC…). Solo informativo: nada se mueve. |
-| **Por identificar** | Una serie o un álbum del que S.O.K no está seguro. Elíjalo una vez: S.O.K lo recuerda y lo compara al instante. |
+| **Por identificar** | Una serie o un álbum del que S.O.K no está seguro. Elíjalo una vez: S.O.K lo recuerda y lo compara al instante. ¿No está en la lista? Búsquelo a mano: el artista y el álbum, o el título de la serie. |
 
 S.O.K no descarga nada: un episodio o una pista que falta es un recordatorio. Cuando una carpeta de destino no está (un disco desconectado), la revisión lo dice y deja fuera sus medios, en lugar de encontrarlos todos como faltantes.
 

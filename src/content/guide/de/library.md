@@ -26,7 +26,7 @@ Die Startseite zeigt unter **Deine Bibliothek**, was Ihre Bibliothek enthält un
 | **Falsche Staffelordner** | Eine Folge im Ordner einer anderen Staffel. |
 | **Leere Ordner** | Ein leer gebliebener Ordner, oder einer mit nur Nebendateien und ohne Medien. |
 | **Verdächtige FLAC** | Titel, die wahrscheinlich aus einer komprimierten Datei (MP3, AAC…) entstanden sind. Nur zur Information: Nichts bewegt sich. |
-| **Zu bestimmen** | Eine Serie oder ein Album, bei dem sich S.O.K nicht sicher ist. Wählen Sie es einmal: S.O.K merkt es sich und vergleicht es sofort. |
+| **Zu bestimmen** | Eine Serie oder ein Album, bei dem sich S.O.K nicht sicher ist. Wählen Sie es einmal: S.O.K merkt es sich und vergleicht es sofort. Nicht in der Liste? Suchen Sie es von Hand: Interpret und Album oder den Titel der Serie. |
 
 S.O.K lädt nichts herunter: Eine fehlende Folge oder ein fehlender Titel ist eine Erinnerung. Fehlt ein Zielordner (ein abgezogenes Laufwerk), sagt die Prüfung es und lässt seine Medien aus, statt sie alle als fehlend zu finden.
 

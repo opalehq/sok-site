@@ -26,7 +26,7 @@ L'accueil montre ce que contient votre bibliothèque sous **Ta bibliothèque**, 
 | **Mauvais dossiers de saison** | Un épisode dans le dossier d'une autre saison. |
 | **Dossiers vides** | Un dossier resté vide, ou avec seulement des fichiers annexes et plus aucun média. |
 | **FLAC suspects** | Des pistes probablement faites à partir d'un fichier compressé (MP3, AAC…). À titre d'information seulement : rien ne bouge. |
-| **À identifier** | Une série ou un album dont S.O.K n'est pas sûr. Choisissez-le une fois : S.O.K s'en souvient et le compare aussitôt. |
+| **À identifier** | Une série ou un album dont S.O.K n'est pas sûr. Choisissez-le une fois : S.O.K s'en souvient et le compare aussitôt. Pas dans la liste ? Cherchez-le à la main : l'artiste et l'album, ou le titre de la série. |
 
 S.O.K ne télécharge rien : un épisode ou un morceau manquant est un rappel. Quand un dossier de destination est introuvable (un disque débranché), la vérification le dit et laisse ses médias de côté, au lieu de les trouver tous manquants.
 

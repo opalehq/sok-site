@@ -26,7 +26,7 @@ Strona główna pokazuje w **Twoja biblioteka**, co zawiera biblioteka, i ile pu
 | **Złe foldery sezonów** | Odcinek w folderze innego sezonu. |
 | **Puste foldery** | Folder pusty albo zawierający tylko pliki pomocnicze, bez multimediów. |
 | **Podejrzane FLAC** | Utwory prawdopodobnie powstałe ze skompresowanego pliku (MP3, AAC…). Tylko informacja: nic się nie rusza. |
-| **Do rozpoznania** | Serial lub album, którego S.O.K nie jest pewny. Wystarczy wybrać go raz: S.O.K go zapamiętuje i od razu porównuje. |
+| **Do rozpoznania** | Serial lub album, którego S.O.K nie jest pewny. Wystarczy wybrać go raz: S.O.K go zapamiętuje i od razu porównuje. Nie ma go na liście? Można go wyszukać ręcznie: po wykonawcy i albumie albo po tytule serialu. |
 
 S.O.K niczego nie pobiera: brakujący odcinek lub utwór to przypomnienie. Gdy folderu docelowego nie ma (odłączony dysk), sprawdzanie to mówi i pomija jego multimedia, zamiast uznać, że wszystkich brakuje.
 

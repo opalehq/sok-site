@@ -26,7 +26,7 @@ A página inicial mostra o que a sua biblioteca contém em **A tua biblioteca**,
 | **Pastas de temporada erradas** | Um episódio na pasta de outra temporada. |
 | **Pastas vazias** | Uma pasta que ficou vazia, ou só com ficheiros auxiliares e sem média. |
 | **FLAC suspeitos** | Faixas provavelmente feitas a partir de um ficheiro comprimido (MP3, AAC…). Apenas a título informativo: nada se move. |
-| **Por identificar** | Uma série ou um álbum de que o S.O.K não tem a certeza. Escolha-o uma vez: o S.O.K lembra-se e compara-o de imediato. |
+| **Por identificar** | Uma série ou um álbum de que o S.O.K não tem a certeza. Escolha-o uma vez: o S.O.K lembra-se e compara-o de imediato. Não está na lista? Procure-o à mão: o artista e o álbum, ou o título da série. |
 
 O S.O.K não transfere nada: um episódio ou uma faixa em falta é um lembrete. Quando uma pasta de destino não está lá (um disco desligado), a verificação diz-o e deixa de fora os seus ficheiros, em vez de os achar todos em falta.
 
