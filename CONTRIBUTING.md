@@ -23,9 +23,9 @@ carried out by a member.
 ## For members
 
 How to run and build the site is in the [README](README.md). Changes go through a branch and a
-pull request into `master`, merged with a merge commit; Vercel deploys `master`. The pages that
+pull request into `main`, merged with a merge commit; Vercel deploys `main`. The pages that
 change with a version of S.O.K go on a `release/vX.Y.Z` branch instead, which the release of S.O.K
-moves into `master`.
+moves into `main`.
 
 ## How the project is run
 
