@@ -105,13 +105,19 @@ Cuando la serie tiene varias carpetas, la línea espera: la escena pregunta **¿
 
 Los subtítulos siguen a su vídeo (`Película.es.srt` pasa a `Dune (2021).es.srt`), como en la app: también los de una carpeta `Subs`, y S.O.K lee el texto de los subtítulos sin idioma para añadirlo (vea [Ajustes → Comportamiento](/es/guide/settings#subtítulos)).
 
+### Subtítulos que faltan
+
+Con **Descargar los subtítulos que faltan** activado, en **Ajustes → Subtítulos**, S.O.K Server busca en OpenSubtitles.com, después de cada clasificación, los subtítulos que le faltan a un vídeo, en los idiomas que usted elija. Solo toma subtítulos hechos para su versión del vídeo, y ninguno en el idioma de su audio. No hace falta ninguna clave; una cuenta de OpenSubtitles es opcional y da más descargas al día. Para encontrar los correctos, S.O.K envía una huella del vídeo, nunca el propio vídeo. Desactivado por defecto.
+
+**Dónde ponerlos** ofrece **Junto al vídeo** (por defecto) o **En el MKV**, que también incluye los subtítulos que venían con el vídeo. El MKV se vuelve a escribir, así que no con enlaces duros. Para una sola película o un solo episodio, **Añadir subtítulos** en su ficha de la [biblioteca](#revisión-de-la-biblioteca) muestra los subtítulos que existen y añade el que usted elija.
+
 ## Los propios vídeos
 
 Tres interruptores de **Ajustes → Comportamiento** modifican los vídeos, solo en modo **Copiar** o **Mover**: con enlaces duros, el archivo es el del torrent y no debe cambiar. Están desactivados por defecto.
 
 ### Convertir los vídeos a MKV
 
-Los vídeos MP4, M4V, MOV y TS pasan a MKV mientras se guardan. Solo cambia el contenedor: no se pierde calidad. El nuevo MKV se comprueba (sus pistas y su duración) antes de ocupar su lugar; ante cualquier problema, el original no se toca y el archivo se queda en su línea. En modo **Mover**, el original se borra cuando el MKV está en su sitio. Los vídeos AVI no se convierten.
+Los vídeos MP4, M4V, MOV, TS y AVI pasan a MKV mientras se guardan. Solo cambia el contenedor: no se pierde calidad. El nuevo MKV se comprueba (sus pistas y su duración) antes de ocupar su lugar; ante cualquier problema, el original no se toca y el archivo se queda en su línea. En modo **Mover**, el original se borra cuando el MKV está en su sitio. Un AVI cuyo sonido se desincronizaría se queda en AVI.
 
 ### Completar los idiomas de las pistas
 
@@ -131,6 +137,7 @@ S.O.K Server puede hacer todo esto solo. En **Ajustes → Clasificación automá
 
 - Cada **5 minutos** (se puede cambiar, de 1 a 1440), el servidor mira sus carpetas de origen.
 - Un archivo se toma **cuando su descarga ha terminado**: el mismo tamaño que en la pasada anterior. Los archivos que aún se descargan (`.part`, `.!qB`, `.crdownload`…) se dejan fuera.
+- Su cliente torrent también puede avisar a S.O.K de que una descarga ha terminado: se clasifica entonces enseguida. Cree la clave en **Clasificar al terminar un torrent** y copie el comando mostrado en su cliente.
 - Los nuevos archivos terminados lanzan un análisis, y luego se guardan las líneas **listas**. Las líneas por elegir, las no encontradas y los archivos por revisar **le esperan**, como tras un clic en **Analizar**.
 - Una línea que usted deja lista (un resultado elegido, una carpeta elegida, un idioma indicado) se guarda en la pasada siguiente, aunque no haya archivos nuevos.
 - La página Análisis indica que está activada, y los ajustes muestran su última pasada y lo que guardó.
@@ -140,6 +147,8 @@ Todo lo que guarda está en el **Historial**, marcado como guardado por la clasi
 ## Ya en su biblioteca
 
 Como en la app, S.O.K Server compara una película o un episodio que su biblioteca ya tiene con el nuevo, y solo lo reemplaza por una versión seguramente mejor, cuando usted hace clic en **Reemplazar** (vea [Películas → Ya en su biblioteca](/es/guide/movies#ya-en-su-biblioteca)). La copia antigua va a la papelera de S.O.K, en el mismo disco. Con **Reemplazar una versión mejor sin preguntar** activado, en **Ajustes → Clasificación automática**, la clasificación automática la reemplaza por sí sola cuando es seguro; en caso de duda, espera a **Reemplazar**. Desactivado por defecto.
+
+Cuando su copia es igual de buena o mejor, el archivo nuevo se queda donde está, bajo el filtro **Dejados**. **Mandar este a la papelera** lo envía a la papelera de S.O.K, y el Historial lo recupera.
 
 ## Seedbox
 
@@ -152,11 +161,17 @@ S.O.K Server puede traer lo que ha terminado en su seedbox y luego ordenarlo com
 
 **Probar la conexión** lo comprueba todo y dice lo que contiene la seedbox. En SFTP, la clave de la seedbox se acepta la primera vez; si cambia más tarde, el servidor se detiene hasta que haga clic en **Confiar en la nueva clave**.
 
+La primera vez, S.O.K muestra lo que la seedbox ya contiene y no trae nada antes de su respuesta: **Traer todo**, **Elegir** algunas descargas, o **Solo lo que llegue después**. Puede traer el resto más tarde.
+
 Un archivo se toma cuando su tamaño ya no cambia de una pasada a la siguiente, y un álbum o una temporada llegan enteros, cuando todos sus archivos están ahí. Los archivos **se quedan en la seedbox**, así que puede seguir compartiéndolos. Una transferencia cortada a medias continúa en la pasada siguiente, y el servidor comprueba el espacio libre antes de cada archivo. La página Análisis sigue las transferencias. Con la clasificación automática desactivada, lo que llega espera en su carpeta hasta su próximo **Analizar**.
 
 ## Revisión de la biblioteca
 
 La tecla **Biblioteca**, en el encabezado, revisa sus carpetas de destino como lo hace la app: episodios, pistas y tomos que faltan, duplicados, nombres por corregir, carpetas vacías, FLAC sospechosos (vea [Revisión de la biblioteca](/es/guide/library)). **Revisar ahora** la lanza; nada se mueve antes de **Corregir**, y cada corrección va al Historial. En **Ajustes → Biblioteca**, **Revisar la biblioteca cada semana** la lanza de noche, una semana después de la última revisión, cuando nada más se ejecuta (activado por defecto), y **Días que un archivo queda en la papelera** va de 1 a 365 (30 por defecto).
+
+La página tiene dos lados. **Por revisar** enumera los puntos de la revisión. **Todo** muestra toda su biblioteca en pósteres: películas, series, álbumes y libros, con su calidad, sus episodios y lo que falta.
+
+En una película o una serie, **Renombrar a mano** abre los nombres de sus archivos, para los que ningún servicio conoce (un torneo, un espectáculo, vídeos personales). Cámbielos uno a uno, reemplace un texto o numérelos todos a la vez. Nada se mueve antes de **Renombrar**, un nombre ya ocupado se rechaza, y los subtítulos siguen a su vídeo. La revisión deja luego estos nombres como están.
 
 ## Notificaciones
 
@@ -193,8 +208,8 @@ Los ajustes caben en una sola página de bloques, y cada cambio se guarda al mom
 
 - **Carpetas**: sus **orígenes** (vigilados) y los **destinos** de cada tipo; el primero de un tipo es el predeterminado. **Cómics** es la carpeta de los cómics y del manga de la pestaña Libros; vacía, van con los libros. Haga clic en **Examinar…** para elegir una carpeta del servidor.
 - **Comportamiento**: el **modo de archivo** (**Enlace duro**, por defecto, **Copiar** o **Mover**), luego los mismos interruptores que en la app (vea [Ajustes](/es/guide/settings#comportamiento)), los [tres interruptores de los vídeos](#los-propios-vídeos), **Idioma dudoso** y **Dejar libre en cada disco** (1 GB por defecto): antes de guardar, el servidor comprueba que los discos que reciben copias conservan ese espacio; si no, nada se mueve y dice cuánto falta. En modo enlace duro, comprueba que los enlaces funcionan entre sus carpetas y, si no, dice qué cambiar, con una tecla para pasar a **Copiar**.
-- **Música** y **Libros**: los mismos interruptores que en la app: **Reemplazar un MP3 por un FLAC**, **Detectar FLAC sospechosos**, las etiquetas de las pistas y la serie de los libros (vea [Ajustes → Música](/es/guide/settings#música)).
-- **Seedbox**, **Clasificación automática**, **Biblioteca** y **Notificaciones**: vea más arriba.
+- **Música** y **Libros**: los mismos interruptores que en la app: **Reemplazar por una versión mejor**, **Detectar FLAC sospechosos**, las etiquetas de las pistas y la serie de los libros (vea [Ajustes → Música](/es/guide/settings#música)).
+- **Subtítulos**, **Seedbox**, **Clasificación automática**, **Biblioteca** y **Notificaciones**: vea más arriba.
 - **Nombres de archivo**: los modelos de nombre, los mismos que en la app (vea [Ajustes → Nombres de archivo](/es/guide/settings#nombres-de-archivo)).
 - **Orígenes**: los servicios que se buscan primero para cada tipo, y sus claves. A diferencia de la app, la imagen **no tiene ninguna clave integrada**: TMDB (películas y series) necesita su propia clave, gratuita en [themoviedb.org](https://www.themoviedb.org/settings/api). Deezer, MusicBrainz y Open Library funcionan sin clave. Haga clic en un servicio, pegue la clave, **Guardar** y luego **Probar**. Las claves se guardan cifradas y no vuelven a mostrarse. Las claves dadas por variables de entorno, como `API_KEY_TMDB_V4`, aparecen como *Definida por una variable de entorno* y no se pueden cambiar desde la interfaz.
 - **Apariencia**: el **tema**, **Oscuro** (por defecto), **Claro** o **Sistema**, guardado en cada navegador, y el **idioma** de la interfaz y de los nombres de carpeta.
@@ -206,6 +221,7 @@ El **Historial** enumera sus órdenes por día, con su hora, su tipo, sus archiv
 
 - Un **enlace duro** o una **copia** se borra: el original nunca se movió. Una copia convertida a MKV, o en la que se escribieron idiomas o información, también se borra mientras su original esté ahí.
 - Un archivo **movido** vuelve a su carpeta anterior.
+- Un **cambio de nombre a mano** se deshace con **Volver a los nombres anteriores**, y un subtítulo que usted añadió, con **Quitar este subtítulo**.
 
 Deshacer nunca sustituye un archivo, como en la app (vea [Historial y deshacer](/es/guide/history#lo-que-hace-deshacer)).
 

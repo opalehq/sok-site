@@ -18,6 +18,8 @@ S.O.K trouve le numéro de saison et d'épisode dans chaque nom de fichier. Les 
 
 Un fichier dont S.O.K ne sait pas lire le nom peut être décrit dans [Réglages → Formats d'entrée](/fr/guide/settings#formats-dentrée).
 
+Pour un épisode sans numéro déjà dans votre bibliothèque, comme `Saison 2/05 - Le titre.mkv`, la [vérification de la bibliothèque](/fr/guide/library) le cherche sur TMDB et propose son nom.
+
 **Formats pris en charge :** `.mkv`, `.mp4`, `.avi`, `.mov`, `.wmv`, `.flv`, `.webm`, `.m4v`, `.mpg`, `.mpeg`, `.3gp`, `.ogv`, `.ts`, `.m2ts`
 
 ## Étape par étape

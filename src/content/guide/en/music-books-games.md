@@ -33,11 +33,11 @@ With **Write the information into the tracks** on (in [Settings → Music](/guid
 
 ### An album you already have
 
-When your library already has an album, S.O.K compares it track by track. With **Replace an MP3 with a FLAC** on, an album in FLAC replaces the same tracks in MP3 once you click **Replace**; the old tracks go to the S.O.K trash. Off (the default), both stay.
+When your library already has an album, S.O.K compares it track by track. With **Replace with a better version** on, an album in FLAC replaces the same tracks in MP3, or in FLAC of a lower real resolution (what the sound holds, not what the file says), once you click **Replace**; the old tracks go to the S.O.K trash. Off (the default), both stay.
 
 ### Suspect FLAC
 
-With **Find suspect FLAC** on (the default), S.O.K reads the sound of each FLAC, WAV and AIFF file, about a second and a half per track, and flags the ones likely made from a compressed file (MP3, AAC…): their highs are cut, or they keep the traces of an encoder. Such a track is said *Suspect FLAC*: it is still sorted, but it never replaces an MP3 on its own. The [library check](/guide/library) flags the suspect FLAC already in your library too.
+With **Find suspect FLAC** on (the default), S.O.K reads the sound of each FLAC, WAV and AIFF file, about a second per track, and flags the ones likely made from a compressed file (MP3, AAC…): their highs are cut, or they keep the traces of an encoder. Such a track is said *Suspect FLAC*: it is still sorted, but it never replaces anything on its own. The [library check](/guide/library) flags the suspect FLAC already in your library too.
 
 **Databases:** Deezer and MusicBrainz (free), Spotify (with a connection) and Last.fm (with a personal key).
 

@@ -105,13 +105,19 @@ Quand la série a plusieurs dossiers, la ligne attend : la scène demande **Dans
 
 Les sous-titres suivent leur vidéo (`Film.fr.srt` devient `Dune (2021).fr.srt`), comme dans l'app : ceux d'un dossier `Subs` aussi, et S.O.K lit le texte des sous-titres sans langue pour l'ajouter (voir [Réglages → Comportement](/fr/guide/settings#sous-titres)).
 
+### Sous-titres manquants
+
+Avec **Télécharger les sous-titres manquants** activé, dans **Réglages → Sous-titres**, S.O.K Server cherche sur OpenSubtitles.com, après chaque rangement, les sous-titres qui manquent à une vidéo, dans les langues que vous choisissez. Il ne prend que des sous-titres faits pour votre version de la vidéo, et aucun dans la langue de son audio. Aucune clé n'est nécessaire ; un compte OpenSubtitles est facultatif et donne plus de téléchargements par jour. Pour trouver les bons, S.O.K envoie une empreinte de la vidéo, jamais la vidéo elle-même. Désactivé par défaut.
+
+**Où les mettre** propose **À côté de la vidéo** (par défaut) ou **Dans le MKV**, qui prend aussi les sous-titres arrivés avec la vidéo. Le MKV est alors réécrit, donc pas avec les liens durs. Pour un seul film ou épisode, **Ajouter des sous-titres** sur sa fiche de la [bibliothèque](#vérification-de-la-bibliothèque) liste les sous-titres qui existent et ajoute celui que vous choisissez.
+
 ## Les vidéos elles-mêmes
 
 Trois interrupteurs de **Réglages → Comportement** modifient les vidéos, en mode **Copier** ou **Déplacer** seulement : avec les liens durs, le fichier est celui du torrent et ne doit pas changer. Ils sont désactivés par défaut.
 
 ### Convertir les vidéos en MKV
 
-Les vidéos MP4, M4V, MOV et TS deviennent des MKV pendant qu'elles sont rangées. Seul le conteneur change : aucune qualité n'est perdue. Le nouveau MKV est vérifié (ses pistes et sa durée) avant de prendre sa place ; au moindre problème, l'original n'est pas touché et le fichier reste sur sa ligne. En mode **Déplacer**, l'original est supprimé une fois le MKV en place. Les vidéos AVI ne sont pas converties.
+Les vidéos MP4, M4V, MOV, TS et AVI deviennent des MKV pendant qu'elles sont rangées. Seul le conteneur change : aucune qualité n'est perdue. Le nouveau MKV est vérifié (ses pistes et sa durée) avant de prendre sa place ; au moindre problème, l'original n'est pas touché et le fichier reste sur sa ligne. En mode **Déplacer**, l'original est supprimé une fois le MKV en place. Un AVI dont le son se décalerait reste un AVI.
 
 ### Compléter les langues des pistes
 
@@ -131,6 +137,7 @@ S.O.K Server peut faire tout cela tout seul. Dans **Réglages → Tri automatiqu
 
 - Toutes les **5 minutes** (réglable, de 1 à 1440), le serveur regarde vos dossiers sources.
 - Un fichier est pris **une fois son téléchargement terminé** : la même taille qu'au passage précédent. Les fichiers en cours de téléchargement (`.part`, `.!qB`, `.crdownload`…) sont laissés de côté.
+- Votre client torrent peut aussi prévenir S.O.K qu'un téléchargement est terminé : il est alors rangé tout de suite. Créez la clé sous **Trier dès la fin d'un torrent**, puis copiez la commande affichée dans votre client.
 - De nouveaux fichiers terminés lancent une analyse, puis les lignes **prêtes** sont rangées. Les lignes à choisir, les introuvables et les fichiers à vérifier **vous attendent**, comme après un clic sur **Analyser**.
 - Une ligne que vous rendez prête vous-même (un résultat choisi, un dossier choisi, une langue donnée) est rangée au passage suivant, même sans nouveau fichier.
 - La page Analyse indique qu'il est activé, et les réglages montrent son dernier passage et ce qu'il a rangé.
@@ -140,6 +147,8 @@ Tout ce qu'il range est dans l'**Historique**, marqué comme rangé par le tri a
 ## Déjà dans votre bibliothèque
 
 Comme l'app, S.O.K Server compare un film ou un épisode que votre bibliothèque a déjà avec le nouveau, et ne le remplace que par une version sûrement meilleure, quand vous cliquez sur **Remplacer** (voir [Films → Déjà dans votre bibliothèque](/fr/guide/movies#déjà-dans-votre-bibliothèque)). L'ancienne copie va dans la corbeille de S.O.K, sur le même disque. Avec **Remplacer une meilleure version sans demander** activé, dans **Réglages → Tri automatique**, le tri automatique la remplace tout seul quand c'est sûr ; dans le doute, il attend **Remplacer**. Désactivé par défaut.
+
+Quand votre copie est aussi bonne ou meilleure, le nouveau fichier reste où il est, sous le filtre **Laissés**. **Mettre celui-ci à la corbeille** l'envoie dans la corbeille de S.O.K, et l'Historique le remet.
 
 ## Seedbox
 
@@ -152,11 +161,17 @@ S.O.K Server peut récupérer ce qui est terminé sur votre seedbox, puis le ran
 
 **Tester la connexion** vérifie le tout et dit ce que contient la seedbox. En SFTP, la clé de la seedbox est approuvée la première fois ; si elle change ensuite, le serveur s'arrête jusqu'à ce que vous cliquiez sur **Faire confiance à la nouvelle clé**.
 
+La première fois, S.O.K liste ce que la seedbox contient déjà et ne rapatrie rien avant votre réponse : **Tout rapatrier**, **Choisir** certains téléchargements, ou **Seulement ce qui arrive ensuite**. Vous pouvez rapatrier le reste plus tard.
+
 Un fichier est pris une fois que sa taille ne bouge plus d'un passage au suivant, et un album ou une saison arrive entier, quand tous ses fichiers sont là. Les fichiers **restent sur la seedbox**, pour que vous puissiez continuer à les partager. Un transfert coupé en route reprend au passage suivant, et le serveur vérifie la place libre avant chaque fichier. La page Analyse suit les transferts. Avec le tri automatique désactivé, ce qui arrive attend dans son dossier votre prochain **Analyser**.
 
 ## Vérification de la bibliothèque
 
 La touche **Bibliothèque**, dans l'en-tête, vérifie vos dossiers de destination comme le fait l'app : épisodes, pistes et tomes manquants, doublons, noms à corriger, dossiers vides, FLAC suspects (voir [Vérification de la bibliothèque](/fr/guide/library)). **Vérifier maintenant** la lance ; rien ne bouge avant **Corriger**, et chaque correction va dans l'Historique. Dans **Réglages → Bibliothèque**, **Vérifier la bibliothèque chaque semaine** la lance la nuit, une semaine après la dernière vérification, quand rien d'autre ne tourne (activé par défaut), et **Jours qu'un fichier reste dans la corbeille** va de 1 à 365 (30 par défaut).
+
+La page a deux côtés. **À regarder** liste les points de la vérification. **Tout** montre toute votre bibliothèque en affiches : films, séries, albums et livres, avec leur qualité, leurs épisodes et ce qui manque.
+
+Sur un film ou une série, **Renommer à la main** ouvre les noms de ses fichiers, pour ceux qu'aucun service ne connaît (un tournoi, un spectacle, des vidéos personnelles). Changez-les un par un, remplacez un texte ou numérotez-les tous d'un coup. Rien ne bouge avant **Renommer**, un nom déjà pris est refusé, et les sous-titres suivent leur vidéo. La vérification laisse ensuite ces noms tels quels.
 
 ## Notifications
 
@@ -193,8 +208,8 @@ Les réglages tiennent sur une seule page de blocs, et chaque modification est e
 
 - **Dossiers** : vos **sources** (surveillées) et les **destinations** de chaque type ; la première d'un type est celle par défaut. **BD** est le dossier des BD et des mangas de l'onglet Livres ; vide, elles vont avec les livres. Cliquez sur **Parcourir…** pour choisir un dossier du serveur.
 - **Comportement** : le **mode de fichier** (**Lien dur**, par défaut, **Copier** ou **Déplacer**), puis les mêmes interrupteurs que dans l'app (voir [Réglages](/fr/guide/settings#comportement)), les [trois interrupteurs des vidéos](#les-vidéos-elles-mêmes), **Langue incertaine** et **Garder libre sur chaque disque** (1 Go par défaut) : avant de ranger, le serveur vérifie que les disques qui reçoivent des copies gardent cette place ; sinon rien ne bouge et il indique ce qui manque. En mode lien dur, il vérifie que les liens fonctionnent entre vos dossiers, et dit quoi changer sinon, avec une touche pour passer en **Copier**.
-- **Musique** et **Livres** : les mêmes interrupteurs que dans l'app : **Remplacer un MP3 par un FLAC**, **Repérer les FLAC suspects**, les tags des pistes et la série des livres (voir [Réglages → Musique](/fr/guide/settings#musique)).
-- **Seedbox**, **Tri automatique**, **Bibliothèque** et **Notifications** : voir plus haut.
+- **Musique** et **Livres** : les mêmes interrupteurs que dans l'app : **Remplacer par une meilleure version**, **Repérer les FLAC suspects**, les tags des pistes et la série des livres (voir [Réglages → Musique](/fr/guide/settings#musique)).
+- **Sous-titres**, **Seedbox**, **Tri automatique**, **Bibliothèque** et **Notifications** : voir plus haut.
 - **Noms de fichiers** : les modèles de noms, les mêmes que dans l'app (voir [Réglages → Noms de fichiers](/fr/guide/settings#noms-de-fichiers)).
 - **Sources** : les services cherchés en premier pour chaque type, et leurs clés. Contrairement à l'app, l'image n'a **aucune clé intégrée** : TMDB (films et séries) demande votre propre clé, gratuite sur [themoviedb.org](https://www.themoviedb.org/settings/api). Deezer, MusicBrainz et Open Library fonctionnent sans clé. Cliquez sur un service, collez la clé, **Enregistrer**, puis **Tester**. Les clés sont enregistrées chiffrées, et ne sont plus jamais affichées. Les clés données par des variables d'environnement, comme `API_KEY_TMDB_V4`, apparaissent comme *Définie par une variable d'environnement* et ne peuvent pas être changées depuis l'interface.
 - **Apparence** : le **thème**, **Sombre** (par défaut), **Clair** ou **Système**, gardé dans chaque navigateur, et la **langue** de l'interface et des noms de dossiers.
@@ -206,6 +221,7 @@ L'**Historique** liste vos rangements par jour, avec leur heure, leur type, leur
 
 - Un **lien dur** ou une **copie** est supprimé : l'original n'a jamais bougé. Une copie convertie en MKV, ou dont les langues ou les infos ont été écrites, est supprimée aussi tant que son original est là.
 - Un fichier **déplacé** retourne dans son ancien dossier.
+- Un **renommage à la main** s'annule avec **Remettre les anciens noms**, et un sous-titre que vous avez ajouté avec **Retirer ce sous-titre**.
 
 Une annulation ne remplace jamais un fichier, comme dans l'app (voir [Historique et annulation](/fr/guide/history#ce-que-fait-une-annulation)).
 

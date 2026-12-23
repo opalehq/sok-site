@@ -21,6 +21,7 @@ Cliquez sur un rangement pour le voir sur la scène : d'où il vient et où il e
 - **Annuler** remet tous les fichiers du rangement, après confirmation.
 - La touche à côté d'un fichier (**Remettre ce fichier**) ne remet que ce fichier. Quand un rangement a beaucoup de fichiers, cliquez sur *et N autres fichiers* pour tous les lister.
 - **Ouvrir le dossier** montre où sont allés les fichiers.
+- Un rangement avec un **FLAC suspect** le dit sur sa ligne, et montre ces pistes en premier.
 - Un rangement annulé est marqué *Annulé*, ou *En partie annulé* quand seuls certains de ses fichiers sont revenus. Quand des fichiers ont été déplacés depuis, la ligne l'indique.
 - **Vider l'historique**, en bas, oublie tous les rangements, après confirmation. Les fichiers restent où ils sont, mais les rangements ne peuvent plus être annulés.
 

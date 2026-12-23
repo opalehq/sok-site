@@ -4,7 +4,7 @@ description: Finden Sie, was Ihrer Bibliothek fehlt, ihre Duplikate und die zu k
 order: 6.5
 ---
 
-Die **Bibliothek** schaut sich Ihre Zielordner an, die Bibliothek, die S.O.K aufgebaut hat, und listet, was einen Blick verdient: fehlende Folgen, Duplikate, Namen, die Ihrem Format nicht folgen. Sie liest nur die Namen und Größen der Dateien: Keine Datei wird geöffnet oder verändert. Vor **Korrigieren** bewegt sich nichts, und jede Korrektur lässt sich rückgängig machen.
+Die **Bibliothek** schaut sich Ihre Zielordner an, die Bibliothek, die S.O.K aufgebaut hat, und listet, was einen Blick verdient: fehlende Folgen, Duplikate, Namen, die Ihrem Format nicht folgen. Sie liest die Namen und Größen der Dateien und bei manchen den Klang oder die Qualität: Keine Datei wird verändert. Vor **Korrigieren** bewegt sich nichts, und jede Korrektur lässt sich rückgängig machen.
 
 ## Ihre Bibliothek prüfen
 
@@ -21,8 +21,8 @@ Die Startseite zeigt unter **Deine Bibliothek**, was Ihre Bibliothek enthält un
 | **Fehlende Episoden** | Nur die schon ausgestrahlten Folgen, in den Staffeln, die Sie haben, ohne die Specials. |
 | **Fehlende Titel** | Bei einem Album, das sicher bekannt ist. Bei Ausgaben, die sich unterscheiden, sagt S.O.K nichts. |
 | **Fehlende Bände** | Bei einer Buch- oder Comicreihe nur zwischen Ihrem ersten und Ihrem letzten Band: S.O.K weiß nicht, wo eine Reihe endet. |
-| **Duplikate** | Derselbe Film, dieselbe Folge, derselbe Titel oder dasselbe Buch zweimal. S.O.K behält die beste Qualität (Auflösung, Codec und HDR, Quelle; ein FLAC vor einem MP3) oder lässt Sie wählen. |
-| **Zu korrigierende Namen** | Eine Datei, deren Name Ihrem [Format](/de/guide/settings#dateinamen) nicht folgt, mit dem neuen Namen, den sie bekommen soll. |
+| **Duplikate** | Derselbe Film, dieselbe Folge, derselbe Titel oder dasselbe Buch zweimal. S.O.K behält die beste Qualität (Auflösung, Codec und HDR, Quelle; ein FLAC vor einem MP3) oder lässt Sie wählen. Zwei Fassungen oder zwei Teile eines Films sind keine Duplikate. |
+| **Zu korrigierende Namen** | Eine Datei, deren Name Ihrem [Format](/de/guide/settings#dateinamen) nicht folgt, mit dem neuen Namen, den sie bekommen soll. Eine Folge ohne Nummer bekommt den auf TMDB gefundenen Namen, wenn kein Zweifel besteht. |
 | **Falsche Staffelordner** | Eine Folge im Ordner einer anderen Staffel. |
 | **Leere Ordner** | Ein leer gebliebener Ordner, oder einer mit nur Nebendateien und ohne Medien. |
 | **Verdächtige FLAC** | Titel, die wahrscheinlich aus einer komprimierten Datei (MP3, AAC…) entstanden sind. Nur zur Information: Nichts bewegt sich. |
@@ -41,4 +41,4 @@ Jede Korrektur steht im [Verlauf](/de/guide/history) und lässt sich von dort r�
 
 ## In S.O.K Server
 
-Der Server hat dieselbe Prüfung, über die Taste **Bibliothek** in seiner Kopfzeile. Unter [Einstellungen → Bibliothek](/de/guide/server#einstellungen) startet **Die Bibliothek jede Woche prüfen** sie nachts, eine Woche nach der letzten Prüfung, wenn sonst nichts läuft; sie ist standardmäßig an und meldet nur. Siehe [S.O.K Server](/de/guide/server#bibliotheksprüfung).
+Der Server hat dieselbe Prüfung, über die Taste **Bibliothek** in seiner Kopfzeile. Unter [Einstellungen → Bibliothek](/de/guide/server#einstellungen) startet **Die Bibliothek jede Woche prüfen** sie nachts, eine Woche nach der letzten Prüfung, wenn sonst nichts läuft; sie ist standardmäßig an und meldet nur. Siehe [S.O.K Server](/de/guide/server#bibliotheksprüfung). Der Server zeigt außerdem Ihre ganze Bibliothek als Poster, benennt Dateien von Hand um und fügt Untertitel hinzu.

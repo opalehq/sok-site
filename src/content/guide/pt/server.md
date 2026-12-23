@@ -105,13 +105,19 @@ Quando a série tem várias pastas, a linha espera: a cena pergunta **Em que pas
 
 As legendas seguem o seu vídeo (`Filme.pt.srt` passa a `Dune (2021).pt.srt`), como na app: também as de uma pasta `Subs`, e o S.O.K lê o texto das legendas sem idioma para o acrescentar (consulte [Definições → Comportamento](/pt/guide/settings#legendas)).
 
+### Legendas em falta
+
+Com **Transferir as legendas em falta** ativado, em **Definições → Legendas**, o S.O.K Server procura no OpenSubtitles.com, depois de cada arrumação, as legendas que faltam a um vídeo, nos idiomas que escolher. Só aceita legendas feitas para a sua versão do vídeo, e nenhuma no idioma do seu som. Não é precisa nenhuma chave; uma conta do OpenSubtitles é opcional e dá mais transferências por dia. Para encontrar as certas, o S.O.K envia uma impressão digital do vídeo, nunca o próprio vídeo. Desativado por predefinição.
+
+**Onde as pôr** propõe **Ao lado do vídeo** (predefinição) ou **No MKV**, que inclui também as legendas que vieram com o vídeo. O MKV é então escrito de novo, por isso não com ligações físicas. Para um só filme ou episódio, **Adicionar legendas** na sua ficha da [biblioteca](#verificação-da-biblioteca) mostra as legendas que existem e adiciona a que escolher.
+
 ## Os próprios vídeos
 
 Três interruptores de **Definições → Comportamento** alteram os vídeos, só no modo **Copiar** ou **Mover**: com ligações físicas, o ficheiro é o do torrent e não pode mudar. Estão desativados por predefinição.
 
 ### Converter os vídeos para MKV
 
-Os vídeos MP4, M4V, MOV e TS passam a MKV enquanto são arrumados. Só o contentor muda: não se perde qualidade. O novo MKV é verificado (as faixas e a duração) antes de ocupar o seu lugar; ao menor problema, o original não é tocado e o ficheiro fica na sua linha. No modo **Mover**, o original é eliminado quando o MKV está no lugar. Os vídeos AVI não são convertidos.
+Os vídeos MP4, M4V, MOV, TS e AVI passam a MKV enquanto são arrumados. Só o contentor muda: não se perde qualidade. O novo MKV é verificado (as faixas e a duração) antes de ocupar o seu lugar; ao menor problema, o original não é tocado e o ficheiro fica na sua linha. No modo **Mover**, o original é eliminado quando o MKV está no lugar. Um AVI cujo som ficaria dessincronizado continua em AVI.
 
 ### Completar os idiomas das faixas
 
@@ -131,6 +137,7 @@ O S.O.K Server pode fazer tudo isto sozinho. Em **Definições → Organização
 
 - A cada **5 minutos** (pode mudar, de 1 a 1440), o servidor olha para as suas pastas de origem.
 - Um ficheiro é considerado **quando a transferência termina**: o mesmo tamanho que na passagem anterior. Os ficheiros ainda em transferência (`.part`, `.!qB`, `.crdownload`…) ficam de fora.
+- O seu cliente de torrents também pode avisar o S.O.K de que uma transferência terminou: é então arrumada de imediato. Crie a chave em **Organizar no fim do torrent** e copie o comando apresentado para o seu cliente.
 - Novos ficheiros terminados lançam uma análise, e depois as linhas **prontas** são arrumadas. As linhas a escolher, as não encontradas e os ficheiros por verificar **esperam por si**, como depois de um clique em **Analisar**.
 - Uma linha que o utilizador deixa pronta (um resultado escolhido, uma pasta escolhida, um idioma indicado) é arrumada na passagem seguinte, mesmo sem ficheiros novos.
 - A página Análise indica que está ativa, e as definições mostram a última passagem e o que arrumou.
@@ -140,6 +147,8 @@ Tudo o que arruma está no **Histórico**, marcado como arrumado pela organizaç
 ## Já na sua biblioteca
 
 Como na app, o S.O.K Server compara um filme ou um episódio que a sua biblioteca já tem com o novo, e só o substitui por uma versão com certeza melhor, depois de clicar em **Substituir** (consulte [Filmes → Já na sua biblioteca](/pt/guide/movies#já-na-sua-biblioteca)). A cópia antiga vai para o lixo do S.O.K, no mesmo disco. Com **Substituir uma versão melhor sem perguntar** ativado, em **Definições → Organização automática**, a organização automática substitui-a sozinha quando isso é certo; em caso de dúvida, espera por **Substituir**. Desativado por predefinição.
+
+Quando a sua cópia é tão boa ou melhor, o ficheiro novo fica onde está, no filtro **Deixados**. **Pôr este no lixo** envia-o para o lixo do S.O.K, e o Histórico repõe-no.
 
 ## Seedbox
 
@@ -152,11 +161,17 @@ O S.O.K Server pode ir buscar o que está terminado na sua seedbox e depois arru
 
 **Testar a ligação** verifica tudo e diz o que a seedbox contém. Em SFTP, a chave da seedbox é aceite na primeira vez; se mudar mais tarde, o servidor pára até clicar em **Confiar na nova chave**.
 
+Da primeira vez, o S.O.K mostra o que a seedbox já contém e não traz nada antes da sua resposta: **Trazer tudo**, **Escolher** algumas transferências, ou **Só o que chegar depois**. Pode trazer o resto mais tarde.
+
 Um ficheiro é recolhido quando o seu tamanho deixa de mudar de uma passagem para a seguinte, e um álbum ou uma temporada chega inteiro, quando todos os seus ficheiros lá estão. Os ficheiros **ficam na seedbox**, para poder continuar a partilhá-los. Uma transferência cortada a meio retoma na passagem seguinte, e o servidor verifica o espaço livre antes de cada ficheiro. A página Análise acompanha as transferências. Com a organização automática desativada, o que chega espera na sua pasta pelo seu próximo **Analisar**.
 
 ## Verificação da biblioteca
 
 A tecla **Biblioteca**, no cabeçalho, verifica as suas pastas de destino como a app: episódios, faixas e volumes em falta, duplicados, nomes a corrigir, pastas vazias, FLAC suspeitos (consulte [Verificação da biblioteca](/pt/guide/library)). **Verificar agora** executa-a; nada se move antes de **Corrigir**, e cada correção vai para o Histórico. Em **Definições → Biblioteca**, **Verificar a biblioteca todas as semanas** executa-a de noite, uma semana após a última verificação, quando nada mais está a correr (ativado por predefinição), e **Dias que um ficheiro fica no lixo** vai de 1 a 365 (30 por predefinição).
+
+A página tem dois lados. **A ver** lista os pontos da verificação. **Tudo** mostra toda a sua biblioteca em cartazes: filmes, séries, álbuns e livros, com a sua qualidade, os seus episódios e o que falta.
+
+Num filme ou numa série, **Mudar o nome à mão** abre os nomes dos seus ficheiros, para os que nenhum serviço conhece (um torneio, um espetáculo, vídeos pessoais). Mude-os um a um, substitua um texto ou numere-os todos de uma vez. Nada se move antes de **Mudar o nome**, um nome já ocupado é recusado, e as legendas seguem o seu vídeo. A verificação deixa depois estes nomes como estão.
 
 ## Notificações
 
@@ -193,8 +208,8 @@ As definições cabem numa só página de blocos, e cada alteração é guardada
 
 - **Pastas**: as suas **origens** (vigiadas) e os **destinos** de cada tipo; o primeiro de um tipo é o predefinido. **Banda desenhada** é a pasta da banda desenhada e da manga do separador Livros; vazio, vão com os livros. Clique em **Procurar…** para escolher uma pasta do servidor.
 - **Comportamento**: o **modo de ficheiro** (**Ligação física**, predefinido, **Copiar** ou **Mover**), depois os mesmos interruptores da app (consulte [Definições](/pt/guide/settings#comportamento)), os [três interruptores dos vídeos](#os-próprios-vídeos), **Idioma incerto** e **Manter livre em cada disco** (1 GB por predefinição): antes de arrumar, o servidor verifica se os discos que recebem cópias mantêm esse espaço; caso contrário, nada se move e indica quanto falta. No modo de ligação física, verifica se as ligações funcionam entre as suas pastas e, se não, diz o que mudar, com uma tecla para passar a **Copiar**.
-- **Música** e **Livros**: os mesmos interruptores da app: **Substituir um MP3 por um FLAC**, **Detetar FLAC suspeitos**, as etiquetas das faixas e a série dos livros (consulte [Definições → Música](/pt/guide/settings#música)).
-- **Seedbox**, **Organização automática**, **Biblioteca** e **Notificações**: veja acima.
+- **Música** e **Livros**: os mesmos interruptores da app: **Substituir por uma versão melhor**, **Detetar FLAC suspeitos**, as etiquetas das faixas e a série dos livros (consulte [Definições → Música](/pt/guide/settings#música)).
+- **Legendas**, **Seedbox**, **Organização automática**, **Biblioteca** e **Notificações**: veja acima.
 - **Nomes de ficheiros**: os modelos de nome, os mesmos da app (consulte [Definições → Nomes de ficheiros](/pt/guide/settings#nomes-de-ficheiros)).
 - **Origens**: os serviços procurados primeiro para cada tipo, e as suas chaves. Ao contrário da app, a imagem **não tem nenhuma chave incluída**: o TMDB (filmes e séries) precisa da sua própria chave, gratuita em [themoviedb.org](https://www.themoviedb.org/settings/api). O Deezer, o MusicBrainz e o Open Library funcionam sem chave. Clique num serviço, cole a chave, **Guardar** e depois **Testar**. As chaves são guardadas cifradas e nunca mais são mostradas. As chaves dadas por variáveis de ambiente, como `API_KEY_TMDB_V4`, aparecem como *Definida por uma variável de ambiente* e não podem ser alteradas na interface.
 - **Aparência**: o **tema**, **Escuro** (predefinido), **Claro** ou **Sistema**, guardado em cada navegador, e o **idioma** da interface e dos nomes das pastas.
@@ -206,6 +221,7 @@ O **Histórico** lista as suas arrumações por dia, com a hora, o tipo, os fich
 
 - Uma **ligação física** ou uma **cópia** é eliminada: o original nunca se moveu. Uma cópia convertida para MKV, ou em que foram escritos idiomas ou informações, também é eliminada enquanto o original lá estiver.
 - Um ficheiro **movido** volta para a pasta antiga.
+- Uma **mudança de nome à mão** anula-se com **Repor os nomes antigos**, e uma legenda que adicionou com **Remover esta legenda**.
 
 Uma anulação nunca substitui um ficheiro, como na app (consulte [Histórico e anulação](/pt/guide/history#o-que-faz-a-anulação)).
 

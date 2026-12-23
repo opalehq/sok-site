@@ -4,7 +4,7 @@ description: Znajdź to, czego brakuje w bibliotece, jej duplikaty i nazwy do po
 order: 6.5
 ---
 
-**Biblioteka** przegląda Twoje foldery docelowe, czyli bibliotekę zbudowaną przez S.O.K, i wymienia to, na co warto spojrzeć: brakujące odcinki, duplikaty, nazwy niezgodne z Twoim formatem. Odczytuje tylko nazwy i rozmiary plików: żaden plik nie jest otwierany ani zmieniany. Nic się nie rusza przed kliknięciem **Popraw**, a każdą poprawkę można cofnąć.
+**Biblioteka** przegląda Twoje foldery docelowe, czyli bibliotekę zbudowaną przez S.O.K, i wymienia to, na co warto spojrzeć: brakujące odcinki, duplikaty, nazwy niezgodne z Twoim formatem. Odczytuje nazwy i rozmiary plików, a z niektórych dźwięk lub jakość: żaden plik nie jest zmieniany. Nic się nie rusza przed kliknięciem **Popraw**, a każdą poprawkę można cofnąć.
 
 ## Sprawdzanie biblioteki
 
@@ -21,8 +21,8 @@ Strona główna pokazuje w **Twoja biblioteka**, co zawiera biblioteka, i ile pu
 | **Brakujące odcinki** | Tylko odcinki, które już wyemitowano, w sezonach, które są w bibliotece, bez odcinków specjalnych. |
 | **Brakujące utwory** | Albumu znanego z pewnością. Przy różniących się wydaniach S.O.K nic nie mówi. |
 | **Brakujące tomy** | Serii książek lub komiksów, tylko między pierwszym a ostatnim tomem: S.O.K nie wie, gdzie seria się kończy. |
-| **Duplikaty** | Ten sam film, odcinek, utwór lub książka dwa razy. S.O.K zachowuje najlepszą jakość (rozdzielczość, kodek i HDR, źródło; FLAC przed MP3) albo pozwala wybrać. |
-| **Nazwy do poprawy** | Plik, którego nazwa nie jest zgodna z Twoim [formatem](/pl/guide/settings#nazwy-plików), z nową nazwą do nadania. |
+| **Duplikaty** | Ten sam film, odcinek, utwór lub książka dwa razy. S.O.K zachowuje najlepszą jakość (rozdzielczość, kodek i HDR, źródło; FLAC przed MP3) albo pozwala wybrać. Dwie edycje lub dwie części filmu nie są duplikatami. |
+| **Nazwy do poprawy** | Plik, którego nazwa nie jest zgodna z Twoim [formatem](/pl/guide/settings#nazwy-plików), z nową nazwą do nadania. Odcinek bez numeru dostaje nazwę znalezioną w TMDB, gdy nie ma żadnych wątpliwości. |
 | **Złe foldery sezonów** | Odcinek w folderze innego sezonu. |
 | **Puste foldery** | Folder pusty albo zawierający tylko pliki pomocnicze, bez multimediów. |
 | **Podejrzane FLAC** | Utwory prawdopodobnie powstałe ze skompresowanego pliku (MP3, AAC…). Tylko informacja: nic się nie rusza. |
@@ -41,4 +41,4 @@ Każda poprawka trafia do [Historii](/pl/guide/history) i można ją stamtąd co
 
 ## W S.O.K Server
 
-Serwer ma to samo sprawdzanie, pod przyciskiem **Biblioteka** w nagłówku. W [Ustawienia → Biblioteka](/pl/guide/server#ustawienia) opcja **Sprawdzaj bibliotekę co tydzień** uruchamia je w nocy, tydzień po ostatnim sprawdzeniu, gdy nic innego nie działa; jest domyślnie włączona i tylko raportuje. Zob. [S.O.K Server](/pl/guide/server#sprawdzanie-biblioteki).
+Serwer ma to samo sprawdzanie, pod przyciskiem **Biblioteka** w nagłówku. W [Ustawienia → Biblioteka](/pl/guide/server#ustawienia) opcja **Sprawdzaj bibliotekę co tydzień** uruchamia je w nocy, tydzień po ostatnim sprawdzeniu, gdy nic innego nie działa; jest domyślnie włączona i tylko raportuje. Zob. [S.O.K Server](/pl/guide/server#sprawdzanie-biblioteki). Serwer pokazuje też całą bibliotekę w postaci plakatów, pozwala ręcznie zmieniać nazwy plików i dodaje napisy.

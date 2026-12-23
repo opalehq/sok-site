@@ -52,6 +52,8 @@ Film/
 ```
 Può cambiare il formato in [Impostazioni → Nomi dei file](/it/guide/settings#nomi-dei-file), per esempio per aggiungere la qualità con `{quality}`. I sottotitoli seguono il loro film (veda [Impostazioni → Comportamento](/it/guide/settings#comportamento)).
 
+Un'edizione speciale conserva il suo nome, `Heat (1995) - Director's Cut.mkv`, e un film in più file conserva le sue parti: `Dune (2021) - cd1.avi` e `Dune (2021) - cd2.avi`.
+
 ## Già nella Sua libreria
 
 Prima di sistemare, S.O.K guarda se la Sua libreria ha già il film: lo stesso file, o lo stesso film nella sua cartella. Confronta poi solo ciò che legge con certezza: la **risoluzione**, poi il **codec** e l'HDR, poi la **sorgente** (WEB, Blu-ray, Remux). La dimensione non decide mai da sola. La qualità del vecchio file viene dal suo nome, dal suo nome originale nella Cronologia, o dal file stesso quando [MKVToolNix](/it/guide/settings#strumenti) è presente.

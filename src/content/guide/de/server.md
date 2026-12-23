@@ -105,13 +105,19 @@ Hat die Serie mehrere Ordner, wartet die Zeile: Die Bühne fragt **In welchen Or
 
 Untertitel folgen ihrem Video (`Film.de.srt` wird zu `Dune (2021).de.srt`), wie in der App: auch die eines Ordners `Subs`, und S.O.K liest den Text von Untertiteln ohne Sprache, um sie hinzuzufügen (siehe [Einstellungen → Verhalten](/de/guide/settings#untertitel)).
 
+### Fehlende Untertitel
+
+Mit **Fehlende Untertitel herunterladen** an, unter **Einstellungen → Untertitel**, sucht S.O.K Server nach jeder Sortierung auf OpenSubtitles.com die Untertitel, die einem Video fehlen, in den Sprachen Ihrer Wahl. Es nimmt nur Untertitel, die für Ihre Version des Videos gemacht sind, und keine in der Sprache des Tons. Ein Schlüssel ist nicht nötig; ein OpenSubtitles-Konto ist freiwillig und erlaubt mehr Downloads am Tag. Um die richtigen zu finden, sendet S.O.K einen Fingerabdruck des Videos, nie das Video selbst. Standardmäßig aus.
+
+**Wohin damit** bietet **Neben das Video** (Standard) oder **In die MKV**, wohin auch die mitgelieferten Untertitel des Videos kommen. Das MKV wird dann neu geschrieben, also nicht mit Hardlinks. Für einen einzelnen Film oder eine Folge listet **Untertitel hinzufügen** auf der Seite des Titels in der [Bibliothek](#bibliotheksprüfung) die vorhandenen Untertitel auf und fügt den hinzu, den Sie wählen.
+
 ## Die Videos selbst
 
 Drei Schalter unter **Einstellungen → Verhalten** verändern die Videos, nur im Modus **Kopieren** oder **Verschieben**: Mit Hardlinks ist die Datei die des Torrents und darf sich nicht ändern. Sie sind standardmäßig aus.
 
 ### Videos in MKV umwandeln
 
-MP4-, M4V-, MOV- und TS-Videos werden beim Einordnen zu MKV. Nur der Container ändert sich: Es geht keine Qualität verloren. Das neue MKV wird geprüft (seine Spuren und seine Dauer), bevor es seinen Platz einnimmt; bei einem Problem bleibt das Original unberührt und die Datei auf ihrer Zeile. Im Modus **Verschieben** wird das Original gelöscht, sobald das MKV an seinem Platz ist. AVI-Videos werden nicht umgewandelt.
+MP4-, M4V-, MOV-, TS- und AVI-Videos werden beim Einordnen zu MKV. Nur der Container ändert sich: Es geht keine Qualität verloren. Das neue MKV wird geprüft (seine Spuren und seine Dauer), bevor es seinen Platz einnimmt; bei einem Problem bleibt das Original unberührt und die Datei auf ihrer Zeile. Im Modus **Verschieben** wird das Original gelöscht, sobald das MKV an seinem Platz ist. Ein AVI, dessen Ton nicht mehr synchron wäre, bleibt ein AVI.
 
 ### Spursprachen ergänzen
 
@@ -131,6 +137,7 @@ S.O.K Server kann all das selbst erledigen. Schalten Sie unter **Einstellungen �
 
 - Alle **5 Minuten** (einstellbar, von 1 bis 1440) schaut der Server in Ihre Quellordner.
 - Eine Datei wird genommen, **sobald ihr Download fertig ist**: dieselbe Größe wie beim Blick davor. Dateien, die noch laden (`.part`, `.!qB`, `.crdownload`…), bleiben außen vor.
+- Auch Ihr Torrent-Client kann S.O.K melden, dass ein Download fertig ist: Er wird dann sofort sortiert. Erstellen Sie den Schlüssel unter **Sortieren bei Torrent-Ende** und kopieren Sie den angezeigten Befehl in Ihren Client.
 - Neue fertige Dateien starten eine Analyse, dann werden die **bereiten** Zeilen eingeordnet. Die auszuwählenden, die nicht gefundenen Zeilen und die zu prüfenden Dateien **warten auf Sie**, wie nach einem Klick auf **Analysieren**.
 - Eine Zeile, die Sie selbst bereit machen (ein gewähltes Ergebnis, ein gewählter Ordner, eine angegebene Sprache), wird beim nächsten Blick eingeordnet, auch ohne neue Datei.
 - Die Seite Analyse zeigt, dass sie eingeschaltet ist, und die Einstellungen zeigen ihren letzten Blick und was sie eingeordnet hat.
@@ -140,6 +147,8 @@ Alles, was sie einordnet, steht im **Verlauf**, als von der automatischen Sortie
 ## Schon in Ihrer Bibliothek
 
 Wie in der App vergleicht S.O.K Server einen Film oder eine Folge, die Ihre Bibliothek schon hat, mit der neuen und ersetzt sie nur durch eine sicher bessere Version, sobald Sie auf **Ersetzen** klicken (siehe [Filme → Schon in Ihrer Bibliothek](/de/guide/movies#schon-in-ihrer-bibliothek)). Die alte Kopie kommt in den S.O.K-Papierkorb, auf demselben Laufwerk. Mit **Bessere Version ohne Nachfrage ersetzen** an, unter **Einstellungen → Automatische Sortierung**, ersetzt die automatische Sortierung sie von selbst, wenn es sicher ist; im Zweifel wartet sie auf **Ersetzen**. Standardmäßig aus.
+
+Ist Ihre Kopie genauso gut oder besser, bleibt die neue Datei, wo sie ist, unter dem Filter **Gelassen**. **Diese in den Papierkorb** legt sie in den S.O.K-Papierkorb, und der Verlauf holt sie zurück.
 
 ## Seedbox
 
@@ -152,11 +161,17 @@ S.O.K Server kann holen, was auf Ihrer Seedbox fertig ist, und es dann wie den R
 
 **Verbindung testen** prüft alles und sagt, was die Seedbox enthält. Bei SFTP wird dem Schlüssel der Seedbox beim ersten Mal vertraut; ändert er sich später, hält der Server an, bis Sie auf **Dem neuen Schlüssel vertrauen** klicken.
 
+Beim ersten Mal listet S.O.K auf, was schon auf der Seedbox liegt, und holt vor Ihrer Antwort nichts: **Alles holen**, einzelne Downloads **Auswählen** oder **Nur was danach ankommt**. Den Rest können Sie später holen.
+
 Eine Datei wird geholt, wenn sich ihre Größe von einem Durchgang zum nächsten nicht mehr ändert, und ein Album oder eine Staffel kommt ganz an, sobald alle ihre Dateien da sind. Die Dateien **bleiben auf der Seedbox**, Sie können sie also weiter teilen. Eine auf halbem Weg unterbrochene Übertragung geht beim nächsten Durchgang weiter, und der Server prüft vor jeder Datei den freien Platz. Die Seite Analyse verfolgt die Übertragungen. Bei ausgeschalteter automatischer Sortierung wartet, was ankommt, in seinem Ordner auf Ihr nächstes **Analysieren**.
 
 ## Bibliotheksprüfung
 
 Die Taste **Bibliothek** in der Kopfzeile prüft Ihre Zielordner wie die App: fehlende Folgen, Titel und Bände, Duplikate, zu korrigierende Namen, leere Ordner, verdächtige FLAC (siehe [Bibliotheksprüfung](/de/guide/library)). **Jetzt prüfen** startet sie; vor **Korrigieren** bewegt sich nichts, und jede Korrektur steht im Verlauf. Unter **Einstellungen → Bibliothek** startet **Die Bibliothek jede Woche prüfen** sie nachts, eine Woche nach der letzten Prüfung, wenn sonst nichts läuft (standardmäßig an), und **Tage, die eine Datei im Papierkorb bleibt** reicht von 1 bis 365 (standardmäßig 30).
+
+Die Seite hat zwei Ansichten. **Zu prüfen** listet die Punkte der Prüfung. **Alles** zeigt Ihre ganze Bibliothek als Poster: Filme, Serien, Alben und Bücher, mit ihrer Qualität, ihren Folgen und dem, was fehlt.
+
+Bei einem Film oder einer Serie öffnet **Von Hand umbenennen** die Namen der Dateien, für alles, was kein Dienst kennt (ein Turnier, eine Aufführung, private Videos). Ändern Sie sie einzeln, ersetzen Sie einen Text oder nummerieren Sie alle auf einmal. Vor **Umbenennen** bewegt sich nichts, ein schon vergebener Name wird abgelehnt, und Untertitel folgen ihrem Video. Die Prüfung lässt diese Namen danach, wie sie sind.
 
 ## Benachrichtigungen
 
@@ -193,8 +208,8 @@ Die Einstellungen sind eine einzige Seite mit Blöcken, und jede Änderung wird 
 
 - **Ordner**: Ihre **Quellen** (überwacht) und die **Ziele** jedes Typs; das erste eines Typs ist sein Standard. **Comics** ist der Ordner der Comics und Manga der Seite Bücher; leer, kommen sie zu den Büchern. Klicken Sie auf **Durchsuchen…**, um einen Ordner des Servers zu wählen.
 - **Verhalten**: der **Dateimodus** (**Hardlink**, Standard, **Kopieren** oder **Verschieben**), dann dieselben Schalter wie in der App (siehe [Einstellungen](/de/guide/settings#verhalten)), die [drei Schalter der Videos](#die-videos-selbst), **Unsichere Sprache** und **Auf jedem Laufwerk frei halten** (standardmäßig 1 GB): Vor dem Einordnen prüft der Server, dass die Laufwerke, die Kopien erhalten, diesen Platz behalten; sonst bewegt sich nichts, und er sagt, wie viel fehlt. Im Hardlink-Modus prüft er, ob die Links zwischen Ihren Ordnern funktionieren, und sagt sonst, was zu ändern ist, mit einer Taste für **Kopieren**.
-- **Musik** und **Bücher**: dieselben Schalter wie in der App: **Ein MP3 durch ein FLAC ersetzen**, **Verdächtige FLAC erkennen**, die Tags der Titel und die Reihe der Bücher (siehe [Einstellungen → Musik](/de/guide/settings#musik)).
-- **Seedbox**, **Automatische Sortierung**, **Bibliothek** und **Benachrichtigungen**: siehe oben.
+- **Musik** und **Bücher**: dieselben Schalter wie in der App: **Durch eine bessere Version ersetzen**, **Verdächtige FLAC erkennen**, die Tags der Titel und die Reihe der Bücher (siehe [Einstellungen → Musik](/de/guide/settings#musik)).
+- **Untertitel**, **Seedbox**, **Automatische Sortierung**, **Bibliothek** und **Benachrichtigungen**: siehe oben.
 - **Dateinamen**: die Namensmodelle, dieselben wie in der App (siehe [Einstellungen → Dateinamen](/de/guide/settings#dateinamen)).
 - **Quellen**: die zuerst gesuchten Dienste jedes Typs und ihre Schlüssel. Anders als die App hat das Image **keinen integrierten Schlüssel**: TMDB (Filme und Serien) braucht Ihren eigenen Schlüssel, kostenlos auf [themoviedb.org](https://www.themoviedb.org/settings/api). Deezer, MusicBrainz und Open Library funktionieren ohne. Klicken Sie auf einen Dienst, fügen Sie den Schlüssel ein, **Speichern**, dann **Testen**. Schlüssel werden verschlüsselt gespeichert und nie wieder angezeigt. Schlüssel aus Umgebungsvariablen, etwa `API_KEY_TMDB_V4`, erscheinen als *Durch eine Umgebungsvariable gesetzt* und lassen sich in der Oberfläche nicht ändern.
 - **Erscheinungsbild**: das **Design**, **Dunkel** (Standard), **Hell** oder **System**, in jedem Browser gespeichert, und die **Sprache** der Oberfläche und der Ordnernamen.
@@ -206,6 +221,7 @@ Der **Verlauf** listet Ihre Sortierungen nach Tag, mit Uhrzeit, Typ, Dateien, wo
 
 - Ein **Hardlink** oder eine **Kopie** wird gelöscht: Das Original hat sich nie bewegt. Eine in MKV umgewandelte Kopie, oder eine, in die Sprachen oder Infos geschrieben wurden, wird ebenfalls gelöscht, solange ihr Original da ist.
 - Eine **verschobene** Datei kehrt in ihren alten Ordner zurück.
+- Eine **Umbenennung von Hand** machen Sie mit **Alte Namen wiederherstellen** rückgängig, einen hinzugefügten Untertitel mit **Diesen Untertitel entfernen**.
 
 Rückgängig ersetzt nie eine Datei, wie in der App (siehe [Verlauf und Rückgängig](/de/guide/history#was-rückgängig-bewirkt)).
 

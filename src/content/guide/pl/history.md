@@ -21,6 +21,7 @@ Kliknięcie porządkowania pokazuje je na scenie: skąd pochodziło i dokąd tra
 - **Cofnij** przywraca wszystkie pliki porządkowania, po potwierdzeniu.
 - Przycisk obok pliku (**Przywróć ten plik**) przywraca tylko ten plik. Gdy porządkowanie ma wiele plików, kliknięcie *i N innych plików* wyświetla je wszystkie.
 - **Otwórz folder** pokazuje, dokąd trafiły pliki.
+- Porządkowanie, w którym jest **Podejrzany FLAC**, mówi o tym w swoim wierszu i pokazuje te utwory jako pierwsze.
 - Cofnięte porządkowanie jest oznaczone *Cofnięto*, a *Częściowo cofnięto*, gdy wróciła tylko część plików. Jeśli od tego czasu pliki zostały przeniesione, wiersz to podaje.
 - **Wyczyść historię**, na dole, zapomina wszystkie porządki, po potwierdzeniu. Pliki zostają na miejscu, ale porządków nie da się już cofnąć.
 

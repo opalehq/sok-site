@@ -32,11 +32,11 @@ Con **Scrivi le informazioni nei brani** attivo (in [Impostazioni → Musica](/i
 
 ### Un album già presente
 
-Quando la Sua libreria ha già un album, S.O.K lo confronta brano per brano. Con **Sostituire un MP3 con un FLAC** attivo, un album in FLAC sostituisce gli stessi brani in MP3 quando clicca su **Sostituisci**; i vecchi brani vanno nel cestino di S.O.K. Disattivato (l'impostazione predefinita), restano entrambi.
+Quando la Sua libreria ha già un album, S.O.K lo confronta brano per brano. Con **Sostituire con una versione migliore** attivo, un album in FLAC sostituisce gli stessi brani in MP3, o in FLAC di risoluzione reale inferiore (ciò che il suono contiene, non ciò che dice il file), quando clicca su **Sostituisci**; i vecchi brani vanno nel cestino di S.O.K. Disattivato (l'impostazione predefinita), restano entrambi.
 
 ### FLAC sospetti
 
-Con **Individuare i FLAC sospetti** attivo (l'impostazione predefinita), S.O.K legge il suono di ogni file FLAC, WAV e AIFF, circa un secondo e mezzo per brano, e segnala quelli probabilmente ricavati da un file compresso (MP3, AAC…): i loro acuti sono tagliati, oppure conservano le tracce di un codificatore. Un brano così è detto *FLAC sospetto*: viene comunque sistemato, ma non sostituisce mai un MP3 da solo. La [verifica della libreria](/it/guide/library) segnala anche i FLAC sospetti già presenti nella Sua libreria.
+Con **Individuare i FLAC sospetti** attivo (l'impostazione predefinita), S.O.K legge il suono di ogni file FLAC, WAV e AIFF, circa un secondo per brano, e segnala quelli probabilmente ricavati da un file compresso (MP3, AAC…): i loro acuti sono tagliati, oppure conservano le tracce di un codificatore. Un brano così è detto *FLAC sospetto*: viene comunque sistemato, ma non sostituisce mai nulla da solo. La [verifica della libreria](/it/guide/library) segnala anche i FLAC sospetti già presenti nella Sua libreria.
 
 **Database:** Deezer e MusicBrainz (gratuiti), Spotify (con una connessione) e Last.fm (con una chiave personale).
 

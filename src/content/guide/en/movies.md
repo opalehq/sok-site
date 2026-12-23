@@ -53,6 +53,8 @@ Movies/
 
 You can change the format in [Settings → File names](/guide/settings#file-names), for example to add the quality with `{quality}`. Subtitles follow their movie (see [Settings → Behavior](/guide/settings#behavior)).
 
+A special edition keeps its name, `Heat (1995) - Director's Cut.mkv`, and a movie in several files keeps its parts: `Dune (2021) - cd1.avi` and `Dune (2021) - cd2.avi`.
+
 ## Already in your library
 
 Before sorting, S.O.K looks whether your library already has the movie: the same file, or the same movie in its folder. It then compares only what it reads for sure: the **resolution**, then the **codec** and the HDR, then the **source** (WEB, Blu-ray, Remux). The size never decides on its own. The quality of the old file comes from its name, from its original name in the History, or from the file itself when [MKVToolNix](/guide/settings#tools) is there.

@@ -101,7 +101,7 @@ Napisy z folderu **`Subs`** (lub `Subtitles`) obok filmu również za nim podą�
 
 ## Muzyka
 
-- **Zastępuj MP3 plikiem FLAC**: album w FLAC zastępuje ten sam album w MP3 po kliknięciu **Zastąp**. Domyślnie wyłączone: zostają oba.
+- **Zastępuj lepszą wersją**: album w FLAC zastępuje ten sam album w MP3 albo w FLAC o niższej rzeczywistej jakości po kliknięciu **Zastąp**. Domyślnie wyłączone: zostają oba.
 - **Wykrywaj podejrzane FLAC**: czyta dźwięk utworów bezstratnych i oznacza te, które prawdopodobnie powstały ze skompresowanego pliku. Domyślnie włączone.
 - **Zapisuj informacje w utworach** oraz **Zastępuj istniejące informacje**: zob. [Muzyka → Tagi i okładka](/pl/guide/music-books-games#tagi-i-okładka). Domyślnie wyłączone i niemożliwe przy twardych dowiązaniach.
 

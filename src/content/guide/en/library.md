@@ -4,7 +4,7 @@ description: Find what your library lacks, its duplicates and the names to fix, 
 order: 6.5
 ---
 
-The **Library** looks at your destination folders, the library S.O.K built, and lists what deserves a look: missing episodes, duplicates, names that do not follow your format. It only reads the names and sizes of the files: no file is opened or changed. Nothing moves before you click **Fix**, and every fix can be undone.
+The **Library** looks at your destination folders, the library S.O.K built, and lists what deserves a look: missing episodes, duplicates, names that do not follow your format. It reads the names and sizes of the files, and the sound or the quality of some: no file is changed. Nothing moves before you click **Fix**, and every fix can be undone.
 
 ## Check your library
 
@@ -21,8 +21,8 @@ The home page shows what your library holds under **Your library**, and how many
 | **Missing episodes** | Only the episodes already aired, in the seasons you have, without the specials. |
 | **Missing tracks** | Of an album known for sure. With editions that differ, S.O.K says nothing. |
 | **Missing volumes** | Of a book or comic series, only between your first and your last volume: S.O.K does not know where a series ends. |
-| **Duplicates** | The same movie, episode, track or book twice. S.O.K keeps the best quality (resolution, codec and HDR, source; a FLAC before an MP3), or lets you pick. |
-| **Names** | A file whose name does not follow your [format](/guide/settings#file-names), with the new name to give it. |
+| **Duplicates** | The same movie, episode, track or book twice. S.O.K keeps the best quality (resolution, codec and HDR, source; a FLAC before an MP3), or lets you pick. Two editions or two parts of a movie are not duplicates. |
+| **Names** | A file whose name does not follow your [format](/guide/settings#file-names), with the new name to give it. An episode without a number gets the name found on TMDB, when there is no doubt. |
 | **Season folders** | An episode in the folder of another season. |
 | **Empty folders** | A folder left empty, or with only side files and no media left. |
 | **Suspect FLAC** | Tracks likely made from a compressed file (MP3, AAC…). For information only: nothing moves. |
@@ -41,4 +41,4 @@ Each fix goes to the [History](/guide/history) and can be undone from there. A d
 
 ## In S.O.K Server
 
-The server has the same check, from the **Library** key of its header. In [Settings → Library](/guide/server#settings), **Check the library each week** runs it at night, a week after the last check, when nothing else runs; it is on by default and only reports. See [S.O.K Server](/guide/server#library-check).
+The server has the same check, from the **Library** key of its header. In [Settings → Library](/guide/server#settings), **Check the library each week** runs it at night, a week after the last check, when nothing else runs; it is on by default and only reports. See [S.O.K Server](/guide/server#library-check). The server also shows your whole library as posters, renames files by hand and adds subtitles.

@@ -21,6 +21,7 @@ Clique numa arrumação para a ver na cena: de onde veio e para onde foi, a tran
 - **Anular** repõe todos os ficheiros da arrumação, depois de uma confirmação.
 - A tecla ao lado de um ficheiro (**Repor este ficheiro**) repõe apenas esse ficheiro. Quando uma arrumação tem muitos ficheiros, clique em *e mais N ficheiros* para os listar todos.
 - **Abrir a pasta** mostra para onde foram os ficheiros.
+- Uma arrumação com um **FLAC suspeito** indica-o na sua linha, e mostra essas faixas primeiro.
 - Uma arrumação anulada fica marcada como *Anulado*, ou *Anulado em parte* quando só alguns dos seus ficheiros voltaram. Quando houve ficheiros movidos entretanto, a linha indica-o.
 - **Limpar o histórico**, em baixo, esquece todas as arrumações, depois de uma confirmação. Os ficheiros ficam onde estão, mas as arrumações deixam de poder ser anuladas.
 

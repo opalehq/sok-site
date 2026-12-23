@@ -52,6 +52,8 @@ Filmy/
 ```
 Format można zmienić w [Ustawienia → Nazwy plików](/pl/guide/settings#nazwy-plików), na przykład aby dodać jakość za pomocą `{quality}`. Napisy podążają za swoim filmem (zob. [Ustawienia → Zachowanie](/pl/guide/settings#zachowanie)).
 
+Edycja specjalna zachowuje swoją nazwę, `Heat (1995) - Director's Cut.mkv`, a film w kilku plikach zachowuje swoje części: `Dune (2021) - cd1.avi` i `Dune (2021) - cd2.avi`.
+
 ## Już w bibliotece
 
 Przed porządkowaniem S.O.K sprawdza, czy biblioteka ma już ten film: ten sam plik albo ten sam film w jego folderze. Porównuje wtedy tylko to, co odczytuje z pewnością: **rozdzielczość**, potem **kodek** i HDR, potem **źródło** (WEB, Blu-ray, Remux). Sam rozmiar nigdy nie rozstrzyga. Jakość starego pliku pochodzi z jego nazwy, z jego pierwotnej nazwy w Historii albo z samego pliku, gdy jest [MKVToolNix](/pl/guide/settings#narzędzia).

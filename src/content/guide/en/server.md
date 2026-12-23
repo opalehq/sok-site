@@ -105,13 +105,19 @@ When the series has several folders, the row waits: the scene asks **Which folde
 
 Subtitles follow their video (`Movie.fr.srt` becomes `Dune (2021).fr.srt`), as in the app: those of a `Subs` folder too, and S.O.K reads the text of a subtitle without a language to add it (see [Settings → Behavior](/guide/settings#subtitles)).
 
+### Missing subtitles
+
+With **Download missing subtitles** on, in **Settings → Subtitles**, S.O.K Server looks on OpenSubtitles.com after each sort for the subtitles a video lacks, in the languages you choose. It takes only a subtitle made for your version of the video, and none in the language of its sound. No key is needed; an OpenSubtitles account is optional and gives more downloads a day. To find the right one, S.O.K sends a fingerprint of the video, never the video itself. Off by default.
+
+**Where to put them** chooses between **Next to the video** (the default) and **In the MKV**, which also takes in the subtitles that came with the video. The MKV is then written again, so not with hard links. For a single movie or episode, **Add subtitles** on its page in the [library](#library-check) lists the subtitles that exist and adds the one you pick.
+
 ## The videos themselves
 
 Three switches of **Settings → Behavior** change the videos, in **Copy** or **Move** mode only: with hard links, the file is the torrent's and must not change. They are off by default.
 
 ### Convert videos to MKV
 
-The MP4, M4V, MOV and TS videos become MKV while they are put away. Only the container changes: no quality is lost. The new MKV is checked (its tracks and its duration) before it takes its place; if anything is wrong, the original is untouched and the file stays on its row. In **Move** mode, the original is deleted once the MKV is in place. AVI videos are not converted.
+The MP4, M4V, MOV, TS and AVI videos become MKV while they are put away. Only the container changes: no quality is lost. The new MKV is checked (its tracks and its duration) before it takes its place; if anything is wrong, the original is untouched and the file stays on its row. In **Move** mode, the original is deleted once the MKV is in place. An AVI whose sound would go out of sync stays an AVI.
 
 ### Fill in track languages
 
@@ -131,6 +137,7 @@ S.O.K Server can do all of this on its own. In **Settings → Automatic sorting*
 
 - Every **5 minutes** (you can change it, from 1 to 1440), the server looks at your source folders.
 - A file is taken **once its download is finished**: the same size as at the look before. Files still downloading (`.part`, `.!qB`, `.crdownload`…) are left out.
+- Your torrent client can also tell S.O.K that a download is finished: it is then sorted at once. Create the key under **Sort as soon as a torrent ends**, and copy the command shown into your client.
 - New finished files start an analysis, then the **Ready** rows are put away. The rows to pick, the ones not found and the files to check **wait for you**, as after a click on **Analyze**.
 - A row you make Ready yourself (a result picked, a folder chosen, a language given) is put away at the next look, even with no new file.
 - The Analysis page says that it is on, and the settings show its last look and what it put away.
@@ -140,6 +147,8 @@ Everything it puts away is in the **History**, marked as made by the automatic s
 ## Already in your library
 
 As in the app, S.O.K Server compares a movie or an episode your library already has with the new one, and replaces it only with a surely better version, once you click **Replace** (see [Movies → Already in your library](/guide/movies#already-in-your-library)). The old copy goes to the S.O.K trash, on the same disk. With **Replace a better version without asking** on, in **Settings → Automatic sorting**, the automatic sorting replaces it on its own when that is sure; when in doubt, it waits for **Replace**. Off by default.
+
+When your copy is as good or better, the new file stays where it is, under the **Left** filter. **Put this one in the trash** sends it to the S.O.K trash, and the History brings it back.
 
 ## Seedbox
 
@@ -152,11 +161,17 @@ S.O.K Server can fetch what is finished on your seedbox, then sort it like the r
 
 **Test the connection** checks it all and says what the seedbox holds. In SFTP, the key of the seedbox is trusted the first time; if it changes later, the server stops until you click **Trust the new key**.
 
+The first time, S.O.K lists what the seedbox already holds and fetches nothing before your answer: **Fetch everything**, **Choose** some downloads, or **Only what arrives next**. You can fetch the rest later.
+
 A file is taken once its size no longer moves from one pass to the next, and an album or a season arrives whole, once all its files are there. The files **stay on the seedbox**, so you can keep sharing them. A transfer cut halfway resumes at the next pass, and the server checks the free room before each file. The Analysis page follows the transfers. With the automatic sorting off, what arrives waits in its folder for your next **Analyze**.
 
 ## Library check
 
 The **Library** key, in the header, checks your destination folders as the app does: missing episodes, tracks and volumes, duplicates, names to fix, empty folders, suspect FLAC (see [Library check](/guide/library)). **Check now** runs it; nothing moves before **Fix**, and each fix goes to the History. In **Settings → Library**, **Check the library each week** runs it at night, a week after the last check, when nothing else runs (on by default), and **Days a file stays in the trash** goes from 1 to 365 (30 by default).
+
+The page has two sides. **To look at** lists the points of the check. **Everything** shows your whole library as posters: movies, series, albums and books, with their quality, their episodes and what is missing.
+
+On a movie or a series, **Rename by hand** opens the names of its files, for those no service knows (a tournament, a show, home videos). Change them one by one, replace a text or number them all at once. Nothing moves before **Rename**, a name already taken is refused, and the subtitles follow their video. The check then leaves these names as they are.
 
 ## Notifications
 
@@ -193,8 +208,8 @@ The settings are one page of blocks, and every change is saved right away. At th
 
 - **Folders**: your **source folders** (watched) and the **destinations** of each type; the first one of a type is its default. **Comics** is the folder of the comics and manga of the Books tab; empty, they go with the books. Click **Browse…** to pick a folder of the server.
 - **Behavior**: the **file mode** (**Hard link**, the default, **Copy** or **Move**), then the same switches as in the app (see [Settings](/guide/settings#behavior)), the [three switches of the videos](#the-videos-themselves), **Unsure language** and **Keep free on each disk** (1 GB by default): before putting files away, the server checks that the disks that receive copies keep that room; if not, nothing moves and it says how much is missing. In hard link mode, it checks that the links work between your folders, and says what to change when they do not, with a key to use **Copy**.
-- **Music** and **Books**: the same switches as in the app: **Replace an MP3 with a FLAC**, **Find suspect FLAC**, the tags of the tracks and the series of the books (see [Settings → Music](/guide/settings#music)).
-- **Seedbox**, **Automatic sorting**, **Library** and **Notifications**: see above.
+- **Music** and **Books**: the same switches as in the app: **Replace with a better version**, **Find suspect FLAC**, the tags of the tracks and the series of the books (see [Settings → Music](/guide/settings#music)).
+- **Subtitles**, **Seedbox**, **Automatic sorting**, **Library** and **Notifications**: see above.
 - **File names**: the name models, the same as in the app (see [Settings → File names](/guide/settings#file-names)).
 - **Sources**: the services searched first for each type, and their keys. Unlike the app, the image has **no built-in key**: TMDB (movies and TV shows) needs your own key, free on [themoviedb.org](https://www.themoviedb.org/settings/api). Deezer, MusicBrainz and Open Library work without one. Click a service, paste the key, **Save**, then **Test**. Keys are stored encrypted, and never shown again. Keys given by environment variables, such as `API_KEY_TMDB_V4`, show as *Set by an environment variable* and cannot be changed from the interface.
 - **Appearance**: the **theme**, **Dark** (the default), **Light** or **System**, kept in each browser, and the **language** of the interface and of the folder names.
@@ -206,6 +221,7 @@ The settings are one page of blocks, and every change is saved right away. At th
 
 - A **hard link** or a **copy** is deleted: the original never moved. A copy converted to MKV, or whose languages or information were written, is deleted too while its original is there.
 - A **moved** file goes back to its old folder.
+- A **rename by hand** is undone with **Put the old names back**, and a subtitle you added with **Remove this subtitle**.
 
 An undo never replaces a file, as in the app (see [History and undo](/guide/history#what-an-undo-does)).
 

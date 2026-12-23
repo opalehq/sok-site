@@ -101,7 +101,7 @@ O **MKVToolNix** lê a resolução e o codec de um vídeo cujo nome não diz nad
 
 ## Música
 
-- **Substituir um MP3 por um FLAC**: um álbum em FLAC substitui o mesmo álbum em MP3, depois de clicar em **Substituir**. Desativado por predefinição: ficam ambos.
+- **Substituir por uma versão melhor**: um álbum em FLAC substitui o mesmo álbum em MP3, ou em FLAC de qualidade real inferior, depois de clicar em **Substituir**. Desativado por predefinição: ficam ambos.
 - **Detetar FLAC suspeitos**: lê o som das faixas sem perdas e assinala as que provavelmente foram feitas a partir de um ficheiro comprimido. Ativado por predefinição.
 - **Escrever as informações nas faixas**, e **Substituir as informações que já existem**: consulte [Música → Etiquetas e capa](/pt/guide/music-books-games#etiquetas-e-capa). Desativado por predefinição, e não com ligações físicas.
 

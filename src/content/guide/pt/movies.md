@@ -52,6 +52,8 @@ Filmes/
 ```
 Pode mudar o formato em [Definições → Nomes de ficheiros](/pt/guide/settings#nomes-de-ficheiros), por exemplo para acrescentar a qualidade com `{quality}`. As legendas seguem o seu filme (consulte [Definições → Comportamento](/pt/guide/settings#comportamento)).
 
+Uma edição especial mantém o seu nome, `Heat (1995) - Director's Cut.mkv`, e um filme em vários ficheiros mantém as suas partes: `Dune (2021) - cd1.avi` e `Dune (2021) - cd2.avi`.
+
 ## Já na sua biblioteca
 
 Antes de arrumar, o S.O.K vê se a sua biblioteca já tem o filme: o mesmo ficheiro, ou o mesmo filme na sua pasta. Compara então apenas o que lê com certeza: a **resolução**, depois o **codec** e o HDR, depois a **origem** (WEB, Blu-ray, Remux). O tamanho nunca decide sozinho. A qualidade do ficheiro antigo vem do seu nome, do seu nome original no Histórico, ou do próprio ficheiro quando o [MKVToolNix](/pt/guide/settings#ferramentas) está presente.

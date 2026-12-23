@@ -33,11 +33,11 @@ Avec **Écrire les infos dans les pistes** activé (dans [Réglages → Musique]
 
 ### Un album que vous avez déjà
 
-Quand votre bibliothèque a déjà un album, S.O.K le compare piste par piste. Avec **Remplacer un MP3 par un FLAC** activé, un album en FLAC remplace les mêmes pistes en MP3 quand vous cliquez sur **Remplacer** ; les anciennes pistes vont dans la corbeille de S.O.K. Désactivé (par défaut), les deux restent.
+Quand votre bibliothèque a déjà un album, S.O.K le compare piste par piste. Avec **Remplacer par une meilleure version** activé, un album en FLAC remplace les mêmes pistes en MP3, ou en FLAC d'une résolution réelle plus basse (ce que le son contient, pas ce que dit le fichier), quand vous cliquez sur **Remplacer** ; les anciennes pistes vont dans la corbeille de S.O.K. Désactivé (par défaut), les deux restent.
 
 ### FLAC suspects
 
-Avec **Repérer les FLAC suspects** activé (par défaut), S.O.K lit le son de chaque fichier FLAC, WAV et AIFF, environ une seconde et demie par piste, et signale ceux probablement faits à partir d'un fichier compressé (MP3, AAC…) : leurs aigus sont coupés, ou ils gardent les traces d'un encodeur. Une telle piste est dite *FLAC suspect* : elle est quand même rangée, mais ne remplace jamais un MP3 toute seule. La [vérification de la bibliothèque](/fr/guide/library) signale aussi les FLAC suspects déjà dans votre bibliothèque.
+Avec **Repérer les FLAC suspects** activé (par défaut), S.O.K lit le son de chaque fichier FLAC, WAV et AIFF, environ une seconde par piste, et signale ceux probablement faits à partir d'un fichier compressé (MP3, AAC…) : leurs aigus sont coupés, ou ils gardent les traces d'un encodeur. Une telle piste est dite *FLAC suspect* : elle est quand même rangée, mais ne remplace jamais rien toute seule. La [vérification de la bibliothèque](/fr/guide/library) signale aussi les FLAC suspects déjà dans votre bibliothèque.
 
 **Bases de données :** Deezer et MusicBrainz (gratuites), Spotify (avec une connexion) et Last.fm (avec une clé personnelle).
 

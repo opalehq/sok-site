@@ -21,6 +21,7 @@ Click a rename to see it on the scene: where it came from and went to, the trans
 - **Undo** puts back every file of the rename, after a confirmation.
 - The key next to a file (**Put this file back**) puts back that file only. When a rename has many files, click *and N other files* to list them all.
 - **Open the folder** shows where the files went.
+- A rename with a **Suspect FLAC** says so on its line, and shows these tracks first.
 - A rename that was undone is marked *Undone*, or *Partly undone* when only some of its files went back. When files were moved since, the line says so.
 - **Clear history**, at the bottom, forgets every rename, after a confirmation. The files stay where they are, but the renames can no longer be undone.
 

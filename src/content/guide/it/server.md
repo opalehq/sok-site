@@ -105,13 +105,19 @@ Quando la serie ha più cartelle, la riga aspetta: la scena chiede **In quale ca
 
 I sottotitoli seguono il loro video (`Film.it.srt` diventa `Dune (2021).it.srt`), come nell'app: anche quelli di una cartella `Subs`, e S.O.K legge il testo dei sottotitoli senza lingua per aggiungerla (veda [Impostazioni → Comportamento](/it/guide/settings#sottotitoli)).
 
+### Sottotitoli mancanti
+
+Con **Scarica i sottotitoli mancanti** attivo, in **Impostazioni → Sottotitoli**, S.O.K Server cerca su OpenSubtitles.com, dopo ogni ordinamento, i sottotitoli che mancano a un video, nelle lingue che sceglie. Prende solo sottotitoli fatti per la Sua versione del video, e nessuno nella lingua del suo audio. Non serve alcuna chiave; un account OpenSubtitles è facoltativo e dà più download al giorno. Per trovare quelli giusti, S.O.K invia un'impronta del video, mai il video stesso. Disattivato per impostazione predefinita.
+
+**Dove metterli** propone **Accanto al video** (l'impostazione predefinita) o **Nell'MKV**, che include anche i sottotitoli arrivati con il video. L'MKV viene allora riscritto, quindi non con i collegamenti fisici. Per un solo film o episodio, **Aggiungi sottotitoli** nella sua scheda della [libreria](#verifica-della-libreria) elenca i sottotitoli esistenti e aggiunge quello che sceglie.
+
 ## I video stessi
 
 Tre interruttori di **Impostazioni → Comportamento** modificano i video, solo in modalità **Copia** o **Sposta**: con i collegamenti fisici, il file è quello del torrent e non deve cambiare. Sono disattivati per impostazione predefinita.
 
 ### Converti i video in MKV
 
-I video MP4, M4V, MOV e TS diventano MKV mentre vengono sistemati. Cambia solo il contenitore: non si perde qualità. Il nuovo MKV viene verificato (le sue tracce e la sua durata) prima di prendere il suo posto; al minimo problema, l'originale non viene toccato e il file resta sulla sua riga. In modalità **Sposta**, l'originale viene eliminato una volta che il MKV è al suo posto. I video AVI non vengono convertiti.
+I video MP4, M4V, MOV, TS e AVI diventano MKV mentre vengono sistemati. Cambia solo il contenitore: non si perde qualità. Il nuovo MKV viene verificato (le sue tracce e la sua durata) prima di prendere il suo posto; al minimo problema, l'originale non viene toccato e il file resta sulla sua riga. In modalità **Sposta**, l'originale viene eliminato una volta che il MKV è al suo posto. Un AVI il cui audio andrebbe fuori sincrono resta un AVI.
 
 ### Completa le lingue delle tracce
 
@@ -131,6 +137,7 @@ S.O.K Server può fare tutto questo da solo. In **Impostazioni → Ordinamento a
 
 - Ogni **5 minuti** (modificabile, da 1 a 1440), il server guarda le Sue cartelle di origine.
 - Un file viene preso **quando il suo download è terminato**: la stessa dimensione del passaggio precedente. I file ancora in download (`.part`, `.!qB`, `.crdownload`…) vengono lasciati fuori.
+- Anche il Suo client torrent può avvisare S.O.K che un download è terminato: viene allora ordinato subito. Crei la chiave in **Ordina a fine torrent** e copi il comando mostrato nel Suo client.
 - I nuovi file terminati avviano un'analisi, poi le righe **pronte** vengono sistemate. Le righe da scegliere, quelle non trovate e i file da verificare **La aspettano**, come dopo un clic su **Analizza**.
 - Una riga che rende pronta Lei stesso (un risultato scelto, una cartella scelta, una lingua indicata) viene sistemata al passaggio successivo, anche senza nuovi file.
 - La pagina Analisi indica che è attivo, e le impostazioni mostrano il suo ultimo passaggio e ciò che ha sistemato.
@@ -140,6 +147,8 @@ Tutto ciò che sistema è nella **Cronologia**, segnato come sistemato dall'ordi
 ## Già nella Sua libreria
 
 Come nell'app, S.O.K Server confronta un film o un episodio che la Sua libreria ha già con il nuovo, e lo sostituisce solo con una versione sicuramente migliore, quando clicca su **Sostituisci** (veda [Film → Già nella Sua libreria](/it/guide/movies#già-nella-sua-libreria)). La vecchia copia va nel cestino di S.O.K, sullo stesso disco. Con **Sostituisci una versione migliore senza chiedere** attivo, in **Impostazioni → Ordinamento automatico**, l'ordinamento automatico la sostituisce da solo quando è sicuro; nel dubbio, aspetta **Sostituisci**. Disattivato per impostazione predefinita.
+
+Quando la Sua copia è altrettanto buona o migliore, il nuovo file resta dov'è, sotto il filtro **Lasciati**. **Metti questo nel cestino** lo manda nel cestino di S.O.K, e la Cronologia lo ripristina.
 
 ## Seedbox
 
@@ -152,11 +161,17 @@ S.O.K Server può recuperare ciò che è finito sulla Sua seedbox, poi sistemarl
 
 **Prova la connessione** verifica tutto e dice cosa contiene la seedbox. In SFTP, la chiave della seedbox viene considerata affidabile la prima volta; se in seguito cambia, il server si ferma finché non clicca su **Fidati della nuova chiave**.
 
+La prima volta, S.O.K elenca ciò che la seedbox contiene già e non recupera nulla prima della Sua risposta: **Recupera tutto**, **Scegli** alcuni download, oppure **Solo ciò che arriva dopo**. Può recuperare il resto più tardi.
+
 Un file viene preso quando la sua dimensione non cambia più da un passaggio al successivo, e un album o una stagione arriva intero, quando tutti i suoi file ci sono. I file **restano sulla seedbox**, così può continuare a condividerli. Un trasferimento interrotto a metà riprende al passaggio successivo, e il server verifica lo spazio libero prima di ogni file. La pagina Analisi segue i trasferimenti. Con l'ordinamento automatico disattivato, ciò che arriva aspetta nella sua cartella il Suo prossimo **Analizza**.
 
 ## Verifica della libreria
 
 Il tasto **Libreria**, nell'intestazione, verifica le Sue cartelle di destinazione come fa l'app: episodi, tracce e volumi mancanti, duplicati, nomi da correggere, cartelle vuote, FLAC sospetti (veda [Verifica della libreria](/it/guide/library)). **Verifica ora** la avvia; nulla si sposta prima di **Correggi**, e ogni correzione va nella Cronologia. In **Impostazioni → Libreria**, **Verifica la libreria ogni settimana** la avvia di notte, una settimana dopo l'ultima verifica, quando nient'altro è in corso (attivo per impostazione predefinita), e **Giorni in cui un file resta nel cestino** va da 1 a 365 (30 per impostazione predefinita).
+
+La pagina ha due lati. **Da guardare** elenca i punti della verifica. **Tutto** mostra tutta la Sua libreria in locandine: film, serie, album e libri, con la loro qualità, i loro episodi e ciò che manca.
+
+Su un film o una serie, **Rinomina a mano** apre i nomi dei suoi file, per quelli che nessun servizio conosce (un torneo, uno spettacolo, video personali). Li cambi uno a uno, sostituisca un testo o li numeri tutti insieme. Nulla si sposta prima di **Rinomina**, un nome già preso viene rifiutato, e i sottotitoli seguono il loro video. La verifica lascia poi questi nomi così come sono.
 
 ## Notifiche
 
@@ -193,8 +208,8 @@ Le impostazioni stanno in un'unica pagina di blocchi, e ogni modifica viene salv
 
 - **Cartelle**: le Sue **origini** (monitorate) e le **destinazioni** di ogni tipo; la prima di un tipo è quella predefinita. **Fumetti** è la cartella dei fumetti e dei manga della scheda Libri; vuota, vanno con i libri. Clicchi su **Sfoglia…** per scegliere una cartella del server.
 - **Comportamento**: la **modalità file** (**Collegamento fisico**, predefinito, **Copia** o **Sposta**), poi gli stessi interruttori dell'app (veda [Impostazioni](/it/guide/settings#comportamento)), i [tre interruttori dei video](#i-video-stessi), **Lingua incerta** e **Lascia libero su ogni disco** (1 GB per impostazione predefinita): prima di sistemare, il server verifica che i dischi che ricevono copie conservino quello spazio; altrimenti non si sposta nulla e indica quanto manca. In modalità collegamento fisico, verifica che i collegamenti funzionino tra le Sue cartelle e, se no, dice cosa cambiare, con un tasto per passare a **Copia**.
-- **Musica** e **Libri**: gli stessi interruttori dell'app: **Sostituire un MP3 con un FLAC**, **Individuare i FLAC sospetti**, i tag dei brani e la serie dei libri (veda [Impostazioni → Musica](/it/guide/settings#musica)).
-- **Seedbox**, **Ordinamento automatico**, **Libreria** e **Notifiche**: veda sopra.
+- **Musica** e **Libri**: gli stessi interruttori dell'app: **Sostituire con una versione migliore**, **Individuare i FLAC sospetti**, i tag dei brani e la serie dei libri (veda [Impostazioni → Musica](/it/guide/settings#musica)).
+- **Sottotitoli**, **Seedbox**, **Ordinamento automatico**, **Libreria** e **Notifiche**: veda sopra.
 - **Nomi dei file**: i modelli di nome, gli stessi dell'app (veda [Impostazioni → Nomi dei file](/it/guide/settings#nomi-dei-file)).
 - **Origini**: i servizi cercati per primi per ogni tipo, e le loro chiavi. A differenza dell'app, l'immagine **non ha alcuna chiave integrata**: TMDB (film e serie) richiede la Sua chiave, gratuita su [themoviedb.org](https://www.themoviedb.org/settings/api). Deezer, MusicBrainz e Open Library funzionano senza. Clicchi su un servizio, incolli la chiave, **Salva**, poi **Testa**. Le chiavi vengono salvate cifrate e non vengono più mostrate. Le chiavi date da variabili d'ambiente, come `API_KEY_TMDB_V4`, appaiono come *Impostata da una variabile d'ambiente* e non si possono cambiare dall'interfaccia.
 - **Aspetto**: il **tema**, **Scuro** (predefinito), **Chiaro** o **Sistema**, conservato in ogni browser, e la **lingua** dell'interfaccia e dei nomi delle cartelle.
@@ -206,6 +221,7 @@ La **Cronologia** elenca i Suoi riordini per giorno, con ora, tipo, file, da dov
 
 - Un **collegamento fisico** o una **copia** viene eliminato: l'originale non si è mai mosso. Una copia convertita in MKV, o in cui sono state scritte lingue o informazioni, viene eliminata anch'essa finché il suo originale è lì.
 - Un file **spostato** torna nella sua vecchia cartella.
+- Una **rinomina a mano** si annulla con **Rimetti i nomi precedenti**, e un sottotitolo che ha aggiunto con **Rimuovi questo sottotitolo**.
 
 Un annullamento non sostituisce mai un file, come nell'app (veda [Cronologia e annullamento](/it/guide/history#cosa-fa-lannullamento)).
 

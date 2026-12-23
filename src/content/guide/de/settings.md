@@ -101,7 +101,7 @@ Auch die Untertitel eines Ordners **`Subs`** (oder `Subtitles`) neben dem Video 
 
 ## Musik
 
-- **Ein MP3 durch ein FLAC ersetzen**: Ein Album in FLAC ersetzt dasselbe Album in MP3, sobald Sie auf **Ersetzen** klicken. Standardmäßig aus: Beide bleiben.
+- **Durch eine bessere Version ersetzen**: Ein Album in FLAC ersetzt dasselbe Album in MP3 oder in FLAC mit geringerer echter Qualität, sobald Sie auf **Ersetzen** klicken. Standardmäßig aus: Beide bleiben.
 - **Verdächtige FLAC erkennen**: liest den Klang der verlustfreien Titel und markiert die, die wahrscheinlich aus einer komprimierten Datei entstanden sind. Standardmäßig an.
 - **Infos in die Titel schreiben** und **Vorhandene Infos ersetzen**: siehe [Musik → Tags und Cover](/de/guide/music-books-games#tags-und-cover). Standardmäßig aus, und nicht mit Hardlinks.
 

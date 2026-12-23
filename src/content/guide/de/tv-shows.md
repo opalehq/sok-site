@@ -18,6 +18,8 @@ S.O.K findet die Staffel- und Folgennummer in jedem Dateinamen. Die häufigsten 
 
 Eine Datei, deren Namen S.O.K nicht lesen kann, lässt sich unter [Einstellungen → Eingabeformate](/de/guide/settings#eingabeformate) beschreiben.
 
+Für eine Folge ohne Nummer, die schon in Ihrer Bibliothek ist, wie `Staffel 2/05 - Der Titel.mkv`, sucht die [Bibliotheksprüfung](/de/guide/library) auf TMDB und schlägt ihren Namen vor.
+
 **Unterstützte Formate:** `.mkv`, `.mp4`, `.avi`, `.mov`, `.wmv`, `.flv`, `.webm`, `.m4v`, `.mpg`, `.mpeg`, `.3gp`, `.ogv`, `.ts`, `.m2ts`
 
 ## Schritt für Schritt

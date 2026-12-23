@@ -105,13 +105,19 @@ Gdy serial ma kilka folderów, wiersz czeka: scena pyta **Do którego folderu?**
 
 Napisy podążają za swoim filmem (`Film.pl.srt` staje się `Dune (2021).pl.srt`), jak w aplikacji: także te z folderu `Subs`, a S.O.K czyta tekst napisów bez języka, aby go dodać (zob. [Ustawienia → Zachowanie](/pl/guide/settings#napisy)).
 
+### Brakujące napisy
+
+Przy włączonej opcji **Pobieraj brakujące napisy** w **Ustawienia → Napisy** S.O.K Server po każdym sortowaniu szuka na OpenSubtitles.com napisów, których brakuje filmowi, w wybranych językach. Bierze tylko napisy przygotowane do tej właśnie wersji filmu i nigdy w języku jego dźwięku. Klucz nie jest potrzebny; konto OpenSubtitles jest opcjonalne i daje więcej pobrań dziennie. Aby znaleźć właściwe napisy, S.O.K wysyła odcisk pliku wideo, nigdy samo wideo. Domyślnie wyłączone.
+
+**Gdzie je umieścić** daje do wyboru **Obok wideo** (domyślnie) albo **W MKV**, dokąd trafiają też napisy dostarczone z filmem. Plik MKV jest wtedy zapisywany od nowa, więc nie działa to z twardymi dowiązaniami. Dla pojedynczego filmu lub odcinka **Dodaj napisy** na jego karcie w [bibliotece](#sprawdzanie-biblioteki) pokazuje istniejące napisy i dodaje te wybrane.
+
 ## Same pliki wideo
 
 Trzy przełączniki w **Ustawienia → Zachowanie** zmieniają pliki wideo, tylko w trybie **Kopiuj** lub **Przenieś**: przy twardych dowiązaniach plik należy do torrenta i nie może się zmienić. Domyślnie są wyłączone.
 
 ### Konwertuj filmy do MKV
 
-Pliki MP4, M4V, MOV i TS stają się plikami MKV podczas porządkowania. Zmienia się tylko kontener: jakość nie jest tracona. Nowy plik MKV jest sprawdzany (jego ścieżki i długość), zanim zajmie swoje miejsce; przy jakimkolwiek problemie oryginał pozostaje nietknięty, a plik zostaje w swoim wierszu. W trybie **Przenieś** oryginał jest usuwany, gdy MKV jest już na miejscu. Pliki AVI nie są konwertowane.
+Pliki MP4, M4V, MOV, TS i AVI stają się plikami MKV podczas porządkowania. Zmienia się tylko kontener: jakość nie jest tracona. Nowy plik MKV jest sprawdzany (jego ścieżki i długość), zanim zajmie swoje miejsce; przy jakimkolwiek problemie oryginał pozostaje nietknięty, a plik zostaje w swoim wierszu. W trybie **Przenieś** oryginał jest usuwany, gdy MKV jest już na miejscu. AVI, w którym dźwięk rozjechałby się z obrazem, pozostaje plikiem AVI.
 
 ### Uzupełniaj języki ścieżek
 
@@ -131,6 +137,7 @@ S.O.K Server może zrobić to wszystko sam. W **Ustawienia → Automatyczne sort
 
 - Co **5 minut** (można zmienić, od 1 do 1440) serwer zagląda do folderów źródłowych.
 - Plik jest brany, **gdy jego pobieranie się zakończy**: ma ten sam rozmiar co przy poprzednim sprawdzeniu. Pliki wciąż pobierane (`.part`, `.!qB`, `.crdownload`…) są pomijane.
+- Klient torrent też może powiadomić S.O.K, że pobieranie się zakończyło: plik jest wtedy porządkowany od razu. Należy utworzyć klucz w **Sortuj zaraz po końcu torrenta** i skopiować pokazane polecenie do klienta.
 - Nowe ukończone pliki uruchamiają analizę, a potem **gotowe** wiersze są porządkowane. Wiersze do wyboru, nieznalezione i pliki do sprawdzenia **czekają**, jak po kliknięciu **Analizuj**.
 - Wiersz, który użytkownik sam uczyni gotowym (wybrany wynik, wybrany folder, podany język), jest porządkowany przy następnym sprawdzeniu, nawet bez nowego pliku.
 - Strona Analiza pokazuje, że funkcja jest włączona, a ustawienia pokazują jej ostatnie sprawdzenie i to, co uporządkowała.
@@ -140,6 +147,8 @@ Wszystko, co porządkuje, jest w **Historii**, oznaczone jako uporządkowane prz
 ## Już w bibliotece
 
 Podobnie jak w aplikacji, S.O.K Server porównuje film lub odcinek, który biblioteka już ma, z nowym i zastępuje go tylko z pewnością lepszą wersją, po kliknięciu **Zastąp** (zob. [Filmy → Już w bibliotece](/pl/guide/movies#już-w-bibliotece)). Stara kopia trafia do kosza S.O.K, na tym samym dysku. Przy włączonym **Zastępuj lepszą wersję bez pytania**, w **Ustawienia → Automatyczne sortowanie**, automatyczne sortowanie zastępuje ją samo, gdy to pewne; w razie wątpliwości czeka na **Zastąp**. Domyślnie wyłączone.
+
+Gdy kopia w bibliotece jest równie dobra lub lepsza, nowy plik zostaje na miejscu, pod filtrem **Pozostawione**. **Przenieś ten do kosza** wysyła go do kosza S.O.K, a Historia go przywraca.
 
 ## Seedbox
 
@@ -152,11 +161,17 @@ S.O.K Server może pobrać to, co jest gotowe na Twoim seedboksie, a potem uporz
 
 **Sprawdź połączenie** sprawdza wszystko i mówi, co zawiera seedbox. W SFTP klucz seedboksa jest zaufany przy pierwszym połączeniu; jeśli później się zmieni, serwer się zatrzymuje, dopóki nie klikniesz **Zaufaj nowemu kluczowi**.
 
+Za pierwszym razem S.O.K pokazuje, co już jest na seedboksie, i niczego nie pobiera przed odpowiedzią: **Pobierz wszystko**, **Wybierz** niektóre pobrania albo **Tylko to, co przyjdzie później**. Resztę można pobrać później.
+
 Plik jest brany, gdy jego rozmiar przestaje się zmieniać między jednym a drugim sprawdzeniem, a album lub sezon przychodzi w całości, gdy są wszystkie jego pliki. Pliki **zostają na seedboksie**, więc można je dalej udostępniać. Transfer przerwany w połowie wznawia się przy następnym sprawdzeniu, a serwer sprawdza wolne miejsce przed każdym plikiem. Strona Analiza śledzi transfery. Przy wyłączonym automatycznym sortowaniu to, co przychodzi, czeka w swoim folderze na następne **Analizuj**.
 
 ## Sprawdzanie biblioteki
 
 Przycisk **Biblioteka** w nagłówku sprawdza Twoje foldery docelowe tak jak aplikacja: brakujące odcinki, utwory i tomy, duplikaty, nazwy do poprawy, puste foldery, podejrzane FLAC (zob. [Sprawdzanie biblioteki](/pl/guide/library)). **Sprawdź teraz** je uruchamia; nic się nie rusza przed **Popraw**, a każda poprawka trafia do Historii. W **Ustawienia → Biblioteka** opcja **Sprawdzaj bibliotekę co tydzień** uruchamia je w nocy, tydzień po ostatnim sprawdzeniu, gdy nic innego nie działa (domyślnie włączona), a **Dni, przez które plik zostaje w koszu** przyjmuje wartości od 1 do 365 (domyślnie 30).
+
+Strona ma dwie części. **Do przejrzenia** zawiera punkty sprawdzania. **Wszystko** pokazuje całą bibliotekę w postaci plakatów: filmy, seriale, albumy i książki, z ich jakością, odcinkami i tym, czego brakuje.
+
+Przy filmie lub serialu **Zmień nazwy ręcznie** otwiera nazwy jego plików, dla tych, których nie zna żadna usługa (turniej, przedstawienie, filmy domowe). Można je zmieniać pojedynczo, zamienić tekst albo ponumerować wszystkie naraz. Nic się nie rusza przed kliknięciem **Zmień nazwy**, zajęta nazwa jest odrzucana, a napisy podążają za swoim filmem. Sprawdzanie zostawia potem te nazwy bez zmian.
 
 ## Powiadomienia
 
@@ -193,8 +208,8 @@ Ustawienia mieszczą się na jednej stronie z blokami, a każda zmiana jest zapi
 
 - **Foldery**: **źródła** (obserwowane) i **miejsca docelowe** każdego typu; pierwsze miejsce danego typu jest domyślne. **Komiksy** to folder komiksów i mang z zakładki Książki; gdy jest pusty, trafiają razem z książkami. **Przeglądaj…** pozwala wybrać folder serwera.
 - **Zachowanie**: **tryb plików** (**Twarde dowiązanie**, domyślnie, **Kopiuj** lub **Przenieś**), potem te same przełączniki co w aplikacji (zob. [Ustawienia](/pl/guide/settings#zachowanie)), [trzy przełączniki plików wideo](#same-pliki-wideo), **Niepewny język** oraz **Zostaw wolne na każdym dysku** (domyślnie 1 GB): przed porządkowaniem serwer sprawdza, czy dyski, na które trafiają kopie, zachowają to miejsce; jeśli nie, nic się nie rusza, a serwer podaje, ile brakuje. W trybie twardych dowiązań sprawdza, czy dowiązania działają między folderami, a jeśli nie, mówi, co zmienić, z przyciskiem przejścia na **Kopiuj**.
-- **Muzyka** i **Książki**: te same przełączniki co w aplikacji: **Zastępuj MP3 plikiem FLAC**, **Wykrywaj podejrzane FLAC**, tagi utworów i seria książek (zob. [Ustawienia → Muzyka](/pl/guide/settings#muzyka)).
-- **Seedbox**, **Automatyczne sortowanie**, **Biblioteka** i **Powiadomienia**: zob. wyżej.
+- **Muzyka** i **Książki**: te same przełączniki co w aplikacji: **Zastępuj lepszą wersją**, **Wykrywaj podejrzane FLAC**, tagi utworów i seria książek (zob. [Ustawienia → Muzyka](/pl/guide/settings#muzyka)).
+- **Napisy**, **Seedbox**, **Automatyczne sortowanie**, **Biblioteka** i **Powiadomienia**: zob. wyżej.
 - **Nazwy plików**: modele nazw, te same co w aplikacji (zob. [Ustawienia → Nazwy plików](/pl/guide/settings#nazwy-plików)).
 - **Źródła**: usługi szukane najpierw dla każdego typu i ich klucze. W odróżnieniu od aplikacji obraz **nie ma wbudowanego klucza**: TMDB (filmy i seriale) wymaga własnego klucza, bezpłatnego na [themoviedb.org](https://www.themoviedb.org/settings/api). Deezer, MusicBrainz i Open Library działają bez klucza. Należy kliknąć usługę, wkleić klucz, **Zapisz**, a potem **Testuj**. Klucze są zapisywane w postaci zaszyfrowanej i nie są już nigdy wyświetlane. Klucze podane w zmiennych środowiskowych, na przykład `API_KEY_TMDB_V4`, są oznaczone jako *Ustawiony przez zmienną środowiskową* i nie można ich zmienić w interfejsie.
 - **Wygląd**: **motyw**, **Ciemny** (domyślny), **Jasny** lub **Systemowy**, zapamiętywany w każdej przeglądarce, oraz **język** interfejsu i nazw folderów.
@@ -206,6 +221,7 @@ Ustawienia mieszczą się na jednej stronie z blokami, a każda zmiana jest zapi
 
 - **Twarde dowiązanie** lub **kopia** są usuwane: oryginał nigdy się nie ruszył. Kopia przekonwertowana do MKV albo taka, w której zapisano języki lub informacje, również jest usuwana, o ile jej oryginał nadal istnieje.
 - **Przeniesiony** plik wraca do starego folderu.
+- **Ręczną zmianę nazw** cofa **Przywróć stare nazwy**, a dodane napisy **Usuń te napisy**.
 
 Cofnięcie nigdy nie zastępuje pliku, jak w aplikacji (zob. [Historia i cofanie](/pl/guide/history#co-robi-cofnięcie)).
 

@@ -33,11 +33,11 @@ Com **Escrever as informações nas faixas** ativado (em [Definições → Músi
 
 ### Um álbum que já tem
 
-Quando a sua biblioteca já tem um álbum, o S.O.K compara-o faixa a faixa. Com **Substituir um MP3 por um FLAC** ativado, um álbum em FLAC substitui as mesmas faixas em MP3 depois de clicar em **Substituir**; as faixas antigas vão para o lixo do S.O.K. Desativado (predefinição), ficam ambos.
+Quando a sua biblioteca já tem um álbum, o S.O.K compara-o faixa a faixa. Com **Substituir por uma versão melhor** ativado, um álbum em FLAC substitui as mesmas faixas em MP3, ou em FLAC de resolução real inferior (o que o som contém, não o que o ficheiro diz), depois de clicar em **Substituir**; as faixas antigas vão para o lixo do S.O.K. Desativado (predefinição), ficam ambos.
 
 ### FLAC suspeitos
 
-Com **Detetar FLAC suspeitos** ativado (predefinição), o S.O.K lê o som de cada ficheiro FLAC, WAV e AIFF, cerca de um segundo e meio por faixa, e assinala os que provavelmente foram feitos a partir de um ficheiro comprimido (MP3, AAC…): os agudos estão cortados, ou conservam os vestígios de um codificador. Uma faixa assim diz-se *FLAC suspeito*: é arrumada na mesma, mas nunca substitui um MP3 por si só. A [verificação da biblioteca](/pt/guide/library) assinala também os FLAC suspeitos que já estão na sua biblioteca.
+Com **Detetar FLAC suspeitos** ativado (predefinição), o S.O.K lê o som de cada ficheiro FLAC, WAV e AIFF, cerca de um segundo por faixa, e assinala os que provavelmente foram feitos a partir de um ficheiro comprimido (MP3, AAC…): os agudos estão cortados, ou conservam os vestígios de um codificador. Uma faixa assim diz-se *FLAC suspeito*: é arrumada na mesma, mas nunca substitui nada por si só. A [verificação da biblioteca](/pt/guide/library) assinala também os FLAC suspeitos que já estão na sua biblioteca.
 
 **Bases de dados:** Deezer e MusicBrainz (gratuitas), Spotify (com uma ligação) e Last.fm (com uma chave pessoal).
 

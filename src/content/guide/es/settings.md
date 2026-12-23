@@ -101,7 +101,7 @@ Los subtítulos de una carpeta **`Subs`** (o `Subtitles`) junto al vídeo tambi�
 
 ## Música
 
-- **Reemplazar un MP3 por un FLAC**: un álbum en FLAC reemplaza el mismo álbum en MP3, cuando usted hace clic en **Reemplazar**. Desactivado por defecto: se quedan los dos.
+- **Reemplazar por una versión mejor**: un álbum en FLAC reemplaza el mismo álbum en MP3, o en FLAC de una calidad real más baja, cuando usted hace clic en **Reemplazar**. Desactivado por defecto: se quedan los dos.
 - **Detectar FLAC sospechosos**: lee el sonido de las pistas sin pérdida y señala las que probablemente vienen de un archivo comprimido. Activado por defecto.
 - **Escribir la información en las pistas** y **Reemplazar la información que ya está**: vea [Música → Etiquetas y portada](/es/guide/music-books-games#etiquetas-y-portada). Desactivado por defecto, y no con enlaces duros.
 

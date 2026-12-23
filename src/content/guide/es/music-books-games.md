@@ -32,11 +32,11 @@ Con **Escribir la información en las pistas** activado (en [Ajustes → Música
 
 ### Un álbum que ya tiene
 
-Cuando su biblioteca ya tiene un álbum, S.O.K lo compara pista por pista. Con **Reemplazar un MP3 por un FLAC** activado, un álbum en FLAC reemplaza las mismas pistas en MP3 cuando usted hace clic en **Reemplazar**; las pistas antiguas van a la papelera de S.O.K. Desactivado (por defecto), se quedan las dos.
+Cuando su biblioteca ya tiene un álbum, S.O.K lo compara pista por pista. Con **Reemplazar por una versión mejor** activado, un álbum en FLAC reemplaza las mismas pistas en MP3, o en FLAC de una resolución real más baja (lo que contiene el sonido, no lo que dice el archivo), cuando usted hace clic en **Reemplazar**; las pistas antiguas van a la papelera de S.O.K. Desactivado (por defecto), se quedan las dos.
 
 ### FLAC sospechosos
 
-Con **Detectar FLAC sospechosos** activado (por defecto), S.O.K lee el sonido de cada archivo FLAC, WAV y AIFF, cerca de un segundo y medio por pista, y señala los que probablemente vienen de un archivo comprimido (MP3, AAC…): sus agudos están cortados, o conservan las huellas de un codificador. Una pista así se marca *FLAC sospechoso*: se ordena igualmente, pero nunca reemplaza un MP3 por sí sola. La [revisión de la biblioteca](/es/guide/library) también señala los FLAC sospechosos que ya están en su biblioteca.
+Con **Detectar FLAC sospechosos** activado (por defecto), S.O.K lee el sonido de cada archivo FLAC, WAV y AIFF, cerca de un segundo por pista, y señala los que probablemente vienen de un archivo comprimido (MP3, AAC…): sus agudos están cortados, o conservan las huellas de un codificador. Una pista así se marca *FLAC sospechoso*: se ordena igualmente, pero nunca reemplaza nada por sí sola. La [revisión de la biblioteca](/es/guide/library) también señala los FLAC sospechosos que ya están en su biblioteca.
 
 **Bases de datos:** Deezer y MusicBrainz (gratuitas), Spotify (con una conexión) y Last.fm (con una clave personal).
 

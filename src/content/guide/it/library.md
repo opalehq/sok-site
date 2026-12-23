@@ -4,7 +4,7 @@ description: Trovi ciò che manca alla Sua libreria, i suoi duplicati e i nomi d
 order: 6.5
 ---
 
-La **Libreria** guarda le Sue cartelle di destinazione, la libreria costruita da S.O.K, ed elenca ciò che merita un'occhiata: episodi mancanti, duplicati, nomi che non seguono il Suo formato. Legge solo i nomi e le dimensioni dei file: nessun file viene aperto o modificato. Nulla si sposta prima che clicchi su **Correggi**, e ogni correzione si può annullare.
+La **Libreria** guarda le Sue cartelle di destinazione, la libreria costruita da S.O.K, ed elenca ciò che merita un'occhiata: episodi mancanti, duplicati, nomi che non seguono il Suo formato. Legge i nomi e le dimensioni dei file, e il suono o la qualità di alcuni: nessun file viene modificato. Nulla si sposta prima che clicchi su **Correggi**, e ogni correzione si può annullare.
 
 ## Verificare la libreria
 
@@ -21,8 +21,8 @@ La pagina iniziale mostra ciò che contiene la Sua libreria sotto **La tua libre
 | **Episodi mancanti** | Solo gli episodi già andati in onda, nelle stagioni che ha, senza gli speciali. |
 | **Tracce mancanti** | Di un album noto con certezza. Con edizioni diverse, S.O.K non dice nulla. |
 | **Volumi mancanti** | Di una serie di libri o di fumetti, solo tra il Suo primo e il Suo ultimo volume: S.O.K non sa dove finisce una serie. |
-| **Duplicati** | Lo stesso film, episodio, brano o libro due volte. S.O.K tiene la qualità migliore (risoluzione, codec e HDR, sorgente; un FLAC prima di un MP3), oppure Le lascia scegliere. |
-| **Nomi da correggere** | Un file il cui nome non segue il Suo [formato](/it/guide/settings#nomi-dei-file), con il nuovo nome da dargli. |
+| **Duplicati** | Lo stesso film, episodio, brano o libro due volte. S.O.K tiene la qualità migliore (risoluzione, codec e HDR, sorgente; un FLAC prima di un MP3), oppure Le lascia scegliere. Due edizioni o due parti di un film non sono duplicati. |
+| **Nomi da correggere** | Un file il cui nome non segue il Suo [formato](/it/guide/settings#nomi-dei-file), con il nuovo nome da dargli. Un episodio senza numero riceve il nome trovato su TMDB, quando non c'è alcun dubbio. |
 | **Cartelle di stagione sbagliate** | Un episodio nella cartella di un'altra stagione. |
 | **Cartelle vuote** | Una cartella rimasta vuota, o con soli file accessori e nessun media. |
 | **FLAC sospetti** | Brani probabilmente ricavati da un file compresso (MP3, AAC…). Solo a titolo informativo: nulla si sposta. |
@@ -41,4 +41,4 @@ Ogni correzione va nella [Cronologia](/it/guide/history) e da lì si può annull
 
 ## In S.O.K Server
 
-Il server ha la stessa verifica, dal tasto **Libreria** della sua intestazione. In [Impostazioni → Libreria](/it/guide/server#impostazioni), **Verifica la libreria ogni settimana** la avvia di notte, una settimana dopo l'ultima verifica, quando nient'altro è in corso; è attivo per impostazione predefinita e si limita a segnalare. Veda [S.O.K Server](/it/guide/server#verifica-della-libreria).
+Il server ha la stessa verifica, dal tasto **Libreria** della sua intestazione. In [Impostazioni → Libreria](/it/guide/server#impostazioni), **Verifica la libreria ogni settimana** la avvia di notte, una settimana dopo l'ultima verifica, quando nient'altro è in corso; è attivo per impostazione predefinita e si limita a segnalare. Veda [S.O.K Server](/it/guide/server#verifica-della-libreria). Il server mostra anche tutta la Sua libreria in locandine, rinomina file a mano e aggiunge sottotitoli.

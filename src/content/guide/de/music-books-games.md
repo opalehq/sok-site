@@ -33,11 +33,11 @@ Mit **Infos in die Titel schreiben** (unter [Einstellungen → Musik](/de/guide/
 
 ### Ein Album, das Sie schon haben
 
-Hat Ihre Bibliothek ein Album schon, vergleicht S.O.K es Titel für Titel. Mit **Ein MP3 durch ein FLAC ersetzen** an ersetzt ein Album in FLAC dieselben Titel in MP3, sobald Sie auf **Ersetzen** klicken; die alten Titel kommen in den S.O.K-Papierkorb. Aus (Standard) bleiben beide.
+Hat Ihre Bibliothek ein Album schon, vergleicht S.O.K es Titel für Titel. Mit **Durch eine bessere Version ersetzen** an ersetzt ein Album in FLAC dieselben Titel in MP3 oder in FLAC mit geringerer echter Auflösung (was der Klang enthält, nicht was die Datei angibt), sobald Sie auf **Ersetzen** klicken; die alten Titel kommen in den S.O.K-Papierkorb. Aus (Standard) bleiben beide.
 
 ### Verdächtige FLAC
 
-Mit **Verdächtige FLAC erkennen** an (Standard) liest S.O.K den Klang jeder FLAC-, WAV- und AIFF-Datei, etwa anderthalb Sekunden pro Titel, und markiert die, die wahrscheinlich aus einer komprimierten Datei (MP3, AAC…) entstanden sind: Ihre Höhen sind abgeschnitten, oder sie tragen die Spuren eines Encoders. Ein solcher Titel heißt *Verdächtiges FLAC*: Er wird trotzdem sortiert, ersetzt aber nie von selbst ein MP3. Die [Bibliotheksprüfung](/de/guide/library) markiert auch die verdächtigen FLAC, die schon in Ihrer Bibliothek sind.
+Mit **Verdächtige FLAC erkennen** an (Standard) liest S.O.K den Klang jeder FLAC-, WAV- und AIFF-Datei, etwa eine Sekunde pro Titel, und markiert die, die wahrscheinlich aus einer komprimierten Datei (MP3, AAC…) entstanden sind: Ihre Höhen sind abgeschnitten, oder sie tragen die Spuren eines Encoders. Ein solcher Titel heißt *Verdächtiges FLAC*: Er wird trotzdem sortiert, ersetzt aber nie von selbst etwas. Die [Bibliotheksprüfung](/de/guide/library) markiert auch die verdächtigen FLAC, die schon in Ihrer Bibliothek sind.
 
 **Datenbanken:** Deezer und MusicBrainz (kostenlos), Spotify (mit einer Verbindung) und Last.fm (mit einem persönlichen Schlüssel).
 

@@ -101,7 +101,7 @@ Les sous-titres d'un dossier **`Subs`** (ou `Subtitles`) à côté de la vidéo 
 
 ## Musique
 
-- **Remplacer un MP3 par un FLAC** : un album en FLAC remplace le même album en MP3, quand vous cliquez sur **Remplacer**. Désactivé par défaut : les deux restent.
+- **Remplacer par une meilleure version** : un album en FLAC remplace le même album en MP3, ou en FLAC d'une qualité réelle plus basse, quand vous cliquez sur **Remplacer**. Désactivé par défaut : les deux restent.
 - **Repérer les FLAC suspects** : lit le son des pistes sans perte et signale celles probablement faites à partir d'un fichier compressé. Activé par défaut.
 - **Écrire les infos dans les pistes**, et **Remplacer les infos déjà là** : voir [Musique → Tags et pochette](/fr/guide/music-books-games#tags-et-pochette). Désactivé par défaut, et pas avec les liens durs.
 

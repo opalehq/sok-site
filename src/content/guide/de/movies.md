@@ -52,6 +52,8 @@ Filme/
 ```
 Sie können das Format unter [Einstellungen → Dateinamen](/de/guide/settings#dateinamen) ändern, zum Beispiel um mit `{quality}` die Qualität hinzuzufügen. Untertitel folgen ihrem Film (siehe [Einstellungen → Verhalten](/de/guide/settings#verhalten)).
 
+Eine besondere Fassung behält ihren Namen, `Heat (1995) - Director's Cut.mkv`, und ein Film aus mehreren Dateien behält seine Teile: `Dune (2021) - cd1.avi` und `Dune (2021) - cd2.avi`.
+
 ## Schon in Ihrer Bibliothek
 
 Vor dem Sortieren schaut S.O.K, ob Ihre Bibliothek den Film schon hat: dieselbe Datei oder derselbe Film in seinem Ordner. Dann vergleicht es nur, was es sicher lesen kann: die **Auflösung**, dann den **Codec** und das HDR, dann die **Quelle** (WEB, Blu-ray, Remux). Die Größe entscheidet nie allein. Die Qualität der alten Datei stammt aus ihrem Namen, aus ihrem ursprünglichen Namen im Verlauf, oder aus der Datei selbst, wenn [MKVToolNix](/de/guide/settings#werkzeuge) da ist.

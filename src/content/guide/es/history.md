@@ -21,6 +21,7 @@ Haga clic en un orden para verlo en la escena: de dónde vino y adónde fue, la 
 - **Deshacer** devuelve todos los archivos del orden, tras una confirmación.
 - La tecla junto a un archivo (**Devolver este archivo**) devuelve solo ese archivo. Cuando un orden tiene muchos archivos, haga clic en *y N archivos más* para listarlos todos.
 - **Abrir la carpeta** muestra adónde fueron los archivos.
+- Una ordenación con un **FLAC sospechoso** lo dice en su línea, y muestra esas pistas primero.
 - Un orden deshecho se marca *Deshecho*, o *Deshecho en parte* cuando solo algunos de sus archivos volvieron. Cuando se han movido archivos desde entonces, la línea lo indica.
 - **Vaciar el historial**, abajo, olvida todos los órdenes, tras una confirmación. Los archivos se quedan donde están, pero los órdenes ya no se pueden deshacer.
 

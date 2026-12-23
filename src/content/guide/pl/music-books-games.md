@@ -33,11 +33,11 @@ Gdy **Zapisuj informacje w utworach** jest włączone (w [Ustawienia → Muzyka]
 
 ### Album, który już jest
 
-Gdy biblioteka ma już album, S.O.K porównuje go utwór po utworze. Przy włączonym **Zastępuj MP3 plikiem FLAC** album w FLAC zastępuje te same utwory w MP3 po kliknięciu **Zastąp**; stare utwory trafiają do kosza S.O.K. Przy wyłączonym (domyślnie) zostają oba.
+Gdy biblioteka ma już album, S.O.K porównuje go utwór po utworze. Przy włączonym **Zastępuj lepszą wersją** album w FLAC zastępuje te same utwory w MP3 albo w FLAC o niższej rzeczywistej rozdzielczości (tej, którą ma dźwięk, a nie tej podanej w pliku) po kliknięciu **Zastąp**; stare utwory trafiają do kosza S.O.K. Przy wyłączonym (domyślnie) zostają oba.
 
 ### Podejrzane FLAC
 
-Przy włączonym **Wykrywaj podejrzane FLAC** (domyślnie) S.O.K czyta dźwięk każdego pliku FLAC, WAV i AIFF, około półtorej sekundy na utwór, i oznacza te, które prawdopodobnie powstały ze skompresowanego pliku (MP3, AAC…): mają obcięte wysokie tony albo zachowują ślady kodera. Taki utwór nazywa się *Podejrzane FLAC*: wciąż jest porządkowany, ale nigdy sam nie zastępuje MP3. [Sprawdzanie biblioteki](/pl/guide/library) oznacza też podejrzane FLAC, które już są w bibliotece.
+Przy włączonym **Wykrywaj podejrzane FLAC** (domyślnie) S.O.K czyta dźwięk każdego pliku FLAC, WAV i AIFF, około sekundy na utwór, i oznacza te, które prawdopodobnie powstały ze skompresowanego pliku (MP3, AAC…): mają obcięte wysokie tony albo zachowują ślady kodera. Taki utwór nazywa się *Podejrzane FLAC*: wciąż jest porządkowany, ale nigdy sam niczego nie zastępuje. [Sprawdzanie biblioteki](/pl/guide/library) oznacza też podejrzane FLAC, które już są w bibliotece.
 
 **Bazy danych:** Deezer i MusicBrainz (bezpłatne), Spotify (z połączeniem) i Last.fm (z kluczem osobistym).
 

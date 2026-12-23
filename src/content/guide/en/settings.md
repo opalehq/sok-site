@@ -101,7 +101,7 @@ The subtitles of a **`Subs`** folder (or `Subtitles`) next to the video follow i
 
 ## Music
 
-- **Replace an MP3 with a FLAC**: an album in FLAC replaces the same album in MP3, once you click **Replace**. Off by default: both stay.
+- **Replace with a better version**: an album in FLAC replaces the same album in MP3, or in FLAC of a lower real quality, once you click **Replace**. Off by default: both stay.
 - **Find suspect FLAC**: reads the sound of the lossless tracks and flags the ones likely made from a compressed file. On by default.
 - **Write the information into the tracks**, and **Replace the information already there**: see [Music → Tags and cover](/guide/music-books-games#tags-and-cover). Off by default, and not with hard links.
 

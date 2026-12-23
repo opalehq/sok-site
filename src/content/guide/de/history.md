@@ -21,6 +21,7 @@ Klicken Sie auf eine Sortierung, um sie auf der Bühne zu sehen: woher sie kam u
 - **Rückgängig** legt nach einer Bestätigung alle Dateien der Sortierung zurück.
 - Die Taste neben einer Datei (**Diese Datei zurücklegen**) legt nur diese Datei zurück. Hat eine Sortierung viele Dateien, klicken Sie auf *und N weitere Dateien*, um alle aufzulisten.
 - **Ordner öffnen** zeigt, wohin die Dateien gegangen sind.
+- Eine Sortierung mit **Verdächtiges FLAC** sagt es in ihrer Zeile und zeigt diese Titel zuerst.
 - Eine rückgängig gemachte Sortierung ist mit *Rückgängig gemacht* markiert, oder mit *Teilweise rückgängig gemacht*, wenn nur einige ihrer Dateien zurückgekehrt sind. Wurden seither Dateien verschoben, steht das in der Zeile.
 - **Verlauf leeren**, unten, vergisst nach einer Bestätigung alle Sortierungen. Die Dateien bleiben, wo sie sind, aber die Sortierungen lassen sich nicht mehr rückgängig machen.
 

@@ -18,6 +18,8 @@ S.O.K znajduje numer sezonu i odcinka w każdej nazwie pliku. Najczęstsze zapis
 
 Plik, którego nazwy S.O.K nie umie odczytać, można opisać w [Ustawienia → Formaty wejściowe](/pl/guide/settings#formaty-wejściowe).
 
+Dla odcinka bez numeru, który już jest w bibliotece, na przykład `Sezon 2/05 - Tytuł.mkv`, [sprawdzanie biblioteki](/pl/guide/library) szuka go w TMDB i proponuje nazwę.
+
 **Obsługiwane formaty:** `.mkv`, `.mp4`, `.avi`, `.mov`, `.wmv`, `.flv`, `.webm`, `.m4v`, `.mpg`, `.mpeg`, `.3gp`, `.ogv`, `.ts`, `.m2ts`
 
 ## Krok po kroku

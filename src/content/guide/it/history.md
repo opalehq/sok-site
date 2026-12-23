@@ -21,6 +21,7 @@ Clicchi su un riordino per vederlo sulla scena: da dove veniva e dove è andato,
 - **Annulla** rimette tutti i file del riordino, dopo una conferma.
 - Il tasto accanto a un file (**Rimetti questo file**) rimette solo quel file. Quando un riordino ha molti file, clicchi su *e altri N file* per elencarli tutti.
 - **Apri la cartella** mostra dove sono andati i file.
+- Un riordino con un **FLAC sospetto** lo dice sulla sua riga, e mostra questi brani per primi.
 - Un riordino annullato è segnato *Annullato*, o *Annullato in parte* quando solo alcuni dei suoi file sono tornati. Quando dei file sono stati spostati nel frattempo, la riga lo indica.
 - **Svuota la cronologia**, in basso, dimentica tutti i riordini, dopo una conferma. I file restano dove sono, ma i riordini non possono più essere annullati.
 
